@@ -68,6 +68,7 @@ function load() {
 
 function save() {
   localStorage.setItem(STORE_KEY, JSON.stringify(state));
+  if (typeof onLocalChange === 'function') onLocalChange(); // sync.js: schedule an upload
 }
 
 function loadSettings() {
@@ -80,6 +81,8 @@ function loadSettings() {
 
 function saveSettings() {
   localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings));
+  state.settingsAt = Date.now(); // newest settings win when devices sync
+  save();
 }
 
 function todayStr() {
@@ -179,6 +182,7 @@ function grade(correct) {
     if (!(correct && early && p.b >= EARLY_PROMOTE_BOX)) p.d = now + INTERVALS[p.b];
   }
   p.m = Math.max(p.m || 0, p.b);
+  p.t = now; // last answered: when two devices disagree, the newest answer wins
   state.p[key(w)] = p;
   if (state.day !== todayStr()) { state.day = todayStr(); state.today = 0; }
   state.today++;
@@ -489,6 +493,7 @@ fetch('words.json')
   .then((data) => {
     words = data;
     show(pick());
+    if (typeof startSync === 'function') startSync();
   });
 
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');

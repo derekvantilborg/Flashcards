@@ -1,11 +1,12 @@
 // Offline support: serve from cache, refresh the cache in the background.
 // Updates to the app or word list show up on the next launch.
-const CACHE = 'mots-v10';
+const CACHE = 'mots-v11';
 const FILES = [
   './',
   'index.html',
   'style.css',
   'app.js',
+  'sync.js',
   'words.json',
   'manifest.webmanifest',
   'icons/icon-180.png',
@@ -26,7 +27,8 @@ self.addEventListener('activate', (e) => {
 });
 
 self.addEventListener('fetch', (e) => {
-  if (e.request.method !== 'GET') return;
+  // Only cache the app itself; GitHub sync requests must always hit the network.
+  if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
   e.respondWith(
     caches.open(CACHE).then(async (cache) => {
       const cached = await cache.match(e.request, { ignoreSearch: true });

@@ -6,7 +6,10 @@ Meant to be added to the iPhone Home Screen from Safari.
 - Front: English (big) and Dutch. Tap to flip and see the French.
 - Swipe **right** if you knew it, **left** if you didn't (or use the ✓ / ✗ buttons, or ← / → keys).
 - The French is read aloud when you flip a card (switch off in settings); 🔊 replays it. Uses the phone's built-in French voice.
-- Progress is stored on the device (localStorage). No account, no server.
+- Progress is stored on the device (localStorage) and can sync across devices through a secret GitHub Gist
+  (⚙︎ → Sync; needs a GitHub token with only `gist` access, pasted once per device). Each card keeps the time it
+  was last answered, so merging two devices keeps the newest answer per card. ⚙︎ → Backup exports/imports the
+  same data as a JSON file.
 - ⚙︎ Focus: study only the position & time words, the 25 core verbs or the top 100 verbs (`data/sets.txt`).
 - ⚙︎ settings: switch nouns, verbs, adjectives and "other" (adverbs, phrases, numbers) on or off, pick
   conjugation tenses (présent, passé composé, futur simple) and turn sound effects off.

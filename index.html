@@ -88,9 +88,35 @@
         <label class="row"><span>Sound effects</span><input type="checkbox" data-key="sound"><i class="switch"></i></label>
         <label class="row"><span>Pronounce when flipping <small>reads the French aloud as the card turns</small></span><input type="checkbox" data-key="autoSpeak"><i class="switch"></i></label>
       </div>
+
+      <h3>Sync across devices</h3>
+      <div class="group">
+        <div class="row static"><span>Status</span><span class="sync-status" id="sync-status">Not set up</span></div>
+        <div id="sync-setup">
+          <div class="row static token-row">
+            <input id="sync-token" type="password" placeholder="Paste GitHub token" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
+            <button class="pill" id="sync-connect">Connect</button>
+          </div>
+        </div>
+        <div id="sync-connected" hidden>
+          <button class="row action" id="sync-now">Sync now</button>
+          <button class="row action danger" id="sync-disconnect">Disconnect this device</button>
+        </div>
+      </div>
+      <p class="focus-note">Keeps your progress and settings in a secret GitHub Gist. Needs a token with only
+        gist access: <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Mots%20flashcards%20sync" target="_blank" rel="noopener">create one here</a>,
+        set Expiration to "No expiration", then paste it above on each device.</p>
+
+      <h3>Backup</h3>
+      <div class="group">
+        <button class="row action" id="export">Export progress (JSON)</button>
+        <label class="row action">Import progress<input type="file" id="import" accept="application/json,.json" hidden></label>
+      </div>
+      <p class="focus-note">Import merges with what's on this device; nothing is lost.</p>
     </div>
   </div>
 
   <script src="app.js"></script>
+  <script src="sync.js"></script>
 </body>
 </html>
