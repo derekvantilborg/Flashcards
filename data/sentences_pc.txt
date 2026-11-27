@@ -1,0 +1,112 @@
+# Passé composé versions of everyday sentences (data/sentences.txt).
+# Each unlocks once you know its present-tense sentence and comes right after it.
+# Format: base sentence (exactly as in sentences.txt) | passé composé | English | Dutch | fam (optional)
+
+# Greetings & small talk
+J'habite ici depuis deux ans. | J'ai habité ici pendant deux ans. | I lived here for two years. | Ik heb hier twee jaar gewoond.
+
+# Bakery & café
+Je vais prendre un croissant. | J'ai pris un croissant. | I had a croissant. | Ik heb een croissant genomen.
+Je vais prendre un café, s'il vous plaît. | J'ai pris un café en terrasse. | I had an espresso outside. | Ik heb buiten een espresso gedronken.
+Je vais prendre le plat du jour. | J'ai pris le plat du jour. | I had the dish of the day. | Ik heb de dagschotel genomen.
+On peut s'asseoir en terrasse ? | On s'est assis en terrasse. | We sat outside. | We hebben buiten gezeten.
+On peut payer séparément ? | On a payé séparément. | We paid separately. | We hebben apart betaald.
+
+# Shops & paying
+Je cherche du lait. | J'ai cherché du lait partout. | I looked everywhere for milk. | Ik heb overal melk gezocht.
+Je peux l'essayer ? | Je l'ai essayé. | I tried it on. | Ik heb het gepast.
+Je le prends. | Je l'ai pris. | I took it. | Ik heb het genomen.
+Je peux payer par carte ? | J'ai payé par carte. | I paid by card. | Ik heb met de kaart betaald.
+
+# Getting around
+Je suis perdu. | Je me suis perdu. | I got lost. | Ik ben de weg kwijtgeraakt.
+Le prochain train est à quelle heure ? | Le train est parti à quelle heure ? | What time did the train leave? | Hoe laat is de trein vertrokken?
+Le train a du retard. | Le train a eu du retard. | The train was delayed. | De trein heeft vertraging gehad.
+On prend un taxi ? | On a pris un taxi. | We took a taxi. | We hebben een taxi genomen.
+
+# Reactions & plans
+Je comprends pas. | J'ai pas compris. | I didn't understand. | Ik heb het niet begrepen.
+On se voit demain ? | On s'est vus hier. | We saw each other yesterday. | We hebben elkaar gisteren gezien.
+Je peux pas ce soir. | J'ai pas pu venir. | I couldn't come. | Ik heb niet kunnen komen.
+J'arrive dans cinq minutes. | Je suis arrivé ! | I've arrived! | Ik ben aangekomen!
+Je t'attends devant. | Je t'ai attendu devant. | I waited for you out front. | Ik heb voor de deur op je gewacht.
+On fait comme ça. | On a fait comme ça. | We did it that way. | We hebben het zo gedaan.
+
+# How you feel & home life
+J'ai mal à la tête. | J'ai eu mal à la tête toute la journée. | I had a headache all day. | Ik heb de hele dag hoofdpijn gehad.
+Je m'ennuie. | Je me suis ennuyé. | I was bored. | Ik heb me verveeld.
+Il fait beau aujourd'hui. | Il a fait beau hier. | The weather was nice yesterday. | Het was gisteren mooi weer.
+Il pleut encore. | Il a plu toute la journée. | It rained all day. | Het heeft de hele dag geregend.
+Je reviens tout de suite. | Je suis revenu. | I came back. | Ik ben teruggekomen.
+Je vais me coucher. | Je me suis couché tard. | I went to bed late. | Ik ben laat naar bed gegaan.
+Qu'est-ce qu'on mange ce soir ? | Qu'est-ce que tu as mangé ? | What did you eat? | Wat heb je gegeten?
+On commande une pizza ? | On a commandé une pizza. | We ordered a pizza. | We hebben een pizza besteld.
+
+# When you don't understand
+J'apprends le français. | J'ai appris le français à l'école. | I learned French at school. | Ik heb Frans geleerd op school.
+
+# Phone, messages & work
+Je te rappelle. | Je t'ai appelé. | I called you. | Ik heb je gebeld.
+Je t'envoie un message. | Je t'ai envoyé un message. | I sent you a text. | Ik heb je een berichtje gestuurd.
+Tu peux m'envoyer l'adresse ? | Tu m'as envoyé l'adresse ? | Did you send me the address? | Heb je me het adres gestuurd?
+Je suis en réunion. | J'ai eu une longue réunion. | I had a long meeting. | Ik heb een lange vergadering gehad.
+Je suis en télétravail aujourd'hui. | J'ai travaillé de chez moi. | I worked from home. | Ik heb thuisgewerkt.
+Je dois y aller. | J'ai dû partir. | I had to leave. | Ik moest weg.
+
+# Pharmacy & doctor
+Je voudrais prendre rendez-vous. | J'ai pris rendez-vous. | I made an appointment. | Ik heb een afspraak gemaakt.
+Je suis malade. | J'ai été malade. | I've been ill. | Ik ben ziek geweest.
+J'ai de la fièvre. | J'ai eu de la fièvre. | I had a temperature. | Ik heb koorts gehad.
+
+# Visiting & hosting
+Tu veux boire quelque chose ? | Tu as bu quelque chose ? | Did you have something to drink? | Heb je iets gedronken?
+Je peux t'aider ? | Tu m'as beaucoup aidé, merci. | You helped me a lot, thanks. | Je hebt me veel geholpen, dank je.
+
+# Daily routine
+Je me lève tôt demain. | Je me suis levé tôt. | I got up early. | Ik ben vroeg opgestaan.
+Je pars au travail. | Je suis parti au travail. | I left for work. | Ik ben naar mijn werk vertrokken.
+Je rentre vers six heures. | Je suis rentré vers six heures. | I got home around six. | Ik ben rond zes uur thuisgekomen.
+Je fais les courses. | J'ai fait les courses. | I did the shopping. | Ik heb boodschappen gedaan.
+Je prends une douche. | J'ai pris une douche. | I took a shower. | Ik heb gedoucht.
+Je fais à manger. | J'ai fait à manger. | I made dinner. | Ik heb gekookt.
+Je dois faire la lessive. | J'ai fait la lessive. | I did the laundry. | Ik heb de was gedaan.
+Je vais faire un tour. | J'ai fait un tour. | I went for a walk. | Ik heb een rondje gelopen.
+Je suis à la maison. | Je suis resté à la maison. | I stayed at home. | Ik ben thuisgebleven.
+
+# Opinions & feelings
+J'adore ça. | J'ai adoré ! | I loved it! | Ik vond het geweldig!
+J'aime pas trop ça. | J'ai pas trop aimé. | I didn't really like it. | Ik vond het niet zo leuk.
+Je trouve que c'est une bonne idée. | J'ai trouvé ça super. | I thought it was great. | Ik vond het super. | fam
+
+# Questions you ask all the time
+Qu'est-ce qui se passe ? | Qu'est-ce qui s'est passé ? | What happened? | Wat is er gebeurd?
+Qu'est-ce que tu fais ? | Qu'est-ce que tu as fait ce week-end ? | What did you do this weekend? | Wat heb je dit weekend gedaan?
+Tu veux quoi ? | T'as pris quoi ? | What did you get? | Wat heb je genomen? | fam
+Il y a quelqu'un ? | Quelqu'un a appelé ? | Did anyone call? | Heeft er iemand gebeld?
+Ça coûte combien, le billet ? | Ça a coûté combien ? | How much did it cost? | Hoeveel heeft het gekost?
+
+# Thanks & good wishes
+Tu me manques. | Tu m'as manqué ! | I missed you! | Ik heb je gemist!
+
+# Weather & small talk
+Il va pleuvoir. | Il a plu cette nuit. | It rained last night. | Het heeft vannacht geregend.
+Il y a du vent. | Il y a eu beaucoup de vent. | It was very windy. | Het heeft hard gewaaid.
+
+# At the market
+Je peux goûter ? | J'ai goûté, c'est délicieux. | I tasted it, it's delicious. | Ik heb geproefd, het is heerlijk.
+Je vais réfléchir. | J'ai réfléchi. | I've thought about it. | Ik heb erover nagedacht.
+
+# Around the house
+Tu peux fermer la porte ? | Tu as fermé la porte ? | Did you close the door? | Heb je de deur dichtgedaan?
+Où est mon téléphone ? | J'ai trouvé mon téléphone ! | I found my phone! | Ik heb mijn telefoon gevonden!
+
+# Out & about
+On va où ? | Vous êtes allés où ? | Where did you go? | Waar zijn jullie heen geweest?
+On attend depuis vingt minutes. | On a attendu vingt minutes. | We waited twenty minutes. | We hebben twintig minuten gewacht.
+On peut réserver ? | On a réservé une table. | We booked a table. | We hebben een tafel gereserveerd.
+Je peux charger mon téléphone ? | J'ai chargé mon téléphone. | I charged my phone. | Ik heb mijn telefoon opgeladen.
+
+# Work & study
+Je commence à neuf heures. | J'ai commencé à neuf heures. | I started at nine. | Ik ben om negen uur begonnen.
+J'ai beaucoup de travail. | J'ai beaucoup travaillé aujourd'hui. | I worked a lot today. | Ik heb vandaag veel gewerkt.
+On en parle demain ? | On en a parlé hier. | We talked about it yesterday. | We hebben het er gisteren over gehad.

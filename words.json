@@ -1287,6 +1287,19 @@
 ]
 },
 {
+"fr": "J'ai habité ici pendant deux ans.",
+"en": "I lived here for two years.",
+"nl": "Ik heb hier twee jaar gewoond.",
+"say": "J'ai habité ici pendant deux ans.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "J'habite ici depuis deux ans.",
+"tag": "passé composé"
+},
+{
 "fr": "beaucoup",
 "en": "a lot, much",
 "nl": "veel",
@@ -2184,6 +2197,19 @@
 ]
 },
 {
+"fr": "J'ai pris un croissant.",
+"en": "I had a croissant.",
+"nl": "Ik heb een croissant genomen.",
+"say": "J'ai pris un croissant.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je vais prendre un croissant.",
+"tag": "passé composé"
+},
+{
 "fr": "l'affaire (f)",
 "en": "matter, business, case",
 "nl": "zaak",
@@ -2285,6 +2311,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "J'ai pris un café en terrasse.",
+"en": "I had an espresso outside.",
+"nl": "Ik heb buiten een espresso gedronken.",
+"say": "J'ai pris un café en terrasse.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je vais prendre un café, s'il vous plaît.",
+"tag": "passé composé"
 },
 {
 "fr": "le matin",
@@ -2763,6 +2802,19 @@
 ]
 },
 {
+"fr": "On s'est assis en terrasse.",
+"en": "We sat outside.",
+"nl": "We hebben buiten gezeten.",
+"say": "On s'est assis en terrasse.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "On peut s'asseoir en terrasse ?",
+"tag": "passé composé"
+},
+{
 "fr": "tout de suite",
 "en": "right away",
 "nl": "meteen",
@@ -2967,6 +3019,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "J'ai pris le plat du jour.",
+"en": "I had the dish of the day.",
+"nl": "Ik heb de dagschotel genomen.",
+"say": "J'ai pris le plat du jour.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je vais prendre le plat du jour.",
+"tag": "passé composé"
 },
 {
 "fr": "la personne",
@@ -3544,6 +3609,19 @@
 ]
 },
 {
+"fr": "On a payé séparément.",
+"en": "We paid separately.",
+"nl": "We hebben apart betaald.",
+"say": "On a payé séparément.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "On peut payer séparément ?",
+"tag": "passé composé"
+},
+{
 "fr": "le chien",
 "en": "dog",
 "nl": "hond",
@@ -3910,6 +3988,19 @@
 ]
 },
 {
+"fr": "J'ai cherché du lait partout.",
+"en": "I looked everywhere for milk.",
+"nl": "Ik heb overal melk gezocht.",
+"say": "J'ai cherché du lait partout.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je cherche du lait.",
+"tag": "passé composé"
+},
+{
 "fr": "le bois",
 "en": "wood",
 "nl": "hout",
@@ -4092,6 +4183,19 @@
 ]
 },
 {
+"fr": "Je l'ai essayé.",
+"en": "I tried it on.",
+"nl": "Ik heb het gepast.",
+"say": "Je l'ai essayé.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je peux l'essayer ?",
+"tag": "passé composé"
+},
+{
 "fr": "pleurer",
 "en": "to cry",
 "nl": "huilen",
@@ -4183,6 +4287,19 @@
 ]
 },
 {
+"fr": "Je l'ai pris.",
+"en": "I took it.",
+"nl": "Ik heb het genomen.",
+"say": "Je l'ai pris.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je le prends.",
+"tag": "passé composé"
+},
+{
 "fr": "cher / chère",
 "en": "expensive, dear",
 "nl": "duur, lief",
@@ -4271,6 +4388,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "J'ai payé par carte.",
+"en": "I paid by card.",
+"nl": "Ik heb met de kaart betaald.",
+"say": "J'ai payé par carte.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je peux payer par carte ?",
+"tag": "passé composé"
 },
 {
 "fr": "au revoir",
@@ -5330,6 +5460,19 @@
 ]
 },
 {
+"fr": "Je me suis perdu.",
+"en": "I got lost.",
+"nl": "Ik ben de weg kwijtgeraakt.",
+"say": "Je me suis perdu.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je suis perdu.",
+"tag": "passé composé"
+},
+{
 "fr": "réussir",
 "en": "to succeed",
 "nl": "slagen",
@@ -5498,6 +5641,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "Le train est parti à quelle heure ?",
+"en": "What time did the train leave?",
+"nl": "Hoe laat is de trein vertrokken?",
+"say": "Le train est parti à quelle heure ?",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Le prochain train est à quelle heure ?",
+"tag": "passé composé"
 },
 {
 "fr": "le plan",
@@ -5933,6 +6089,19 @@
 ]
 },
 {
+"fr": "Le train a eu du retard.",
+"en": "The train was delayed.",
+"nl": "De trein heeft vertraging gehad.",
+"say": "Le train a eu du retard.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Le train a du retard.",
+"tag": "passé composé"
+},
+{
 "fr": "vivant / vivante",
 "en": "alive",
 "nl": "levend",
@@ -6106,6 +6275,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "On a pris un taxi.",
+"en": "We took a taxi.",
+"nl": "We hebben een taxi genomen.",
+"say": "On a pris un taxi.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "On prend un taxi ?",
+"tag": "passé composé"
 },
 {
 "fr": "humain / humaine",
@@ -8583,6 +8765,19 @@
 ]
 },
 {
+"fr": "On s'est vus hier.",
+"en": "We saw each other yesterday.",
+"nl": "We hebben elkaar gisteren gezien.",
+"say": "On s'est vus hier.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "On se voit demain ?",
+"tag": "passé composé"
+},
+{
 "fr": "pur / pure",
 "en": "pure",
 "nl": "zuiver",
@@ -8840,6 +9035,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "J'ai pas pu venir.",
+"en": "I couldn't come.",
+"nl": "Ik heb niet kunnen komen.",
+"say": "J'ai pas pu venir.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je peux pas ce soir.",
+"tag": "passé composé"
 },
 {
 "fr": "remplir",
@@ -9100,6 +9308,19 @@
 ]
 },
 {
+"fr": "Je suis arrivé !",
+"en": "I've arrived!",
+"nl": "Ik ben aangekomen!",
+"say": "Je suis arrivé !",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "J'arrive dans cinq minutes.",
+"tag": "passé composé"
+},
+{
 "fr": "devant",
 "en": "in front of",
 "nl": "vóór",
@@ -9274,6 +9495,19 @@
 ]
 },
 {
+"fr": "Je t'ai attendu devant.",
+"en": "I waited for you out front.",
+"nl": "Ik heb voor de deur op je gewacht.",
+"say": "Je t'ai attendu devant.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je t'attends devant.",
+"tag": "passé composé"
+},
+{
 "fr": "le toit",
 "en": "roof",
 "nl": "dak",
@@ -9442,6 +9676,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "On a fait comme ça.",
+"en": "We did it that way.",
+"nl": "We hebben het zo gedaan.",
+"say": "On a fait comme ça.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "On fait comme ça.",
+"tag": "passé composé"
 },
 {
 "fr": "la maladie",
@@ -10366,6 +10613,19 @@
 ]
 },
 {
+"fr": "Je me suis ennuyé.",
+"en": "I was bored.",
+"nl": "Ik heb me verveeld.",
+"say": "Je me suis ennuyé.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je m'ennuie.",
+"tag": "passé composé"
+},
+{
 "fr": "le couple",
 "en": "couple",
 "nl": "stel",
@@ -10449,6 +10709,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "J'ai eu mal à la tête toute la journée.",
+"en": "I had a headache all day.",
+"nl": "Ik heb de hele dag hoofdpijn gehad.",
+"say": "J'ai eu mal à la tête toute la journée.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "J'ai mal à la tête.",
+"tag": "passé composé"
 },
 {
 "fr": "étudier",
@@ -10619,6 +10892,19 @@
 ]
 },
 {
+"fr": "Il a fait beau hier.",
+"en": "The weather was nice yesterday.",
+"nl": "Het was gisteren mooi weer.",
+"say": "Il a fait beau hier.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Il fait beau aujourd'hui.",
+"tag": "passé composé"
+},
+{
 "fr": "planter",
 "en": "to plant",
 "nl": "planten",
@@ -10705,6 +10991,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "Il a plu toute la journée.",
+"en": "It rained all day.",
+"nl": "Het heeft de hele dag geregend.",
+"say": "Il a plu toute la journée.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Il pleut encore.",
+"tag": "passé composé"
 },
 {
 "fr": "la connaissance",
@@ -10876,6 +11175,19 @@
 ]
 },
 {
+"fr": "Je suis revenu.",
+"en": "I came back.",
+"nl": "Ik ben teruggekomen.",
+"say": "Je suis revenu.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je reviens tout de suite.",
+"tag": "passé composé"
+},
+{
 "fr": "l'aventure (f)",
 "en": "adventure",
 "nl": "avontuur",
@@ -10967,6 +11279,19 @@
 ]
 },
 {
+"fr": "Je me suis couché tard.",
+"en": "I went to bed late.",
+"nl": "Ik ben laat naar bed gegaan.",
+"say": "Je me suis couché tard.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je vais me coucher.",
+"tag": "passé composé"
+},
+{
 "fr": "le miracle",
 "en": "miracle",
 "nl": "wonder",
@@ -11055,6 +11380,19 @@
 ]
 },
 {
+"fr": "Qu'est-ce que tu as mangé ?",
+"en": "What did you eat?",
+"nl": "Wat heb je gegeten?",
+"say": "Qu'est-ce que tu as mangé ?",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Qu'est-ce qu'on mange ce soir ?",
+"tag": "passé composé"
+},
+{
 "fr": "dresser",
 "en": "to set up, to train",
 "nl": "opzetten, africhten",
@@ -11139,6 +11477,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "On a commandé une pizza.",
+"en": "We ordered a pizza.",
+"nl": "We hebben een pizza besteld.",
+"say": "On a commandé une pizza.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "On commande une pizza ?",
+"tag": "passé composé"
 },
 {
 "fr": "la vache",
@@ -11397,6 +11748,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "J'ai pas compris.",
+"en": "I didn't understand.",
+"nl": "Ik heb het niet begrepen.",
+"say": "J'ai pas compris.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je comprends pas.",
+"tag": "passé composé"
 },
 {
 "fr": "la valeur",
@@ -11848,6 +12212,19 @@
 ]
 },
 {
+"fr": "J'ai appris le français à l'école.",
+"en": "I learned French at school.",
+"nl": "Ik heb Frans geleerd op school.",
+"say": "J'ai appris le français à l'école.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "J'apprends le français.",
+"tag": "passé composé"
+},
+{
 "fr": "commun / commune",
 "en": "common, shared",
 "nl": "gemeenschappelijk",
@@ -12281,6 +12658,19 @@
 ]
 },
 {
+"fr": "Je t'ai appelé.",
+"en": "I called you.",
+"nl": "Ik heb je gebeld.",
+"say": "Je t'ai appelé.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je te rappelle.",
+"tag": "passé composé"
+},
+{
 "fr": "le fantôme",
 "en": "ghost",
 "nl": "spook",
@@ -12361,6 +12751,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "Tu m'as envoyé l'adresse ?",
+"en": "Did you send me the address?",
+"nl": "Heb je me het adres gestuurd?",
+"say": "Tu m'as envoyé l'adresse ?",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Tu peux m'envoyer l'adresse ?",
+"tag": "passé composé"
 },
 {
 "fr": "en avoir marre",
@@ -12447,6 +12850,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "Je t'ai envoyé un message.",
+"en": "I sent you a text.",
+"nl": "Ik heb je een berichtje gestuurd.",
+"say": "Je t'ai envoyé un message.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je t'envoie un message.",
+"tag": "passé composé"
 },
 {
 "fr": "l'expression (f)",
@@ -12624,6 +13040,19 @@
 ]
 },
 {
+"fr": "J'ai eu une longue réunion.",
+"en": "I had a long meeting.",
+"nl": "Ik heb een lange vergadering gehad.",
+"say": "J'ai eu une longue réunion.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je suis en réunion.",
+"tag": "passé composé"
+},
+{
 "fr": "superbe",
 "en": "superb",
 "nl": "schitterend",
@@ -12793,6 +13222,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "J'ai travaillé de chez moi.",
+"en": "I worked from home.",
+"nl": "Ik heb thuisgewerkt.",
+"say": "J'ai travaillé de chez moi.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je suis en télétravail aujourd'hui.",
+"tag": "passé composé"
 },
 {
 "fr": "joindre",
@@ -12975,6 +13417,19 @@
 ]
 },
 {
+"fr": "J'ai dû partir.",
+"en": "I had to leave.",
+"nl": "Ik moest weg.",
+"say": "J'ai dû partir.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je dois y aller.",
+"tag": "passé composé"
+},
+{
 "fr": "le cuir",
 "en": "leather",
 "nl": "leer",
@@ -13152,6 +13607,19 @@
 ]
 },
 {
+"fr": "J'ai pris rendez-vous.",
+"en": "I made an appointment.",
+"nl": "Ik heb een afspraak gemaakt.",
+"say": "J'ai pris rendez-vous.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je voudrais prendre rendez-vous.",
+"tag": "passé composé"
+},
+{
 "fr": "réserver",
 "en": "to book, to reserve",
 "nl": "reserveren",
@@ -13322,6 +13790,19 @@
 ]
 },
 {
+"fr": "J'ai été malade.",
+"en": "I've been ill.",
+"nl": "Ik ben ziek geweest.",
+"say": "J'ai été malade.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je suis malade.",
+"tag": "passé composé"
+},
+{
 "fr": "claquer",
 "en": "to slam, to bang",
 "nl": "dichtslaan",
@@ -13401,6 +13882,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "J'ai eu de la fièvre.",
+"en": "I had a temperature.",
+"nl": "Ik heb koorts gehad.",
+"say": "J'ai eu de la fièvre.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "J'ai de la fièvre.",
+"tag": "passé composé"
 },
 {
 "fr": "le sorcier / la sorcière",
@@ -13750,6 +14244,19 @@
 ]
 },
 {
+"fr": "Tu as bu quelque chose ?",
+"en": "Did you have something to drink?",
+"nl": "Heb je iets gedronken?",
+"say": "Tu as bu quelque chose ?",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Tu veux boire quelque chose ?",
+"tag": "passé composé"
+},
+{
 "fr": "déchirer",
 "en": "to tear",
 "nl": "scheuren",
@@ -13919,6 +14426,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "Tu m'as beaucoup aidé, merci.",
+"en": "You helped me a lot, thanks.",
+"nl": "Je hebt me veel geholpen, dank je.",
+"say": "Tu m'as beaucoup aidé, merci.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je peux t'aider ?",
+"tag": "passé composé"
 },
 {
 "fr": "la coupe",
@@ -14427,6 +14947,19 @@
 ]
 },
 {
+"fr": "Je me suis levé tôt.",
+"en": "I got up early.",
+"nl": "Ik ben vroeg opgestaan.",
+"say": "Je me suis levé tôt.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je me lève tôt demain.",
+"tag": "passé composé"
+},
+{
 "fr": "le principe",
 "en": "principle",
 "nl": "principe",
@@ -14515,6 +15048,19 @@
 ]
 },
 {
+"fr": "Je suis parti au travail.",
+"en": "I left for work.",
+"nl": "Ik ben naar mijn werk vertrokken.",
+"say": "Je suis parti au travail.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je pars au travail.",
+"tag": "passé composé"
+},
+{
 "fr": "l'écrivain (m)",
 "en": "writer",
 "nl": "schrijver",
@@ -14596,6 +15142,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "Je suis rentré vers six heures.",
+"en": "I got home around six.",
+"nl": "Ik ben rond zes uur thuisgekomen.",
+"say": "Je suis rentré vers six heures.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je rentre vers six heures.",
+"tag": "passé composé"
 },
 {
 "fr": "inspirer",
@@ -14683,6 +15242,19 @@
 ]
 },
 {
+"fr": "J'ai fait les courses.",
+"en": "I did the shopping.",
+"nl": "Ik heb boodschappen gedaan.",
+"say": "J'ai fait les courses.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je fais les courses.",
+"tag": "passé composé"
+},
+{
 "fr": "envahir",
 "en": "to invade",
 "nl": "binnenvallen",
@@ -14766,6 +15338,19 @@
 ]
 },
 {
+"fr": "J'ai pris une douche.",
+"en": "I took a shower.",
+"nl": "Ik heb gedoucht.",
+"say": "J'ai pris une douche.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je prends une douche.",
+"tag": "passé composé"
+},
+{
 "fr": "conseiller",
 "en": "to advise",
 "nl": "adviseren",
@@ -14846,6 +15431,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "J'ai fait à manger.",
+"en": "I made dinner.",
+"nl": "Ik heb gekookt.",
+"say": "J'ai fait à manger.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je fais à manger.",
+"tag": "passé composé"
 },
 {
 "fr": "furieux / furieuse",
@@ -14937,6 +15535,19 @@
 ]
 },
 {
+"fr": "J'ai fait la lessive.",
+"en": "I did the laundry.",
+"nl": "Ik heb de was gedaan.",
+"say": "J'ai fait la lessive.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je dois faire la lessive.",
+"tag": "passé composé"
+},
+{
 "fr": "l'échange (m)",
 "en": "exchange",
 "nl": "uitwisseling",
@@ -15020,6 +15631,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "J'ai fait un tour.",
+"en": "I went for a walk.",
+"nl": "Ik heb een rondje gelopen.",
+"say": "J'ai fait un tour.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je vais faire un tour.",
+"tag": "passé composé"
 },
 {
 "fr": "britannique",
@@ -15107,6 +15731,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "Je suis resté à la maison.",
+"en": "I stayed at home.",
+"nl": "Ik ben thuisgebleven.",
+"say": "Je suis resté à la maison.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je suis à la maison.",
+"tag": "passé composé"
 },
 {
 "fr": "la manche",
@@ -15445,6 +16082,19 @@
 ]
 },
 {
+"fr": "J'ai adoré !",
+"en": "I loved it!",
+"nl": "Ik vond het geweldig!",
+"say": "J'ai adoré !",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "J'adore ça.",
+"tag": "passé composé"
+},
+{
 "fr": "la sueur",
 "en": "sweat",
 "nl": "zweet",
@@ -15531,6 +16181,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "J'ai pas trop aimé.",
+"en": "I didn't really like it.",
+"nl": "Ik vond het niet zo leuk.",
+"say": "J'ai pas trop aimé.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "J'aime pas trop ça.",
+"tag": "passé composé"
 },
 {
 "fr": "contempler",
@@ -16293,6 +16956,20 @@
 ]
 },
 {
+"fr": "J'ai trouvé ça super.",
+"en": "I thought it was great.",
+"nl": "Ik vond het super.",
+"say": "J'ai trouvé ça super.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je trouve que c'est une bonne idée.",
+"tag": "passé composé",
+"hint": "casual"
+},
+{
 "fr": "l'employé / l'employée",
 "en": "employee",
 "nl": "werknemer",
@@ -16641,6 +17318,19 @@
 ]
 },
 {
+"fr": "Qu'est-ce qui s'est passé ?",
+"en": "What happened?",
+"nl": "Wat is er gebeurd?",
+"say": "Qu'est-ce qui s'est passé ?",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Qu'est-ce qui se passe ?",
+"tag": "passé composé"
+},
+{
 "fr": "le menton",
 "en": "chin",
 "nl": "kin",
@@ -16726,6 +17416,19 @@
 ]
 },
 {
+"fr": "Qu'est-ce que tu as fait ce week-end ?",
+"en": "What did you do this weekend?",
+"nl": "Wat heb je dit weekend gedaan?",
+"say": "Qu'est-ce que tu as fait ce week-end ?",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Qu'est-ce que tu fais ?",
+"tag": "passé composé"
+},
+{
 "fr": "signaler",
 "en": "to report, to point out",
 "nl": "melden",
@@ -16805,6 +17508,20 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "T'as pris quoi ?",
+"en": "What did you get?",
+"nl": "Wat heb je genomen?",
+"say": "T'as pris quoi ?",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Tu veux quoi ?",
+"tag": "passé composé",
+"hint": "casual"
 },
 {
 "fr": "l'habit (m)",
@@ -17512,6 +18229,19 @@
 ]
 },
 {
+"fr": "Quelqu'un a appelé ?",
+"en": "Did anyone call?",
+"nl": "Heeft er iemand gebeld?",
+"say": "Quelqu'un a appelé ?",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Il y a quelqu'un ?",
+"tag": "passé composé"
+},
+{
 "fr": "percer",
 "en": "to pierce",
 "nl": "doorboren",
@@ -17592,6 +18322,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "Ça a coûté combien ?",
+"en": "How much did it cost?",
+"nl": "Hoeveel heeft het gekost?",
+"say": "Ça a coûté combien ?",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Ça coûte combien, le billet ?",
+"tag": "passé composé"
 },
 {
 "fr": "la cabine",
@@ -18524,6 +19267,19 @@
 ]
 },
 {
+"fr": "Tu m'as manqué !",
+"en": "I missed you!",
+"nl": "Ik heb je gemist!",
+"say": "Tu m'as manqué !",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Tu me manques.",
+"tag": "passé composé"
+},
+{
 "fr": "la tempête",
 "en": "storm",
 "nl": "storm",
@@ -18779,6 +19535,19 @@
 ]
 },
 {
+"fr": "Il a plu cette nuit.",
+"en": "It rained last night.",
+"nl": "Het heeft vannacht geregend.",
+"say": "Il a plu cette nuit.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Il va pleuvoir.",
+"tag": "passé composé"
+},
+{
 "fr": "siffler",
 "en": "to whistle",
 "nl": "fluiten",
@@ -18869,6 +19638,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "Il y a eu beaucoup de vent.",
+"en": "It was very windy.",
+"nl": "Het heeft hard gewaaid.",
+"say": "Il y a eu beaucoup de vent.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Il y a du vent.",
+"tag": "passé composé"
 },
 {
 "fr": "serré / serrée",
@@ -19468,6 +20250,19 @@
 ]
 },
 {
+"fr": "J'ai goûté, c'est délicieux.",
+"en": "I tasted it, it's delicious.",
+"nl": "Ik heb geproefd, het is heerlijk.",
+"say": "J'ai goûté, c'est délicieux.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je peux goûter ?",
+"tag": "passé composé"
+},
+{
 "fr": "s'écrouler",
 "en": "to collapse",
 "nl": "instorten",
@@ -20053,6 +20848,19 @@
 ]
 },
 {
+"fr": "J'ai réfléchi.",
+"en": "I've thought about it.",
+"nl": "Ik heb erover nagedacht.",
+"say": "J'ai réfléchi.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je vais réfléchir.",
+"tag": "passé composé"
+},
+{
 "fr": "ressortir",
 "en": "to go out again, to stand out",
 "nl": "weer naar buiten gaan, opvallen",
@@ -20135,6 +20943,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "Tu as fermé la porte ?",
+"en": "Did you close the door?",
+"nl": "Heb je de deur dichtgedaan?",
+"say": "Tu as fermé la porte ?",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Tu peux fermer la porte ?",
+"tag": "passé composé"
 },
 {
 "fr": "l'ouverture (f)",
@@ -20392,6 +21213,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "J'ai trouvé mon téléphone !",
+"en": "I found my phone!",
+"nl": "Ik heb mijn telefoon gevonden!",
+"say": "J'ai trouvé mon téléphone !",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Où est mon téléphone ?",
+"tag": "passé composé"
 },
 {
 "fr": "le mouton",
@@ -20820,6 +21654,19 @@
 ]
 },
 {
+"fr": "Vous êtes allés où ?",
+"en": "Where did you go?",
+"nl": "Waar zijn jullie heen geweest?",
+"say": "Vous êtes allés où ?",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "On va où ?",
+"tag": "passé composé"
+},
+{
 "fr": "développer",
 "en": "to develop",
 "nl": "ontwikkelen",
@@ -20986,6 +21833,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "On a attendu vingt minutes.",
+"en": "We waited twenty minutes.",
+"nl": "We hebben twintig minuten gewacht.",
+"say": "On a attendu vingt minutes.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "On attend depuis vingt minutes.",
+"tag": "passé composé"
 },
 {
 "fr": "la déclaration",
@@ -21334,6 +22194,19 @@
 ]
 },
 {
+"fr": "J'ai chargé mon téléphone.",
+"en": "I charged my phone.",
+"nl": "Ik heb mijn telefoon opgeladen.",
+"say": "J'ai chargé mon téléphone.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je peux charger mon téléphone ?",
+"tag": "passé composé"
+},
+{
 "fr": "l'anneau (m)",
 "en": "band, hoop",
 "nl": "kring, band",
@@ -21415,6 +22288,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "On a réservé une table.",
+"en": "We booked a table.",
+"nl": "We hebben een tafel gereserveerd.",
+"say": "On a réservé une table.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "On peut réserver ?",
+"tag": "passé composé"
 },
 {
 "fr": "l'opéra (m)",
@@ -21590,6 +22476,19 @@
 ]
 },
 {
+"fr": "J'ai commencé à neuf heures.",
+"en": "I started at nine.",
+"nl": "Ik ben om negen uur begonnen.",
+"say": "J'ai commencé à neuf heures.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "Je commence à neuf heures.",
+"tag": "passé composé"
+},
+{
 "fr": "la panne",
 "en": "breakdown",
 "nl": "panne",
@@ -21677,6 +22576,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "J'ai beaucoup travaillé aujourd'hui.",
+"en": "I worked a lot today.",
+"nl": "Ik heb vandaag veel gewerkt.",
+"say": "J'ai beaucoup travaillé aujourd'hui.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "J'ai beaucoup de travail.",
+"tag": "passé composé"
 },
 {
 "fr": "la découverte",
@@ -21846,6 +22758,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "On en a parlé hier.",
+"en": "We talked about it yesterday.",
+"nl": "We hebben het er gisteren over gehad.",
+"say": "On en a parlé hier.",
+"type": "sentence",
+"tense": "pc",
+"sets": [
+"sentences"
+],
+"verb": "On en parle demain ?",
+"tag": "passé composé"
 },
 {
 "fr": "modeste",
