@@ -4403,6 +4403,19 @@
 "tag": "passé composé"
 },
 {
+"fr": "Je paierai par carte.",
+"en": "I'll pay by card.",
+"nl": "Ik betaal met de kaart.",
+"say": "Je paierai par carte.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Je peux payer par carte ?",
+"tag": "futur simple"
+},
+{
 "fr": "au revoir",
 "en": "goodbye",
 "nl": "tot ziens",
@@ -6102,6 +6115,19 @@
 "tag": "passé composé"
 },
 {
+"fr": "Le train aura du retard.",
+"en": "The train will be delayed.",
+"nl": "De trein krijgt vertraging.",
+"say": "Le train aura du retard.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Le train a du retard.",
+"tag": "futur simple"
+},
+{
 "fr": "vivant / vivante",
 "en": "alive",
 "nl": "levend",
@@ -6191,6 +6217,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "Je serai à la gare à huit heures.",
+"en": "I'll be at the station at eight.",
+"nl": "Ik ben om acht uur op het station.",
+"say": "Je serai à la gare à huit heures.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Je suis à la gare.",
+"tag": "futur simple"
 },
 {
 "fr": "le jardin",
@@ -6288,6 +6327,19 @@
 ],
 "verb": "On prend un taxi ?",
 "tag": "passé composé"
+},
+{
+"fr": "On prendra un taxi.",
+"en": "We'll take a taxi.",
+"nl": "We nemen wel een taxi.",
+"say": "On prendra un taxi.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "On prend un taxi ?",
+"tag": "futur simple"
 },
 {
 "fr": "humain / humaine",
@@ -6536,6 +6588,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "Ça ira.",
+"en": "It'll be fine.",
+"nl": "Het komt wel goed.",
+"say": "Ça ira.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Ça marche.",
+"tag": "futur simple"
 },
 {
 "fr": "la cour",
@@ -6984,6 +7049,19 @@
 ]
 },
 {
+"fr": "Je te dirai.",
+"en": "I'll let you know.",
+"nl": "Ik laat het je weten.",
+"say": "Je te dirai.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Je sais pas.",
+"tag": "futur simple"
+},
+{
 "fr": "le passé",
 "en": "the past",
 "nl": "het verleden",
@@ -7155,6 +7233,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "On verra.",
+"en": "We'll see.",
+"nl": "We zien wel.",
+"say": "On verra.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Ça dépend.",
+"tag": "futur simple"
 },
 {
 "fr": "le départ",
@@ -7416,6 +7507,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "Ce sera génial !",
+"en": "It'll be great!",
+"nl": "Het wordt geweldig!",
+"say": "Ce sera génial !",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "C'est génial !",
+"tag": "futur simple"
 },
 {
 "fr": "le conseil",
@@ -8600,6 +8704,19 @@
 ]
 },
 {
+"fr": "Tu seras libre samedi ?",
+"en": "Will you be free on Saturday?",
+"nl": "Ben je zaterdag vrij?",
+"say": "Tu seras libre samedi ?",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Tu es libre ce soir ?",
+"tag": "futur simple"
+},
+{
 "fr": "le vêtement",
 "en": "piece of clothing",
 "nl": "kledingstuk",
@@ -8778,6 +8895,19 @@
 "tag": "passé composé"
 },
 {
+"fr": "On se verra la semaine prochaine.",
+"en": "We'll see each other next week.",
+"nl": "We zien elkaar volgende week.",
+"say": "On se verra la semaine prochaine.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "On se voit demain ?",
+"tag": "futur simple"
+},
+{
 "fr": "pur / pure",
 "en": "pure",
 "nl": "zuiver",
@@ -8953,6 +9083,19 @@
 ]
 },
 {
+"fr": "On se retrouvera devant le cinéma.",
+"en": "We'll meet in front of the cinema.",
+"nl": "We spreken af voor de bioscoop.",
+"say": "On se retrouvera devant le cinéma.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "On se retrouve devant le cinéma.",
+"tag": "futur simple"
+},
+{
 "fr": "la page",
 "en": "page",
 "nl": "pagina",
@@ -9048,6 +9191,19 @@
 ],
 "verb": "Je peux pas ce soir.",
 "tag": "passé composé"
+},
+{
+"fr": "Je pourrai venir demain.",
+"en": "I'll be able to come tomorrow.",
+"nl": "Ik kan morgen wel komen.",
+"say": "Je pourrai venir demain.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Je peux pas ce soir.",
+"tag": "futur simple"
 },
 {
 "fr": "remplir",
@@ -9221,6 +9377,19 @@
 ]
 },
 {
+"fr": "Je serai un peu en retard.",
+"en": "I'll be a bit late.",
+"nl": "Ik ben iets later.",
+"say": "Je serai un peu en retard.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Je suis en retard, désolé !",
+"tag": "futur simple"
+},
+{
 "fr": "l'herbe (f)",
 "en": "grass",
 "nl": "gras",
@@ -9321,6 +9490,19 @@
 "tag": "passé composé"
 },
 {
+"fr": "J'arriverai vers huit heures.",
+"en": "I'll arrive around eight.",
+"nl": "Ik kom rond acht uur aan.",
+"say": "J'arriverai vers huit heures.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "J'arrive dans cinq minutes.",
+"tag": "futur simple"
+},
+{
 "fr": "devant",
 "en": "in front of",
 "nl": "vóór",
@@ -9407,6 +9589,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "Tu seras où ?",
+"en": "Where will you be?",
+"nl": "Waar ben je dan?",
+"say": "Tu seras où ?",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Tu es où ?",
+"tag": "futur simple"
 },
 {
 "fr": "le métier",
@@ -9506,6 +9701,19 @@
 ],
 "verb": "Je t'attends devant.",
 "tag": "passé composé"
+},
+{
+"fr": "Je t'attendrai devant.",
+"en": "I'll wait for you out front.",
+"nl": "Ik zal voor de deur op je wachten.",
+"say": "Je t'attendrai devant.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Je t'attends devant.",
+"tag": "futur simple"
 },
 {
 "fr": "le toit",
@@ -10804,6 +11012,19 @@
 ]
 },
 {
+"fr": "Ça ira mieux demain.",
+"en": "It'll be better tomorrow.",
+"nl": "Morgen gaat het beter.",
+"say": "Ça ira mieux demain.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Ça va mieux ?",
+"tag": "futur simple"
+},
+{
 "fr": "saluer",
 "en": "to greet",
 "nl": "begroeten",
@@ -10905,6 +11126,19 @@
 "tag": "passé composé"
 },
 {
+"fr": "Il fera beau demain.",
+"en": "It'll be nice tomorrow.",
+"nl": "Het wordt morgen mooi weer.",
+"say": "Il fera beau demain.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Il fait beau aujourd'hui.",
+"tag": "futur simple"
+},
+{
 "fr": "planter",
 "en": "to plant",
 "nl": "planten",
@@ -11004,6 +11238,19 @@
 ],
 "verb": "Il pleut encore.",
 "tag": "passé composé"
+},
+{
+"fr": "Il pleuvra ce week-end.",
+"en": "It'll rain this weekend.",
+"nl": "Het gaat dit weekend regenen.",
+"say": "Il pleuvra ce week-end.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Il pleut encore.",
+"tag": "futur simple"
 },
 {
 "fr": "la connaissance",
@@ -11186,6 +11433,19 @@
 ],
 "verb": "Je reviens tout de suite.",
 "tag": "passé composé"
+},
+{
+"fr": "Je reviendrai demain.",
+"en": "I'll come back tomorrow.",
+"nl": "Ik kom morgen terug.",
+"say": "Je reviendrai demain.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Je reviens tout de suite.",
+"tag": "futur simple"
 },
 {
 "fr": "l'aventure (f)",
@@ -11492,6 +11752,19 @@
 "tag": "passé composé"
 },
 {
+"fr": "On commandera une pizza.",
+"en": "We'll order a pizza.",
+"nl": "We bestellen wel een pizza.",
+"say": "On commandera une pizza.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "On commande une pizza ?",
+"tag": "futur simple"
+},
+{
 "fr": "la vache",
 "en": "cow",
 "nl": "koe",
@@ -11761,6 +12034,19 @@
 ],
 "verb": "Je comprends pas.",
 "tag": "passé composé"
+},
+{
+"fr": "Tu comprendras plus tard.",
+"en": "You'll understand later.",
+"nl": "Later begrijp je het wel.",
+"say": "Tu comprendras plus tard.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Je comprends pas.",
+"tag": "futur simple"
 },
 {
 "fr": "la valeur",
@@ -12225,6 +12511,19 @@
 "tag": "passé composé"
 },
 {
+"fr": "Je parlerai mieux français l'année prochaine.",
+"en": "I'll speak better French next year.",
+"nl": "Volgend jaar spreek ik beter Frans.",
+"say": "Je parlerai mieux français l'année prochaine.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "J'apprends le français.",
+"tag": "futur simple"
+},
+{
 "fr": "commun / commune",
 "en": "common, shared",
 "nl": "gemeenschappelijk",
@@ -12671,6 +12970,19 @@
 "tag": "passé composé"
 },
 {
+"fr": "Je te rappellerai demain.",
+"en": "I'll call you back tomorrow.",
+"nl": "Ik bel je morgen terug.",
+"say": "Je te rappellerai demain.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Je te rappelle.",
+"tag": "futur simple"
+},
+{
 "fr": "le fantôme",
 "en": "ghost",
 "nl": "spook",
@@ -12865,6 +13177,19 @@
 "tag": "passé composé"
 },
 {
+"fr": "Je t'enverrai un message plus tard.",
+"en": "I'll text you later.",
+"nl": "Ik stuur je straks een berichtje.",
+"say": "Je t'enverrai un message plus tard.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Je t'envoie un message.",
+"tag": "futur simple"
+},
+{
 "fr": "l'expression (f)",
 "en": "expression",
 "nl": "uitdrukking",
@@ -13053,6 +13378,19 @@
 "tag": "passé composé"
 },
 {
+"fr": "Je serai en réunion tout l'après-midi.",
+"en": "I'll be in a meeting all afternoon.",
+"nl": "Ik zit de hele middag in een vergadering.",
+"say": "Je serai en réunion tout l'après-midi.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Je suis en réunion.",
+"tag": "futur simple"
+},
+{
 "fr": "superbe",
 "en": "superb",
 "nl": "schitterend",
@@ -13235,6 +13573,19 @@
 ],
 "verb": "Je suis en télétravail aujourd'hui.",
 "tag": "passé composé"
+},
+{
+"fr": "Je serai en télétravail demain.",
+"en": "I'll be working from home tomorrow.",
+"nl": "Ik werk morgen thuis.",
+"say": "Je serai en télétravail demain.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Je suis en télétravail aujourd'hui.",
+"tag": "futur simple"
 },
 {
 "fr": "joindre",
@@ -13428,6 +13779,19 @@
 ],
 "verb": "Je dois y aller.",
 "tag": "passé composé"
+},
+{
+"fr": "Je devrai partir tôt.",
+"en": "I'll have to leave early.",
+"nl": "Ik moet vroeg weg.",
+"say": "Je devrai partir tôt.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Je dois y aller.",
+"tag": "futur simple"
 },
 {
 "fr": "le cuir",
@@ -14960,6 +15324,19 @@
 "tag": "passé composé"
 },
 {
+"fr": "Je me lèverai tôt.",
+"en": "I'll get up early.",
+"nl": "Ik sta vroeg op.",
+"say": "Je me lèverai tôt.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Je me lève tôt demain.",
+"tag": "futur simple"
+},
+{
 "fr": "le principe",
 "en": "principle",
 "nl": "principe",
@@ -15061,6 +15438,19 @@
 "tag": "passé composé"
 },
 {
+"fr": "Je partirai à sept heures.",
+"en": "I'll leave at seven.",
+"nl": "Ik vertrek om zeven uur.",
+"say": "Je partirai à sept heures.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Je pars au travail.",
+"tag": "futur simple"
+},
+{
 "fr": "l'écrivain (m)",
 "en": "writer",
 "nl": "schrijver",
@@ -15155,6 +15545,19 @@
 ],
 "verb": "Je rentre vers six heures.",
 "tag": "passé composé"
+},
+{
+"fr": "Je rentrerai tard ce soir.",
+"en": "I'll be home late tonight.",
+"nl": "Ik ben vanavond laat thuis.",
+"say": "Je rentrerai tard ce soir.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Je rentre vers six heures.",
+"tag": "futur simple"
 },
 {
 "fr": "inspirer",
@@ -15253,6 +15656,19 @@
 ],
 "verb": "Je fais les courses.",
 "tag": "passé composé"
+},
+{
+"fr": "Je ferai les courses samedi.",
+"en": "I'll do the shopping on Saturday.",
+"nl": "Ik doe zaterdag boodschappen.",
+"say": "Je ferai les courses samedi.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Je fais les courses.",
+"tag": "futur simple"
 },
 {
 "fr": "envahir",
@@ -15446,6 +15862,19 @@
 "tag": "passé composé"
 },
 {
+"fr": "Je ferai à manger ce soir.",
+"en": "I'll cook tonight.",
+"nl": "Ik kook vanavond.",
+"say": "Je ferai à manger ce soir.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Je fais à manger.",
+"tag": "futur simple"
+},
+{
 "fr": "furieux / furieuse",
 "en": "furious",
 "nl": "woedend",
@@ -15546,6 +15975,19 @@
 ],
 "verb": "Je dois faire la lessive.",
 "tag": "passé composé"
+},
+{
+"fr": "Je ferai la lessive demain.",
+"en": "I'll do the laundry tomorrow.",
+"nl": "Ik doe morgen de was.",
+"say": "Je ferai la lessive demain.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Je dois faire la lessive.",
+"tag": "futur simple"
 },
 {
 "fr": "l'échange (m)",
@@ -15744,6 +16186,19 @@
 ],
 "verb": "Je suis à la maison.",
 "tag": "passé composé"
+},
+{
+"fr": "Je serai à la maison ce soir.",
+"en": "I'll be home tonight.",
+"nl": "Ik ben vanavond thuis.",
+"say": "Je serai à la maison ce soir.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Je suis à la maison.",
+"tag": "futur simple"
 },
 {
 "fr": "la manche",
@@ -16537,6 +16992,19 @@
 ]
 },
 {
+"fr": "Ce sera moins cher en soldes.",
+"en": "It'll be cheaper in the sales.",
+"nl": "In de uitverkoop is het goedkoper.",
+"say": "Ce sera moins cher en soldes.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "C'est trop cher.",
+"tag": "futur simple"
+},
+{
 "fr": "l'apparence (f)",
 "en": "appearance",
 "nl": "uiterlijk, schijn",
@@ -16706,6 +17174,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "Je serai content de te voir.",
+"en": "I'll be happy to see you.",
+"nl": "Ik zal blij zijn je te zien.",
+"say": "Je serai content de te voir.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Je suis content.",
+"tag": "futur simple"
 },
 {
 "fr": "le chiffre",
@@ -17429,6 +17910,19 @@
 "tag": "passé composé"
 },
 {
+"fr": "Qu'est-ce que tu feras ce week-end ?",
+"en": "What will you do this weekend?",
+"nl": "Wat ga je dit weekend doen?",
+"say": "Qu'est-ce que tu feras ce week-end ?",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Qu'est-ce que tu fais ?",
+"tag": "futur simple"
+},
+{
 "fr": "signaler",
 "en": "to report, to point out",
 "nl": "melden",
@@ -17693,6 +18187,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "Tu auras le temps demain ?",
+"en": "Will you have time tomorrow?",
+"nl": "Heb je morgen tijd?",
+"say": "Tu auras le temps demain ?",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Tu as le temps ?",
+"tag": "futur simple"
 },
 {
 "fr": "le boulevard",
@@ -19280,6 +19787,19 @@
 "tag": "passé composé"
 },
 {
+"fr": "Tu me manqueras.",
+"en": "I'll miss you.",
+"nl": "Ik zal je missen.",
+"say": "Tu me manqueras.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Tu me manques.",
+"tag": "futur simple"
+},
+{
 "fr": "la tempête",
 "en": "storm",
 "nl": "storm",
@@ -19651,6 +20171,19 @@
 ],
 "verb": "Il y a du vent.",
 "tag": "passé composé"
+},
+{
+"fr": "Il y aura du vent demain.",
+"en": "It'll be windy tomorrow.",
+"nl": "Het gaat morgen waaien.",
+"say": "Il y aura du vent demain.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Il y a du vent.",
+"tag": "futur simple"
 },
 {
 "fr": "serré / serrée",
@@ -21667,6 +22200,19 @@
 "tag": "passé composé"
 },
 {
+"fr": "On ira où ?",
+"en": "Where will we go?",
+"nl": "Waar gaan we dan heen?",
+"say": "On ira où ?",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "On va où ?",
+"tag": "futur simple"
+},
+{
 "fr": "développer",
 "en": "to develop",
 "nl": "ontwikkelen",
@@ -21748,6 +22294,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "Il y aura du monde.",
+"en": "It'll be busy.",
+"nl": "Het wordt druk.",
+"say": "Il y aura du monde.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Il y a du monde !",
+"tag": "futur simple"
 },
 {
 "fr": "distraire",
@@ -22019,6 +22578,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "Ce sera ouvert lundi ?",
+"en": "Will it be open on Monday?",
+"nl": "Is het maandag open?",
+"say": "Ce sera ouvert lundi ?",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "C'est ouvert le dimanche ?",
+"tag": "futur simple"
 },
 {
 "fr": "tiède",
@@ -22303,6 +22875,19 @@
 "tag": "passé composé"
 },
 {
+"fr": "Je réserverai une table.",
+"en": "I'll book a table.",
+"nl": "Ik reserveer een tafel.",
+"say": "Je réserverai une table.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "On peut réserver ?",
+"tag": "futur simple"
+},
+{
 "fr": "l'opéra (m)",
 "en": "opera",
 "nl": "opera",
@@ -22489,6 +23074,19 @@
 "tag": "passé composé"
 },
 {
+"fr": "Je commencerai à huit heures demain.",
+"en": "I'll start at eight tomorrow.",
+"nl": "Ik begin morgen om acht uur.",
+"say": "Je commencerai à huit heures demain.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "Je commence à neuf heures.",
+"tag": "futur simple"
+},
+{
 "fr": "la panne",
 "en": "breakdown",
 "nl": "panne",
@@ -22589,6 +23187,19 @@
 ],
 "verb": "J'ai beaucoup de travail.",
 "tag": "passé composé"
+},
+{
+"fr": "J'aurai plus de temps la semaine prochaine.",
+"en": "I'll have more time next week.",
+"nl": "Ik heb volgende week meer tijd.",
+"say": "J'aurai plus de temps la semaine prochaine.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "J'ai beaucoup de travail.",
+"tag": "futur simple"
 },
 {
 "fr": "la découverte",
@@ -22773,6 +23384,19 @@
 "tag": "passé composé"
 },
 {
+"fr": "On en parlera demain.",
+"en": "We'll talk about it tomorrow.",
+"nl": "We hebben het er morgen over.",
+"say": "On en parlera demain.",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "On en parle demain ?",
+"tag": "futur simple"
+},
+{
 "fr": "modeste",
 "en": "modest",
 "nl": "bescheiden",
@@ -22943,6 +23567,19 @@
 "sets": [
 "sentences"
 ]
+},
+{
+"fr": "Ce sera prêt quand ?",
+"en": "When will it be ready?",
+"nl": "Wanneer is het klaar?",
+"say": "Ce sera prêt quand ?",
+"type": "sentence",
+"tense": "fut",
+"sets": [
+"sentences"
+],
+"verb": "C'est pour quand ?",
+"tag": "futur simple"
 },
 {
 "fr": "séduire",

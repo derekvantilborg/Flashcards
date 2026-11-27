@@ -13,7 +13,8 @@ Meant to be added to the iPhone Home Screen from Safari.
 - ~250 everyday sentences (A1–A2, `data/sentences.txt`): what people actually say at the bakery, in shops, making plans…
   They're mixed in with the words, or study only them via ⚙︎ → Focus → Everyday sentences.
   71 of them also come in the passé composé (`data/sentences_pc.txt`), unlocked once you know the present-tense
-  sentence (⚙︎ → Words → Everyday sentences → also in passé composé).
+  sentence (⚙︎ → Words → Everyday sentences → also in passé composé). 49 also come in the futur simple
+  (`data/sentences_fut.txt`), with their own switch.
 - ☰ Word list: every card you've answered, lowest accuracy first (tap a word to hear it).
 - Synonyms that fit the same front (e.g. *le type* / *le mec*) are listed in `data/also.txt`; the back of each
   card then says "Also right: …".

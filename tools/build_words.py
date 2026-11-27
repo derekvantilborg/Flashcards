@@ -275,32 +275,36 @@ def main(lexique, n):
             en += " (casual)"
         sentences.append({"fr": fr, "en": en, "nl": nl, "say": re.sub(r"\s*\(.*?\)", "", fr).strip(),
                           "type": "sentence", "sets": ["sentences"]})
-    # Passé composé versions (data/sentences_pc.txt): unlocked by their present-tense
-    # sentence ("verb" = the card that unlocks it) and placed right after it.
+    # Other tenses of the sentences (data/sentences_pc.txt, data/sentences_fut.txt): each card is
+    # unlocked by its present-tense sentence ("verb" = the card that unlocks it) and placed right after it.
     base_fr = {c["fr"] for c in sentences}
-    past = {}
-    for ln, line in enumerate((DATA / "sentences_pc.txt").read_text(encoding="utf-8").splitlines(), 1):
-        if not line.strip() or line.startswith("#"):
-            continue
-        parts = [x.strip() for x in line.split(" | ")]
-        if len(parts) not in (4, 5) or not all(parts[:4]):
-            print(f"ERROR sentences_pc.txt:{ln}: bad line: {line}")
-            sys.exit(1)
-        base, fr, en, nl = parts[:4]
-        if base not in base_fr:
-            print(f"ERROR sentences_pc.txt:{ln}: base sentence not in sentences.txt: {base}")
-            sys.exit(1)
-        if fr in known_fr:
-            print(f"ERROR sentences_pc.txt:{ln}: '{fr}' is already a card")
-            sys.exit(1)
-        known_fr.add(fr)
-        if len(parts) == 5 and parts[4] == "fam":
-            en += " (casual)"
-        past[base] = {"fr": fr, "en": en, "nl": nl, "say": fr, "type": "sentence", "tense": "pc",
-                      "sets": ["sentences"], "verb": base, "tag": "passé composé"}
+    extra = {}
+    tense_counts = {}
+    for tense, fname, label in (("pc", "sentences_pc.txt", "passé composé"), ("fut", "sentences_fut.txt", "futur simple")):
+        tense_counts[label] = 0
+        for ln, line in enumerate((DATA / fname).read_text(encoding="utf-8").splitlines(), 1):
+            if not line.strip() or line.startswith("#"):
+                continue
+            parts = [x.strip() for x in line.split(" | ")]
+            if len(parts) not in (4, 5) or not all(parts[:4]):
+                print(f"ERROR {fname}:{ln}: bad line: {line}")
+                sys.exit(1)
+            base, fr, en, nl = parts[:4]
+            if base not in base_fr:
+                print(f"ERROR {fname}:{ln}: base sentence not in sentences.txt: {base}")
+                sys.exit(1)
+            if fr in known_fr:
+                print(f"ERROR {fname}:{ln}: '{fr}' is already a card")
+                sys.exit(1)
+            known_fr.add(fr)
+            if len(parts) == 5 and parts[4] == "fam":
+                en += " (casual)"
+            extra.setdefault(base, []).append({"fr": fr, "en": en, "nl": nl, "say": fr, "type": "sentence",
+                                               "tense": tense, "sets": ["sentences"], "verb": base, "tag": label})
+            tense_counts[label] += 1
 
     def with_past(sentence):
-        return [sentence] + ([past[sentence["fr"]]] if sentence["fr"] in past else [])
+        return [sentence] + extra.get(sentence["fr"], [])
 
     merged, si = [], 0
     for i, w in enumerate(out):
@@ -311,7 +315,7 @@ def main(lexique, n):
     for sentence in sentences[si:]:
         merged += with_past(sentence)
     out = merged
-    print(f"{len(sentences)} everyday sentences + {len(past)} in passé composé")
+    print(f"{len(sentences)} everyday sentences + " + ", ".join(f"{n} in {t}" for t, n in tense_counts.items()))
 
     cards = [move_hints_to_back(c) for c in out + conj]
 

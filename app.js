@@ -17,7 +17,8 @@
 
 const STORE_KEY = 'mots-progress-v1';
 const SETTINGS_KEY = 'mots-settings-v1';
-const DEFAULT_SETTINGS = { noun: true, verb: true, adj: true, other: true, pres: true, pc: false, fut: false, sound: true, autoSpeak: true, focusPrep: false, focusCore: false, focusTop100: false, sentence: true, focusSentences: false, sentencePc: true };
+const DEFAULT_SETTINGS = { noun: true, verb: true, adj: true, other: true, pres: true, pc: false, fut: false, sound: true, autoSpeak: true, focusPrep: false, focusCore: false, focusTop100: false, sentence: true, focusSentences: false, sentencePc: true, sentenceFut: true };
+const SENTENCE_TENSE = { pc: 'sentencePc', fut: 'sentenceFut' }; // switch per sentence tense
 const FOCUS_SETS = { focusPrep: 'prep', focusCore: 'core', focusTop100: 'top100', focusSentences: 'sentences' };
 const MIN = 60e3, HOUR = 60 * MIN, DAY = 24 * HOUR;
 const INTERVALS = [0, 1 * MIN, 5 * MIN, 10 * MIN, 1 * HOUR, 1 * DAY, 3 * DAY, 7 * DAY, 16 * DAY, 35 * DAY, 75 * DAY];
@@ -107,10 +108,10 @@ function typeOn(w) {
   const focus = activeFocus();
   if (focus.length) {
     if (!(w.sets || []).some((s) => focus.includes(s))) return false;
-    if (w.type === 'sentence') return w.tense !== 'pc' || !!settings.sentencePc;
+    if (w.type === 'sentence') return !w.tense || !!settings[SENTENCE_TENSE[w.tense]];
     return w.type !== 'conj' || !!settings[w.tense];
   }
-  if (w.type === 'sentence' && w.tense === 'pc') return settings.sentence !== false && !!settings.sentencePc;
+  if (w.type === 'sentence' && w.tense) return settings.sentence !== false && !!settings[SENTENCE_TENSE[w.tense]];
   return w.type === 'conj' ? settings.verb && settings[w.tense] : settings[w.type] !== false;
 }
 
@@ -465,7 +466,9 @@ function syncSettingsUI() {
   const verbFocus = settings.focusCore || settings.focusTop100;
   $('tenses').classList.toggle('off', !(focused ? verbFocus : settings.verb));
   $('word-types').classList.toggle('focused', focused);
-  $('sentence-pc-row').hidden = !(focused ? settings.focusSentences : settings.sentence !== false);
+  const sentencesOn = focused ? settings.focusSentences : settings.sentence !== false;
+  $('sentence-pc-row').hidden = !sentencesOn;
+  $('sentence-fut-row').hidden = !sentencesOn;
 }
 
 function openSettings() {

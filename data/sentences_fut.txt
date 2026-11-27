@@ -1,0 +1,65 @@
+# Futur simple versions of everyday sentences (data/sentences.txt).
+# Each unlocks once you know its present-tense sentence and comes right after it.
+# Sentences that already use "je vais ..." (the everyday way to talk about the future) have none.
+# Format: base sentence (exactly as in sentences.txt) | futur simple | English | Dutch | fam (optional)
+
+# Plans & arrangements
+Je te rappelle. | Je te rappellerai demain. | I'll call you back tomorrow. | Ik bel je morgen terug.
+Je t'envoie un message. | Je t'enverrai un message plus tard. | I'll text you later. | Ik stuur je straks een berichtje.
+Je reviens tout de suite. | Je reviendrai demain. | I'll come back tomorrow. | Ik kom morgen terug.
+Ça dépend. | On verra. | We'll see. | We zien wel.
+Ça marche. | Ça ira. | It'll be fine. | Het komt wel goed.
+Ça va mieux ? | Ça ira mieux demain. | It'll be better tomorrow. | Morgen gaat het beter.
+Je sais pas. | Je te dirai. | I'll let you know. | Ik laat het je weten.
+Je peux pas ce soir. | Je pourrai venir demain. | I'll be able to come tomorrow. | Ik kan morgen wel komen.
+Je dois y aller. | Je devrai partir tôt. | I'll have to leave early. | Ik moet vroeg weg.
+Tu es libre ce soir ? | Tu seras libre samedi ? | Will you be free on Saturday? | Ben je zaterdag vrij?
+Tu es où ? | Tu seras où ? | Where will you be? | Waar ben je dan?
+J'arrive dans cinq minutes. | J'arriverai vers huit heures. | I'll arrive around eight. | Ik kom rond acht uur aan.
+On se voit demain ? | On se verra la semaine prochaine. | We'll see each other next week. | We zien elkaar volgende week.
+On se retrouve devant le cinéma. | On se retrouvera devant le cinéma. | We'll meet in front of the cinema. | We spreken af voor de bioscoop.
+Je t'attends devant. | Je t'attendrai devant. | I'll wait for you out front. | Ik zal voor de deur op je wachten.
+Je suis en retard, désolé ! | Je serai un peu en retard. | I'll be a bit late. | Ik ben iets later.
+Tu as le temps ? | Tu auras le temps demain ? | Will you have time tomorrow? | Heb je morgen tijd?
+Qu'est-ce que tu fais ? | Qu'est-ce que tu feras ce week-end ? | What will you do this weekend? | Wat ga je dit weekend doen?
+On va où ? | On ira où ? | Where will we go? | Waar gaan we dan heen?
+Je suis content. | Je serai content de te voir. | I'll be happy to see you. | Ik zal blij zijn je te zien.
+Tu me manques. | Tu me manqueras. | I'll miss you. | Ik zal je missen.
+
+# Getting around & going out
+Je suis à la gare. | Je serai à la gare à huit heures. | I'll be at the station at eight. | Ik ben om acht uur op het station.
+Le train a du retard. | Le train aura du retard. | The train will be delayed. | De trein krijgt vertraging.
+On prend un taxi ? | On prendra un taxi. | We'll take a taxi. | We nemen wel een taxi.
+On peut réserver ? | Je réserverai une table. | I'll book a table. | Ik reserveer een tafel.
+Il y a du monde ! | Il y aura du monde. | It'll be busy. | Het wordt druk.
+C'est ouvert le dimanche ? | Ce sera ouvert lundi ? | Will it be open on Monday? | Is het maandag open?
+C'est génial ! | Ce sera génial ! | It'll be great! | Het wordt geweldig!
+
+# Shops & paying
+Je peux payer par carte ? | Je paierai par carte. | I'll pay by card. | Ik betaal met de kaart.
+C'est trop cher. | Ce sera moins cher en soldes. | It'll be cheaper in the sales. | In de uitverkoop is het goedkoper.
+
+# Home & daily routine
+Je suis à la maison. | Je serai à la maison ce soir. | I'll be home tonight. | Ik ben vanavond thuis.
+Je me lève tôt demain. | Je me lèverai tôt. | I'll get up early. | Ik sta vroeg op.
+Je pars au travail. | Je partirai à sept heures. | I'll leave at seven. | Ik vertrek om zeven uur.
+Je rentre vers six heures. | Je rentrerai tard ce soir. | I'll be home late tonight. | Ik ben vanavond laat thuis.
+Je fais les courses. | Je ferai les courses samedi. | I'll do the shopping on Saturday. | Ik doe zaterdag boodschappen.
+Je fais à manger. | Je ferai à manger ce soir. | I'll cook tonight. | Ik kook vanavond.
+Je dois faire la lessive. | Je ferai la lessive demain. | I'll do the laundry tomorrow. | Ik doe morgen de was.
+On commande une pizza ? | On commandera une pizza. | We'll order a pizza. | We bestellen wel een pizza.
+
+# Weather
+Il fait beau aujourd'hui. | Il fera beau demain. | It'll be nice tomorrow. | Het wordt morgen mooi weer.
+Il pleut encore. | Il pleuvra ce week-end. | It'll rain this weekend. | Het gaat dit weekend regenen.
+Il y a du vent. | Il y aura du vent demain. | It'll be windy tomorrow. | Het gaat morgen waaien.
+
+# Work & learning
+Je suis en réunion. | Je serai en réunion tout l'après-midi. | I'll be in a meeting all afternoon. | Ik zit de hele middag in een vergadering.
+Je suis en télétravail aujourd'hui. | Je serai en télétravail demain. | I'll be working from home tomorrow. | Ik werk morgen thuis.
+Je commence à neuf heures. | Je commencerai à huit heures demain. | I'll start at eight tomorrow. | Ik begin morgen om acht uur.
+J'ai beaucoup de travail. | J'aurai plus de temps la semaine prochaine. | I'll have more time next week. | Ik heb volgende week meer tijd.
+On en parle demain ? | On en parlera demain. | We'll talk about it tomorrow. | We hebben het er morgen over.
+C'est pour quand ? | Ce sera prêt quand ? | When will it be ready? | Wanneer is het klaar?
+J'apprends le français. | Je parlerai mieux français l'année prochaine. | I'll speak better French next year. | Volgend jaar spreek ik beter Frans.
+Je comprends pas. | Tu comprendras plus tard. | You'll understand later. | Later begrijp je het wel.
