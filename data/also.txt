@@ -1,0 +1,213 @@
+# Synonym pairs: both cards fit both answers, so the back of each card says
+# "Also right: …" for the other one. One pair per line: French | French
+
+la pub | la publicité
+aussi | également
+l'angoisse (f) | l'inquiétude (f)
+l'arrivée (f) | la venue
+chez | à
+mieux | meilleur / meilleure
+les cerveau | la cervelle
+génial / géniale | formidable
+marron | brun / brune
+l'immeuble (m) | le bâtiment
+par | à travers
+le hasard | la coïncidence
+l'enfant (m) | le gamin / la gamine
+le cours | la leçon
+intelligent / intelligente | malin / maligne
+complet / complète | rempli / remplie
+fou / folle | dingue
+mignon / mignonne | adorable
+sombre | obscur / obscure
+la différence | l'écart (m)
+la catastrophe | le désastre
+le docteur | le médecin
+assez | suffisamment
+l'époque (f) | la période
+le soir | la soirée
+exactement | précisément
+gros / grosse | épais / épaisse
+la faute | le défaut
+le service | la faveur
+la peur | la crainte
+le sentiment | la sensation
+le combat | la bagarre
+final / finale | définitif / définitive
+enfin | finalement
+premier / première | d'abord
+le ballon | le foot
+plein / pleine | complet / complète
+plein / pleine | rempli / remplie
+le but | l'objectif (m)
+super | chouette
+super | formidable
+formidable | fantastique
+formidable | chouette
+le type | le bonhomme
+le type | le mec
+les cheveux | le poil
+la moitié | demi / demie
+haut / haute | élevé / élevée
+marrant / marrante | amusant / amusante
+l'espoir (m) | l'espérance (f)
+horrible | affreux / affreuse
+autrefois | jadis
+l'information (f) | le renseignement
+la blessure | la plaie
+la veste | le blouson
+la blague | la plaisanterie
+joyeux / joyeuse | gai / gaie
+aimable | amical / amicale
+gentil / gentille | aimable
+gentil / gentille | sympa
+gentil / gentille | sympathique
+le salon | le séjour
+l'air (m) | l'allure (f)
+la chance | la veine
+la folie | le délire
+la réunion | l'assemblée (f)
+le miracle | la merveille
+le moment | l'instant (m)
+le matin | la matinée
+la montagne | le mont
+méchant / méchante | vilain / vilaine
+prochain / prochaine | suivant / suivante
+sympa | chouette
+sympa | sympathique
+vieux / vieille | âgé / âgée
+seulement | uniquement
+l'avis (m) | l'opinion (f)
+ordinaire | banal / banale
+le / la partenaire | l'associé / l'associée
+le chemin | le sentier
+la permission | l'autorisation (f)
+la personne | l'individu (m)
+le porc | le cochon
+justement | précisément
+le programme | l'émission (f)
+vite | rapidement
+véritable | réel / réelle
+vraiment | vachement
+vraiment | réellement
+vraiment | drôlement
+drôlement | vachement
+la réception | l'accueil (m)
+la recherche | l'enquête (f)
+la revanche | la vengeance
+même | pareil / pareille
+grave | sérieux / sérieuse
+la chaussure | le soulier
+le magasin | la boutique
+court / courte | bref / brève
+silencieux / silencieuse | muet / muette
+la taille | la dimension
+la société | l'entreprise (f)
+doux / douce | mou / molle
+la marche | la promenade
+bizarre | étrange
+idiot / idiote | stupide
+bête | stupide
+bête | idiot / idiote
+le succès | la réussite
+soudain | brusquement
+superbe | splendide
+sûr / sûre | certain / certaine
+le professeur | le / la prof
+pareil / pareille | semblable
+mince | maigre
+la chose | le truc
+le billet | le ticket
+permettre | autoriser
+embêter | agacer
+surgir | émerger
+cuire | cuisiner
+se baigner | nager
+commencer | entamer
+casser | rompre
+apporter | amener
+éclater | exploser
+fêter | célébrer
+changer | modifier
+changer | transformer
+fermer | clore
+s'écrouler | s'effondrer
+conclure | clore
+continuer | poursuivre
+contrôler | maîtriser
+couper | tailler
+couper | trancher
+vaincre | surmonter
+livrer | fournir
+exiger | réclamer
+diriger | gérer
+déranger | embêter
+déranger | troubler
+manger | bouffer
+terminer | achever
+profiter | jouir
+entrer | pénétrer
+envisager | projeter
+craindre | redouter
+combattre | lutter
+remplir | emplir
+remplir | combler
+voler | dérober
+libérer | relâcher
+geler | glacer
+réunir | rassembler
+donner | offrir
+abandonner | renoncer
+se promener | se balader
+accrocher | pendre
+pendre | suspendre
+accrocher | suspendre
+détester | haïr
+cacher | dissimuler
+frapper | cogner
+informer | renseigner
+sauter | bondir
+garder | conserver
+conserver | préserver
+rire | rigoler
+mener | guider
+aimer | adorer
+rater | échouer
+bouger | remuer
+remarquer | repérer
+dépasser | doubler
+prévoir | envisager
+prévoir | projeter
+exercer | pratiquer
+provoquer | déclencher
+atteindre | parvenir
+saisir | s'emparer de
+montrer | indiquer
+montrer | manifester
+répandre | disperser
+proposer | suggérer
+fournir | procurer
+emmener | emporter
+enlever | ôter
+enlever | retirer
+jeter | balancer
+jeter | lancer
+attacher | nouer
+attacher | lier
+lier | relier
+lier | nouer
+essayer | tâcher
+détacher | défaire
+utiliser | employer
+s'inquiéter | préoccuper
+écrire | rédiger
+la langue | le langage
+la ville | la cité
+la peine | le chagrin
+moche | laid / laide
+en haut | au-dessus
+le mur | la paroi
+la vitre | le carreau
+le mot | la parole
+le travail | le boulot
+pourtant | quand même

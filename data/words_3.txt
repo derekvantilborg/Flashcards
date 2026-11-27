@@ -289,7 +289,7 @@ magasin | shop | winkel
 anglais | English | Engels | anglais / anglaise
 position | position | positie
 étranger | foreign; foreigner | buitenlands; buitenlander | étranger / étrangère
-oeuvre | work (of art) | (kunst)werk | l'œuvre (f)
+oeuvre | work of art | kunstwerk | l'œuvre (f)
 habiller | to get dressed | zich aankleden | s'habiller
 promener | to go for a walk | wandelen | se promener
 espace | space | ruimte | l'espace (m)

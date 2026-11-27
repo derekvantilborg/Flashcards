@@ -10,6 +10,9 @@ Meant to be added to the iPhone Home Screen from Safari.
   (⚙︎ → Sync; needs a GitHub token with only `gist` access, pasted once per device). Each card keeps the time it
   was last answered, so merging two devices keeps the newest answer per card. ⚙︎ → Backup exports/imports the
   same data as a JSON file.
+- ☰ Word list: every card you've answered, lowest accuracy first (tap a word to hear it).
+- Synonyms that fit the same front (e.g. *le type* / *le mec*) are listed in `data/also.txt`; the back of each
+  card then says "Also right: …".
 - ⚙︎ Focus: study only the position & time words, the 25 core verbs or the top 100 verbs (`data/sets.txt`).
 - ⚙︎ settings: switch nouns, verbs, adjectives and "other" (adverbs, phrases, numbers) on or off, pick
   conjugation tenses (présent, passé composé, futur simple) and turn sound effects off.
@@ -49,7 +52,7 @@ lemma | English | Dutch | French display (optional)
 To change words, edit those files and rebuild:
 
 ```bash
-python3 tools/build_words.py path/to/Lexique383.tsv
+python3 tools/build_words.py .cache/lexique/Lexique383.tsv   # download Lexique383.tsv there first
 ```
 
 The build checks every article/gender against Lexique and flags duplicates. `tools/select_candidates.py`

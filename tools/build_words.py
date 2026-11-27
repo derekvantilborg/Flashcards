@@ -98,7 +98,7 @@ def move_hints_to_back(card):
         nl, nl_moved = drop_answer_glosses(nl, answer)
         also = list({_plain(g): g for g in reversed(en_moved + nl_moved)}.values())[::-1]  # éclair/eclair once
         if also:
-            en_h.append("also: " + ", ".join(also))
+            en_h.append("also means: " + ", ".join(also))
     card["en"], card["nl"] = en, nl
     hint = "; ".join(en_h) or "; ".join(nl_h)
     if hint:
@@ -256,6 +256,20 @@ def main(lexique, n):
     for w in out:
         types[w["type"]] += 1
     cards = [move_hints_to_back(c) for c in out + conj]
+
+    # Synonyms (data/also.txt): the back of each card names the other acceptable answer.
+    by_fr_out = {c["fr"]: c for c in cards if c.get("type") != "conj"}
+    for line in (DATA / "also.txt").read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        a, b = (x.strip() for x in line.split(" | "))
+        if a not in by_fr_out or b not in by_fr_out:
+            print("ERROR also.txt: unknown card", a if a not in by_fr_out else b)
+            sys.exit(1)
+        for x, y in ((a, b), (b, a)):
+            also = by_fr_out[x].setdefault("also", [])
+            if y not in also:
+                also.append(y)
     same = defaultdict(list)
     for c in cards:
         same[(c["en"].lower(), c["nl"].lower())].append(c["fr"])

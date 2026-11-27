@@ -250,7 +250,10 @@
 "en": "thing",
 "nl": "ding",
 "say": "la chose",
-"type": "noun"
+"type": "noun",
+"also": [
+"le truc"
+]
 },
 {
 "fr": "qu'est-ce que c'est ?",
@@ -289,7 +292,10 @@
 "en": "also, too",
 "nl": "ook",
 "say": "aussi",
-"type": "other"
+"type": "other",
+"also": [
+"également"
+]
 },
 {
 "fr": "mais",
@@ -333,6 +339,9 @@
 "sets": [
 "core",
 "top100"
+],
+"also": [
+"adorer"
 ]
 },
 {
@@ -453,7 +462,10 @@
 "en": "same, even",
 "nl": "zelfde, zelfs",
 "say": "même",
-"type": "other"
+"type": "other",
+"also": [
+"pareil / pareille"
+]
 },
 {
 "fr": "donner",
@@ -464,6 +476,9 @@
 "sets": [
 "core",
 "top100"
+],
+"also": [
+"offrir"
 ]
 },
 {
@@ -541,7 +556,10 @@
 "sets": [
 "prep"
 ],
-"hint": "someone's place"
+"hint": "someone's place",
+"also": [
+"à"
+]
 },
 {
 "fr": "sur",
@@ -675,7 +693,10 @@
 "sets": [
 "prep"
 ],
-"hint": "à Paris = in/to Paris"
+"hint": "à Paris = in/to Paris",
+"also": [
+"chez"
+]
 },
 {
 "fr": "trop",
@@ -860,7 +881,10 @@
 "en": "child",
 "nl": "kind",
 "say": "l'enfant",
-"type": "noun"
+"type": "noun",
+"also": [
+"le gamin / la gamine"
+]
 },
 {
 "fr": "à côté de",
@@ -878,7 +902,10 @@
 "nl": "zeker",
 "say": "sûr, sûre",
 "type": "adj",
-"hint": "overtuigd"
+"hint": "overtuigd",
+"also": [
+"certain / certaine"
+]
 },
 {
 "fr": "entendre",
@@ -919,7 +946,12 @@
 "en": "really",
 "nl": "echt",
 "say": "vraiment",
-"type": "other"
+"type": "other",
+"also": [
+"vachement",
+"réellement",
+"drôlement"
+]
 },
 {
 "fr": "c'est-à-dire",
@@ -937,7 +969,10 @@
 "sets": [
 "prep"
 ],
-"hint": "par la fenêtre = through the window"
+"hint": "par la fenêtre = through the window",
+"also": [
+"à travers"
+]
 },
 {
 "fr": "déjà",
@@ -1082,7 +1117,10 @@
 "en": "evening",
 "nl": "avond",
 "say": "le soir",
-"type": "noun"
+"type": "noun",
+"also": [
+"la soirée"
+]
 },
 {
 "fr": "neuf",
@@ -1112,7 +1150,10 @@
 "nl": "lucht; uiterlijk",
 "say": "l'air",
 "type": "noun",
-"hint": "avoir l'air = to seem; also: air"
+"hint": "avoir l'air = to seem; also means: air",
+"also": [
+"l'allure (f)"
+]
 },
 {
 "fr": "revenir",
@@ -1147,14 +1188,20 @@
 "nl": "beter",
 "say": "mieux",
 "type": "other",
-"hint": "adverb"
+"hint": "adverb",
+"also": [
+"meilleur / meilleure"
+]
 },
 {
 "fr": "le moment",
 "en": "moment",
 "nl": "moment",
 "say": "le moment",
-"type": "noun"
+"type": "noun",
+"also": [
+"l'instant (m)"
+]
 },
 {
 "fr": "donc",
@@ -1191,6 +1238,9 @@
 "type": "verb",
 "sets": [
 "top100"
+],
+"also": [
+"tâcher"
 ]
 },
 {
@@ -1240,7 +1290,10 @@
 "en": "first",
 "nl": "eerste",
 "say": "premier, première",
-"type": "adj"
+"type": "adj",
+"also": [
+"d'abord"
+]
 },
 {
 "fr": "rendre",
@@ -1319,7 +1372,10 @@
 "nl": "angst",
 "say": "la peur",
 "type": "noun",
-"hint": "avoir peur = to be afraid"
+"hint": "avoir peur = to be afraid",
+"also": [
+"la crainte"
+]
 },
 {
 "fr": "la mort",
@@ -1375,7 +1431,10 @@
 "nl": "snel",
 "say": "vite",
 "type": "other",
-"hint": "bijwoord"
+"hint": "bijwoord",
+"also": [
+"rapidement"
+]
 },
 {
 "fr": "rentrer",
@@ -1395,6 +1454,9 @@
 "type": "verb",
 "sets": [
 "top100"
+],
+"also": [
+"entamer"
 ]
 },
 {
@@ -1405,6 +1467,9 @@
 "type": "verb",
 "sets": [
 "top100"
+],
+"also": [
+"pénétrer"
 ]
 },
 {
@@ -1466,7 +1531,10 @@
 "en": "enough, quite",
 "nl": "genoeg, nogal",
 "say": "assez",
-"type": "other"
+"type": "other",
+"also": [
+"suffisamment"
+]
 },
 {
 "fr": "mal",
@@ -1546,6 +1614,9 @@
 "type": "verb",
 "sets": [
 "top100"
+],
+"also": [
+"bouffer"
 ]
 },
 {
@@ -1605,7 +1676,10 @@
 "en": "word",
 "nl": "woord",
 "say": "le mot",
-"type": "noun"
+"type": "noun",
+"also": [
+"la parole"
+]
 },
 {
 "fr": "en haut",
@@ -1615,6 +1689,9 @@
 "type": "other",
 "sets": [
 "prep"
+],
+"also": [
+"au-dessus"
 ]
 },
 {
@@ -1660,7 +1737,10 @@
 "en": "old",
 "nl": "oud",
 "say": "vieux, vieille",
-"type": "adj"
+"type": "adj",
+"also": [
+"âgé / âgée"
+]
 },
 {
 "fr": "la voiture",
@@ -1699,7 +1779,7 @@
 "nl": "metro",
 "say": "le métro",
 "type": "noun",
-"hint": "also: metro"
+"hint": "also means: metro"
 },
 {
 "fr": "travailler",
@@ -1826,6 +1906,10 @@
 "type": "verb",
 "sets": [
 "top100"
+],
+"also": [
+"modifier",
+"transformer"
 ]
 },
 {
@@ -1864,7 +1948,10 @@
 "en": "work, job",
 "nl": "werk",
 "say": "le travail",
-"type": "noun"
+"type": "noun",
+"also": [
+"le boulot"
+]
 },
 {
 "fr": "au milieu de",
@@ -1929,7 +2016,10 @@
 "en": "finally, at last",
 "nl": "eindelijk",
 "say": "enfin",
-"type": "other"
+"type": "other",
+"also": [
+"finalement"
+]
 },
 {
 "fr": "au bout de",
@@ -1968,7 +2058,10 @@
 "en": "only",
 "nl": "slechts, maar",
 "say": "seulement",
-"type": "other"
+"type": "other",
+"also": [
+"uniquement"
+]
 },
 {
 "fr": "apprendre",
@@ -1985,7 +2078,10 @@
 "en": "morning",
 "nl": "ochtend",
 "say": "le matin",
-"type": "noun"
+"type": "noun",
+"also": [
+"la matinée"
+]
 },
 {
 "fr": "la voix",
@@ -2026,6 +2122,9 @@
 "type": "verb",
 "sets": [
 "top100"
+],
+"also": [
+"rédiger"
 ]
 },
 {
@@ -2040,7 +2139,10 @@
 "en": "town, city",
 "nl": "stad",
 "say": "la ville",
-"type": "noun"
+"type": "noun",
+"also": [
+"la cité"
+]
 },
 {
 "fr": "boire",
@@ -2224,6 +2326,10 @@
 "type": "verb",
 "sets": [
 "top100"
+],
+"also": [
+"indiquer",
+"manifester"
 ]
 },
 {
@@ -2234,6 +2340,9 @@
 "type": "verb",
 "sets": [
 "top100"
+],
+"also": [
+"conserver"
 ]
 },
 {
@@ -2248,7 +2357,10 @@
 "en": "fat, thick",
 "nl": "dik",
 "say": "gros, grosse",
-"type": "adj"
+"type": "adj",
+"also": [
+"épais / épaisse"
+]
 },
 {
 "fr": "servir",
@@ -2354,7 +2466,10 @@
 "nl": "moeite, verdriet",
 "say": "la peine",
 "type": "noun",
-"hint": "à peine = barely"
+"hint": "à peine = barely",
+"also": [
+"le chagrin"
+]
 },
 {
 "fr": "aujourd'hui",
@@ -2419,6 +2534,9 @@
 "type": "verb",
 "sets": [
 "top100"
+],
+"also": [
+"poursuivre"
 ]
 },
 {
@@ -2434,14 +2552,22 @@
 "nl": "kerel",
 "say": "le type",
 "type": "noun",
-"hint": "also: type"
+"hint": "also means: type",
+"also": [
+"le bonhomme",
+"le mec"
+]
 },
 {
 "fr": "plein / pleine",
 "en": "full",
 "nl": "vol",
 "say": "plein, pleine",
-"type": "adj"
+"type": "adj",
+"also": [
+"complet / complète",
+"rempli / remplie"
+]
 },
 {
 "fr": "tourner",
@@ -2456,7 +2582,10 @@
 "nl": "geluk",
 "say": "la chance",
 "type": "noun",
-"hint": "toeval"
+"hint": "toeval",
+"also": [
+"la veine"
+]
 },
 {
 "fr": "à part",
@@ -2495,7 +2624,7 @@
 "nl": "punt",
 "say": "le point",
 "type": "noun",
-"hint": "also: point"
+"hint": "also means: point"
 },
 {
 "fr": "excuser",
@@ -2520,7 +2649,10 @@
 "nl": "ding, trucje",
 "say": "le truc",
 "type": "noun",
-"hint": "informal"
+"hint": "informal",
+"also": [
+"la chose"
+]
 },
 {
 "fr": "en plus",
@@ -2557,14 +2689,20 @@
 "en": "person",
 "nl": "persoon",
 "say": "la personne",
-"type": "noun"
+"type": "noun",
+"also": [
+"l'individu (m)"
+]
 },
 {
 "fr": "fou / folle",
 "en": "crazy, mad",
 "nl": "gek",
 "say": "fou, folle",
-"type": "adj"
+"type": "adj",
+"also": [
+"dingue"
+]
 },
 {
 "fr": "raconter",
@@ -2627,7 +2765,11 @@
 "en": "to throw",
 "nl": "gooien",
 "say": "jeter",
-"type": "verb"
+"type": "verb",
+"also": [
+"balancer",
+"lancer"
+]
 },
 {
 "fr": "rappeler",
@@ -2645,7 +2787,10 @@
 "nl": "ogenblik",
 "say": "l'instant",
 "type": "noun",
-"hint": "also: instant"
+"hint": "also means: instant",
+"also": [
+"le moment"
+]
 },
 {
 "fr": "la façon",
@@ -2839,7 +2984,7 @@
 "nl": "kracht",
 "say": "la force",
 "type": "noun",
-"hint": "also: force"
+"hint": "also means: force"
 },
 {
 "fr": "heureux / heureuse",
@@ -2882,7 +3027,10 @@
 "nl": "gast, vent",
 "say": "le mec",
 "type": "noun",
-"hint": "informal"
+"hint": "informal",
+"also": [
+"le type"
+]
 },
 {
 "fr": "la table",
@@ -2899,6 +3047,9 @@
 "type": "verb",
 "sets": [
 "top100"
+],
+"also": [
+"clore"
 ]
 },
 {
@@ -2987,7 +3138,10 @@
 "en": "to laugh",
 "nl": "lachen",
 "say": "rire",
-"type": "verb"
+"type": "verb",
+"also": [
+"rigoler"
+]
 },
 {
 "fr": "reprendre",
@@ -3074,14 +3228,20 @@
 "en": "yet, still",
 "nl": "toch",
 "say": "pourtant",
-"type": "other"
+"type": "other",
+"also": [
+"quand même"
+]
 },
 {
 "fr": "quand même",
 "en": "still, all the same",
 "nl": "desondanks",
 "say": "quand même",
-"type": "other"
+"type": "other",
+"also": [
+"pourtant"
+]
 },
 {
 "fr": "le ciel",
@@ -3113,7 +3273,10 @@
 "sets": [
 "top100"
 ],
-"hint": "a person"
+"hint": "a person",
+"also": [
+"emporter"
+]
 },
 {
 "fr": "surtout",
@@ -3145,7 +3308,7 @@
 "nl": "leider",
 "say": "le chef",
 "type": "noun",
-"hint": "leader; also: chef"
+"hint": "leader; also means: chef"
 },
 {
 "fr": "agir",
@@ -3201,7 +3364,7 @@
 "nl": "vertrek, munt, stuk",
 "say": "la pièce",
 "type": "noun",
-"hint": "of a house; also: piece"
+"hint": "of a house; also means: piece"
 },
 {
 "fr": "la partie",
@@ -3260,7 +3423,10 @@
 "en": "to hide",
 "nl": "verbergen",
 "say": "cacher",
-"type": "verb"
+"type": "verb",
+"also": [
+"dissimuler"
+]
 },
 {
 "fr": "le silence",
@@ -3289,7 +3455,10 @@
 "nl": "aanbieden, cadeau geven",
 "say": "offrir",
 "type": "verb",
-"hint": "a gift"
+"hint": "a gift",
+"also": [
+"donner"
+]
 },
 {
 "fr": "salut",
@@ -3341,14 +3510,20 @@
 "en": "to move",
 "nl": "bewegen",
 "say": "bouger",
-"type": "verb"
+"type": "verb",
+"also": [
+"remuer"
+]
 },
 {
 "fr": "apporter",
 "en": "to bring",
 "nl": "brengen",
 "say": "apporter",
-"type": "verb"
+"type": "verb",
+"also": [
+"amener"
+]
 },
 {
 "fr": "le bois",
@@ -3482,7 +3657,7 @@
 "nl": "film",
 "say": "le film",
 "type": "noun",
-"hint": "also: film"
+"hint": "also means: film"
 },
 {
 "fr": "les cheveux",
@@ -3490,7 +3665,10 @@
 "nl": "haar",
 "say": "les cheveux",
 "type": "noun",
-"hint": "on your head"
+"hint": "on your head",
+"also": [
+"le poil"
+]
 },
 {
 "fr": "propre",
@@ -3504,7 +3682,10 @@
 "en": "wall",
 "nl": "muur",
 "say": "le mur",
-"type": "noun"
+"type": "noun",
+"also": [
+"la paroi"
+]
 },
 {
 "fr": "pleurer",
@@ -3557,6 +3738,9 @@
 "type": "verb",
 "sets": [
 "top100"
+],
+"also": [
+"dérober"
 ]
 },
 {
@@ -3579,7 +3763,10 @@
 "en": "to allow",
 "nl": "toestaan",
 "say": "permettre",
-"type": "verb"
+"type": "verb",
+"also": [
+"autoriser"
+]
 },
 {
 "fr": "cher / chère",
@@ -3621,7 +3808,10 @@
 "en": "doctor",
 "nl": "dokter",
 "say": "le docteur",
-"type": "noun"
+"type": "noun",
+"also": [
+"le médecin"
+]
 },
 {
 "fr": "l'état (m)",
@@ -3639,7 +3829,10 @@
 "sets": [
 "prep"
 ],
-"hint": "of all"
+"hint": "of all",
+"also": [
+"premier / première"
+]
 },
 {
 "fr": "important / importante",
@@ -3713,7 +3906,10 @@
 "nl": "dienst",
 "say": "le service",
 "type": "noun",
-"hint": "also: service"
+"hint": "also means: service",
+"also": [
+"la faveur"
+]
 },
 {
 "fr": "le bruit",
@@ -3728,7 +3924,7 @@
 "nl": "koffie",
 "say": "le café",
 "type": "noun",
-"hint": "also: café"
+"hint": "also means: café"
 },
 {
 "fr": "le restaurant",
@@ -3763,7 +3959,10 @@
 "en": "path",
 "nl": "pad",
 "say": "le chemin",
-"type": "noun"
+"type": "noun",
+"also": [
+"le sentier"
+]
 },
 {
 "fr": "meilleur / meilleure",
@@ -3771,7 +3970,10 @@
 "nl": "beter, best",
 "say": "meilleur, meilleure",
 "type": "adj",
-"hint": "adjective"
+"hint": "adjective",
+"also": [
+"mieux"
+]
 },
 {
 "fr": "la bouche",
@@ -3813,7 +4015,10 @@
 "en": "to hit, to knock",
 "nl": "slaan, kloppen",
 "say": "frapper",
-"type": "verb"
+"type": "verb",
+"also": [
+"cogner"
+]
 },
 {
 "fr": "la photo",
@@ -3842,7 +4047,7 @@
 "nl": "kantoor",
 "say": "le bureau",
 "type": "noun",
-"hint": "also: bureau"
+"hint": "also means: bureau"
 },
 {
 "fr": "conduire",
@@ -3895,7 +4100,10 @@
 "en": "class, lesson, course",
 "nl": "les, cursus",
 "say": "le cours",
-"type": "noun"
+"type": "noun",
+"also": [
+"la leçon"
+]
 },
 {
 "fr": "la salle",
@@ -3923,7 +4131,10 @@
 "en": "to worry",
 "nl": "zich zorgen maken",
 "say": "s'inquiéter",
-"type": "verb"
+"type": "verb",
+"also": [
+"préoccuper"
+]
 },
 {
 "fr": "le doigt",
@@ -3977,7 +4188,10 @@
 "nl": "meebrengen",
 "say": "amener",
 "type": "verb",
-"hint": "a person"
+"hint": "a person",
+"also": [
+"apporter"
+]
 },
 {
 "fr": "promettre",
@@ -3998,7 +4212,11 @@
 "en": "to cut",
 "nl": "snijden, knippen",
 "say": "couper",
-"type": "verb"
+"type": "verb",
+"also": [
+"tailler",
+"trancher"
+]
 },
 {
 "fr": "le cheval",
@@ -4114,7 +4332,7 @@
 "nl": "aandacht; pas op!",
 "say": "l'attention",
 "type": "noun",
-"hint": "also: attention"
+"hint": "also means: attention"
 },
 {
 "fr": "le milieu",
@@ -4166,7 +4384,12 @@
 "en": "kind, nice",
 "nl": "lief, aardig",
 "say": "gentil, gentille",
-"type": "adj"
+"type": "adj",
+"also": [
+"aimable",
+"sympa",
+"sympathique"
+]
 },
 {
 "fr": "exister",
@@ -4187,14 +4410,21 @@
 "en": "the same, similar",
 "nl": "hetzelfde, gelijk",
 "say": "pareil, pareille",
-"type": "adj"
+"type": "adj",
+"also": [
+"même",
+"semblable"
+]
 },
 {
 "fr": "la faute",
 "en": "fault, mistake",
 "nl": "fout",
 "say": "la faute",
-"type": "noun"
+"type": "noun",
+"also": [
+"le défaut"
+]
 },
 {
 "fr": "le coin",
@@ -4227,7 +4457,10 @@
 "sets": [
 "prep"
 ],
-"hint": "heen"
+"hint": "heen",
+"also": [
+"par"
+]
 },
 {
 "fr": "embrasser",
@@ -4306,7 +4539,10 @@
 "nl": "baan, werk",
 "say": "le boulot",
 "type": "noun",
-"hint": "informal"
+"hint": "informal",
+"also": [
+"le travail"
+]
 },
 {
 "fr": "avancer",
@@ -4341,7 +4577,10 @@
 "en": "certain",
 "nl": "bepaald, zeker",
 "say": "certain, certaine",
-"type": "adj"
+"type": "adj",
+"also": [
+"sûr / sûre"
+]
 },
 {
 "fr": "facile",
@@ -4355,7 +4594,11 @@
 "en": "to take off, to remove",
 "nl": "uitdoen, weghalen",
 "say": "enlever",
-"type": "verb"
+"type": "verb",
+"also": [
+"ôter",
+"retirer"
+]
 },
 {
 "fr": "l'épaule (f)",
@@ -4383,7 +4626,10 @@
 "en": "to adore, to love",
 "nl": "dol zijn op",
 "say": "adorer",
-"type": "verb"
+"type": "verb",
+"also": [
+"aimer"
+]
 },
 {
 "fr": "depuis",
@@ -4401,7 +4647,10 @@
 "en": "to break",
 "nl": "breken",
 "say": "casser",
-"type": "verb"
+"type": "verb",
+"also": [
+"rompre"
+]
 },
 {
 "fr": "la parole",
@@ -4409,7 +4658,10 @@
 "nl": "woord, songtekst",
 "say": "la parole",
 "type": "noun",
-"hint": "spoken"
+"hint": "spoken",
+"also": [
+"le mot"
+]
 },
 {
 "fr": "s'amuser",
@@ -4544,7 +4796,10 @@
 "en": "to jump",
 "nl": "springen",
 "say": "sauter",
-"type": "verb"
+"type": "verb",
+"also": [
+"bondir"
+]
 },
 {
 "fr": "la peau",
@@ -4586,7 +4841,10 @@
 "en": "to use",
 "nl": "gebruiken",
 "say": "utiliser",
-"type": "verb"
+"type": "verb",
+"also": [
+"employer"
+]
 },
 {
 "fr": "seize",
@@ -4628,7 +4886,10 @@
 "en": "to end, to complete",
 "nl": "beëindigen",
 "say": "terminer",
-"type": "verb"
+"type": "verb",
+"also": [
+"achever"
+]
 },
 {
 "fr": "bleu / bleue",
@@ -4657,7 +4918,7 @@
 "nl": "beeld, afbeelding",
 "say": "l'image",
 "type": "noun",
-"hint": "also: image"
+"hint": "also means: image"
 },
 {
 "fr": "drôle",
@@ -4679,14 +4940,17 @@
 "nl": "plattegrond",
 "say": "le plan",
 "type": "noun",
-"hint": "of a town; also: plan"
+"hint": "of a town; also means: plan"
 },
 {
 "fr": "exactement",
 "en": "exactly",
 "nl": "precies",
 "say": "exactement",
-"type": "other"
+"type": "other",
+"also": [
+"précisément"
+]
 },
 {
 "fr": "traverser",
@@ -4709,7 +4973,10 @@
 "nl": "ernstig",
 "say": "grave",
 "type": "adj",
-"hint": "also: grave"
+"hint": "also means: grave",
+"also": [
+"sérieux / sérieuse"
+]
 },
 {
 "fr": "ce n'est pas grave",
@@ -4768,14 +5035,20 @@
 "en": "next",
 "nl": "volgend",
 "say": "prochain, prochaine",
-"type": "adj"
+"type": "adj",
+"also": [
+"suivant / suivante"
+]
 },
 {
 "fr": "haut / haute",
 "en": "high",
 "nl": "hoog",
 "say": "haut, haute",
-"type": "adj"
+"type": "adj",
+"also": [
+"élevé / élevée"
+]
 },
 {
 "fr": "danser",
@@ -4832,7 +5105,10 @@
 "en": "to give up, to abandon",
 "nl": "opgeven, in de steek laten",
 "say": "abandonner",
-"type": "verb"
+"type": "verb",
+"also": [
+"renoncer"
+]
 },
 {
 "fr": "le président / la présidente",
@@ -4937,7 +5213,10 @@
 "en": "to lead",
 "nl": "leiden",
 "say": "mener",
-"type": "verb"
+"type": "verb",
+"also": [
+"guider"
+]
 },
 {
 "fr": "le sujet",
@@ -4952,7 +5231,10 @@
 "nl": "arts",
 "say": "le médecin",
 "type": "noun",
-"hint": "physician"
+"hint": "physician",
+"also": [
+"le docteur"
+]
 },
 {
 "fr": "le signe",
@@ -4973,7 +5255,10 @@
 "en": "to fear",
 "nl": "vrezen",
 "say": "craindre",
-"type": "verb"
+"type": "verb",
+"also": [
+"redouter"
+]
 },
 {
 "fr": "doucement",
@@ -5065,14 +5350,20 @@
 "en": "soft, sweet, mild",
 "nl": "zacht, zoet",
 "say": "doux, douce",
-"type": "adj"
+"type": "adj",
+"also": [
+"mou / molle"
+]
 },
 {
 "fr": "lancer",
 "en": "to throw, to launch",
 "nl": "werpen, lanceren",
 "say": "lancer",
-"type": "verb"
+"type": "verb",
+"also": [
+"jeter"
+]
 },
 {
 "fr": "la balle",
@@ -5088,7 +5379,7 @@
 "nl": "podium",
 "say": "la scène",
 "type": "noun",
-"hint": "also: scene"
+"hint": "also means: scene"
 },
 {
 "fr": "près",
@@ -5176,7 +5467,10 @@
 "en": "opinion",
 "nl": "mening",
 "say": "l'avis",
-"type": "noun"
+"type": "noun",
+"also": [
+"l'opinion (f)"
+]
 },
 {
 "fr": "humain / humaine",
@@ -5204,7 +5498,10 @@
 "en": "feeling",
 "nl": "gevoel",
 "say": "le sentiment",
-"type": "noun"
+"type": "noun",
+"also": [
+"la sensation"
+]
 },
 {
 "fr": "l'avion (m)",
@@ -5346,7 +5643,10 @@
 "en": "to notice",
 "nl": "opmerken",
 "say": "remarquer",
-"type": "verb"
+"type": "verb",
+"also": [
+"repérer"
+]
 },
 {
 "fr": "la joie",
@@ -5487,7 +5787,10 @@
 "en": "strange, weird",
 "nl": "raar",
 "say": "bizarre",
-"type": "adj"
+"type": "adj",
+"also": [
+"étrange"
+]
 },
 {
 "fr": "la visite",
@@ -5501,7 +5804,10 @@
 "en": "to hate",
 "nl": "haten",
 "say": "détester",
-"type": "verb"
+"type": "verb",
+"also": [
+"haïr"
+]
 },
 {
 "fr": "tenter",
@@ -5560,6 +5866,9 @@
 "type": "other",
 "sets": [
 "prep"
+],
+"also": [
+"en haut"
 ]
 },
 {
@@ -5620,7 +5929,10 @@
 "en": "era, period",
 "nl": "tijdperk",
 "say": "l'époque",
-"type": "noun"
+"type": "noun",
+"also": [
+"la période"
+]
 },
 {
 "fr": "le million",
@@ -5671,14 +5983,21 @@
 "nl": "super",
 "say": "super",
 "type": "adj",
-"hint": "informal; also: super"
+"hint": "informal; also means: super",
+"also": [
+"chouette",
+"formidable"
+]
 },
 {
 "fr": "soudain",
 "en": "suddenly",
 "nl": "plotseling",
 "say": "soudain",
-"type": "other"
+"type": "other",
+"also": [
+"brusquement"
+]
 },
 {
 "fr": "la honte",
@@ -5744,7 +6063,11 @@
 "en": "to disturb, to bother",
 "nl": "storen",
 "say": "déranger",
-"type": "verb"
+"type": "verb",
+"also": [
+"embêter",
+"troubler"
+]
 },
 {
 "fr": "la tante",
@@ -5758,7 +6081,10 @@
 "en": "step, walk",
 "nl": "trede, wandeling",
 "say": "la marche",
-"type": "noun"
+"type": "noun",
+"also": [
+"la promenade"
+]
 },
 {
 "fr": "le passé",
@@ -5786,14 +6112,20 @@
 "en": "strange",
 "nl": "vreemd",
 "say": "étrange",
-"type": "adj"
+"type": "adj",
+"also": [
+"bizarre"
+]
 },
 {
 "fr": "sérieux / sérieuse",
 "en": "serious",
 "nl": "serieus",
 "say": "sérieux, sérieuse",
-"type": "adj"
+"type": "adj",
+"also": [
+"grave"
+]
 },
 {
 "fr": "la soirée",
@@ -5801,14 +6133,20 @@
 "nl": "avond, feestje",
 "say": "la soirée",
 "type": "noun",
-"hint": "the whole evening"
+"hint": "the whole evening",
+"also": [
+"le soir"
+]
 },
 {
 "fr": "la langue",
 "en": "tongue, language",
 "nl": "tong, taal",
 "say": "la langue",
-"type": "noun"
+"type": "noun",
+"also": [
+"le langage"
+]
 },
 {
 "fr": "l'oiseau (m)",
@@ -5928,7 +6266,10 @@
 "nl": "meenemen",
 "say": "emporter",
 "type": "verb",
-"hint": "a thing"
+"hint": "a thing",
+"also": [
+"emmener"
+]
 },
 {
 "fr": "proposer",
@@ -5936,7 +6277,10 @@
 "nl": "voorstellen",
 "say": "proposer",
 "type": "verb",
-"hint": "een idee"
+"hint": "een idee",
+"also": [
+"suggérer"
+]
 },
 {
 "fr": "attraper",
@@ -6048,7 +6392,10 @@
 "en": "to reach",
 "nl": "bereiken",
 "say": "atteindre",
-"type": "verb"
+"type": "verb",
+"also": [
+"parvenir"
+]
 },
 {
 "fr": "le contraire",
@@ -6070,7 +6417,11 @@
 "en": "stupid, silly",
 "nl": "dom",
 "say": "bête",
-"type": "other"
+"type": "other",
+"also": [
+"stupide",
+"idiot / idiote"
+]
 },
 {
 "fr": "retirer",
@@ -6078,7 +6429,10 @@
 "nl": "terugtrekken, opnemen",
 "say": "retirer",
 "type": "verb",
-"hint": "geld"
+"hint": "geld",
+"also": [
+"enlever"
+]
 },
 {
 "fr": "le message",
@@ -6114,7 +6468,7 @@
 "nl": "agent",
 "say": "l'agent",
 "type": "noun",
-"hint": "police; also: agent"
+"hint": "police; also means: agent"
 },
 {
 "fr": "le conseil",
@@ -6177,7 +6531,10 @@
 "en": "brilliant, awesome",
 "nl": "geweldig",
 "say": "génial, géniale",
-"type": "adj"
+"type": "adj",
+"also": [
+"formidable"
+]
 },
 {
 "fr": "dix-neuf",
@@ -6227,7 +6584,10 @@
 "nl": "leraar, professor",
 "say": "le professeur",
 "type": "noun",
-"hint": "secondary school"
+"hint": "secondary school",
+"also": [
+"le / la prof"
+]
 },
 {
 "fr": "baisser",
@@ -6425,7 +6785,10 @@
 "en": "to pursue, to continue",
 "nl": "achtervolgen, voortzetten",
 "say": "poursuivre",
-"type": "verb"
+"type": "verb",
+"also": [
+"continuer"
+]
 },
 {
 "fr": "la colère",
@@ -6505,7 +6868,7 @@
 "nl": "in staat",
 "say": "capable",
 "type": "adj",
-"hint": "also: capable"
+"hint": "also means: capable"
 },
 {
 "fr": "la surprise",
@@ -6548,7 +6911,7 @@
 "nl": "rol",
 "say": "le rôle",
 "type": "noun",
-"hint": "also: role"
+"hint": "also means: role"
 },
 {
 "fr": "le cousin / la cousine",
@@ -6599,7 +6962,7 @@
 "nl": "gelegenheid, kans",
 "say": "l'occasion",
 "type": "noun",
-"hint": "also: occasion"
+"hint": "also means: occasion"
 },
 {
 "fr": "allumer",
@@ -6613,7 +6976,10 @@
 "en": "hope",
 "nl": "hoop",
 "say": "l'espoir",
-"type": "noun"
+"type": "noun",
+"also": [
+"l'espérance (f)"
+]
 },
 {
 "fr": "absolument",
@@ -6747,7 +7113,10 @@
 "nl": "toeval",
 "say": "le hasard",
 "type": "noun",
-"hint": "par hasard = by chance"
+"hint": "par hasard = by chance",
+"also": [
+"la coïncidence"
+]
 },
 {
 "fr": "lentement",
@@ -6803,7 +7172,11 @@
 "en": "to plan, to foresee",
 "nl": "plannen, voorzien",
 "say": "prévoir",
-"type": "verb"
+"type": "verb",
+"also": [
+"envisager",
+"projeter"
+]
 },
 {
 "fr": "derrière",
@@ -6827,7 +7200,10 @@
 "en": "to direct, to manage",
 "nl": "besturen, leiding geven",
 "say": "diriger",
-"type": "verb"
+"type": "verb",
+"also": [
+"gérer"
+]
 },
 {
 "fr": "l'objet (m)",
@@ -6869,7 +7245,10 @@
 "en": "to enjoy, to make the most of",
 "nl": "genieten van, profiteren",
 "say": "profiter",
-"type": "verb"
+"type": "verb",
+"also": [
+"jouir"
+]
 },
 {
 "fr": "la pluie",
@@ -6911,14 +7290,20 @@
 "en": "half",
 "nl": "helft",
 "say": "la moitié",
-"type": "noun"
+"type": "noun",
+"also": [
+"demi / demie"
+]
 },
 {
 "fr": "saisir",
 "en": "to seize, to grab",
 "nl": "grijpen",
 "say": "saisir",
-"type": "verb"
+"type": "verb",
+"also": [
+"s'emparer de"
+]
 },
 {
 "fr": "l'entrée (f)",
@@ -6933,7 +7318,10 @@
 "en": "to manage to, to reach",
 "nl": "erin slagen",
 "say": "parvenir",
-"type": "verb"
+"type": "verb",
+"also": [
+"atteindre"
+]
 },
 {
 "fr": "lourd / lourde",
@@ -6984,7 +7372,10 @@
 "en": "ticket, banknote",
 "nl": "kaartje, bankbiljet",
 "say": "le billet",
-"type": "noun"
+"type": "noun",
+"also": [
+"le ticket"
+]
 },
 {
 "fr": "avouer",
@@ -7068,7 +7459,10 @@
 "en": "brown",
 "nl": "bruin",
 "say": "marron",
-"type": "adj"
+"type": "adj",
+"also": [
+"brun / brune"
+]
 },
 {
 "fr": "violet / violette",
@@ -7090,7 +7484,7 @@
 "nl": "platteland",
 "say": "la campagne",
 "type": "noun",
-"hint": "also: campagne"
+"hint": "also means: campagne"
 },
 {
 "fr": "la feuille",
@@ -7254,7 +7648,10 @@
 "en": "goal, aim",
 "nl": "doel",
 "say": "le but",
-"type": "noun"
+"type": "noun",
+"also": [
+"l'objectif (m)"
+]
 },
 {
 "fr": "pur / pure",
@@ -7276,14 +7673,21 @@
 "nl": "ophangen",
 "say": "accrocher",
 "type": "verb",
-"hint": "up"
+"hint": "up",
+"also": [
+"pendre",
+"suspendre"
+]
 },
 {
 "fr": "le gamin / la gamine",
 "en": "kid",
 "nl": "joch, kind",
 "say": "le gamin, la gamine",
-"type": "noun"
+"type": "noun",
+"also": [
+"l'enfant (m)"
+]
 },
 {
 "fr": "entraîner",
@@ -7354,7 +7758,7 @@
 "nl": "richting, directie",
 "say": "la direction",
 "type": "noun",
-"hint": "also: direction"
+"hint": "also means: direction"
 },
 {
 "fr": "commander",
@@ -7375,7 +7779,10 @@
 "en": "society, company",
 "nl": "maatschappij, bedrijf",
 "say": "la société",
-"type": "noun"
+"type": "noun",
+"also": [
+"l'entreprise (f)"
+]
 },
 {
 "fr": "la chaleur",
@@ -7389,7 +7796,10 @@
 "en": "mountain",
 "nl": "berg",
 "say": "la montagne",
-"type": "noun"
+"type": "noun",
+"also": [
+"le mont"
+]
 },
 {
 "fr": "le détail",
@@ -7445,7 +7855,10 @@
 "en": "dark",
 "nl": "donker",
 "say": "sombre",
-"type": "adj"
+"type": "adj",
+"also": [
+"obscur / obscure"
+]
 },
 {
 "fr": "la phrase",
@@ -7474,7 +7887,11 @@
 "en": "to fill",
 "nl": "vullen",
 "say": "remplir",
-"type": "verb"
+"type": "verb",
+"also": [
+"emplir",
+"combler"
+]
 },
 {
 "fr": "coûter",
@@ -7587,7 +8004,7 @@
 "nl": "notitie, cijfer",
 "say": "la note",
 "type": "noun",
-"hint": "grade; also: note"
+"hint": "grade; also means: note"
 },
 {
 "fr": "l'ennui (m)",
@@ -7601,14 +8018,20 @@
 "en": "precisely, as it happens",
 "nl": "juist",
 "say": "justement",
-"type": "other"
+"type": "other",
+"also": [
+"précisément"
+]
 },
 {
 "fr": "la recherche",
 "en": "research, search",
 "nl": "onderzoek",
 "say": "la recherche",
-"type": "noun"
+"type": "noun",
+"also": [
+"l'enquête (f)"
+]
 },
 {
 "fr": "l'herbe (f)",
@@ -7622,7 +8045,10 @@
 "en": "short",
 "nl": "kort",
 "say": "court, courte",
-"type": "adj"
+"type": "adj",
+"also": [
+"bref / brève"
+]
 },
 {
 "fr": "américain / américaine",
@@ -7637,7 +8063,7 @@
 "nl": "spoor",
 "say": "la trace",
 "type": "noun",
-"hint": "also: trace"
+"hint": "also means: trace"
 },
 {
 "fr": "le chapeau",
@@ -7679,7 +8105,10 @@
 "en": "fight",
 "nl": "gevecht",
 "say": "le combat",
-"type": "noun"
+"type": "noun",
+"also": [
+"la bagarre"
+]
 },
 {
 "fr": "devant",
@@ -7711,7 +8140,10 @@
 "en": "to deliver",
 "nl": "bezorgen, leveren",
 "say": "livrer",
-"type": "verb"
+"type": "verb",
+"also": [
+"fournir"
+]
 },
 {
 "fr": "profond / profonde",
@@ -7733,7 +8165,7 @@
 "nl": "juist",
 "say": "exact, exacte",
 "type": "adj",
-"hint": "also: exact"
+"hint": "also means: exact"
 },
 {
 "fr": "le héros",
@@ -7768,7 +8200,10 @@
 "en": "shoe",
 "nl": "schoen",
 "say": "la chaussure",
-"type": "noun"
+"type": "noun",
+"also": [
+"le soulier"
+]
 },
 {
 "fr": "l'expérience (f)",
@@ -7776,7 +8211,7 @@
 "nl": "ervaring, experiment",
 "say": "l'expérience",
 "type": "noun",
-"hint": "also: experience"
+"hint": "also means: experience"
 },
 {
 "fr": "marquer",
@@ -7898,14 +8333,17 @@
 "nl": "kroeg",
 "say": "le bar",
 "type": "noun",
-"hint": "also: bar"
+"hint": "also means: bar"
 },
 {
 "fr": "éclater",
 "en": "to burst, to explode",
 "nl": "barsten, ontploffen",
 "say": "éclater",
-"type": "verb"
+"type": "verb",
+"also": [
+"exploser"
+]
 },
 {
 "fr": "le système",
@@ -7919,7 +8357,10 @@
 "en": "to free, to release",
 "nl": "bevrijden",
 "say": "libérer",
-"type": "verb"
+"type": "verb",
+"also": [
+"relâcher"
+]
 },
 {
 "fr": "l'importance (f)",
@@ -7954,7 +8395,10 @@
 "en": "living room",
 "nl": "woonkamer",
 "say": "le salon",
-"type": "noun"
+"type": "noun",
+"also": [
+"le séjour"
+]
 },
 {
 "fr": "apprécier",
@@ -8053,7 +8497,11 @@
 "nl": "idioot",
 "say": "idiot, idiote",
 "type": "adj",
-"hint": "also: idiot"
+"hint": "also means: idiot",
+"also": [
+"stupide",
+"bête"
+]
 },
 {
 "fr": "téléphoner",
@@ -8139,7 +8587,10 @@
 "en": "shop",
 "nl": "winkel",
 "say": "le magasin",
-"type": "noun"
+"type": "noun",
+"also": [
+"la boutique"
+]
 },
 {
 "fr": "anglais / anglaise",
@@ -8164,11 +8615,10 @@
 },
 {
 "fr": "l'œuvre (f)",
-"en": "work",
-"nl": "werk",
+"en": "work of art",
+"nl": "kunstwerk",
 "say": "l'œuvre",
-"type": "noun",
-"hint": "of art"
+"type": "noun"
 },
 {
 "fr": "s'habiller",
@@ -8182,7 +8632,10 @@
 "en": "to go for a walk",
 "nl": "wandelen",
 "say": "se promener",
-"type": "verb"
+"type": "verb",
+"also": [
+"se balader"
+]
 },
 {
 "fr": "l'espace (m)",
@@ -8303,7 +8756,7 @@
 "nl": "geweten, bewustzijn",
 "say": "la conscience",
 "type": "noun",
-"hint": "also: conscience"
+"hint": "also means: conscience"
 },
 {
 "fr": "soulever",
@@ -8509,7 +8962,10 @@
 "en": "arrival",
 "nl": "aankomst",
 "say": "l'arrivée",
-"type": "noun"
+"type": "noun",
+"also": [
+"la venue"
+]
 },
 {
 "fr": "produire",
@@ -8524,7 +8980,10 @@
 "nl": "missen, verknoeien",
 "say": "rater",
 "type": "verb",
-"hint": "a train"
+"hint": "a train",
+"also": [
+"échouer"
+]
 },
 {
 "fr": "nourrir",
@@ -8552,7 +9011,10 @@
 "en": "to overtake, to exceed",
 "nl": "inhalen, overschrijden",
 "say": "dépasser",
-"type": "verb"
+"type": "verb",
+"also": [
+"doubler"
+]
 },
 {
 "fr": "grandir",
@@ -8622,7 +9084,10 @@
 "en": "size, height",
 "nl": "maat, lengte",
 "say": "la taille",
-"type": "noun"
+"type": "noun",
+"also": [
+"la dimension"
+]
 },
 {
 "fr": "le poids",
@@ -8643,7 +9108,11 @@
 "en": "to tie, to attach",
 "nl": "vastmaken",
 "say": "attacher",
-"type": "verb"
+"type": "verb",
+"also": [
+"nouer",
+"lier"
+]
 },
 {
 "fr": "ramasser",
@@ -8713,7 +9182,10 @@
 "en": "madness",
 "nl": "waanzin",
 "say": "la folie",
-"type": "noun"
+"type": "noun",
+"also": [
+"le délire"
+]
 },
 {
 "fr": "parfaitement",
@@ -8778,7 +9250,7 @@
 "nl": "uniek, enig",
 "say": "unique",
 "type": "adj",
-"hint": "also: unique"
+"hint": "also means: unique"
 },
 {
 "fr": "ridicule",
@@ -8792,7 +9264,10 @@
 "en": "in the past, formerly",
 "nl": "vroeger",
 "say": "autrefois",
-"type": "other"
+"type": "other",
+"also": [
+"jadis"
+]
 },
 {
 "fr": "l'anniversaire (m)",
@@ -8905,7 +9380,11 @@
 "en": "stupid",
 "nl": "stom",
 "say": "stupide",
-"type": "adj"
+"type": "adj",
+"also": [
+"idiot / idiote",
+"bête"
+]
 },
 {
 "fr": "le poil",
@@ -8913,7 +9392,10 @@
 "nl": "haar, vacht",
 "say": "le poil",
 "type": "noun",
-"hint": "body, animal"
+"hint": "body, animal",
+"also": [
+"les cheveux"
+]
 },
 {
 "fr": "incroyable",
@@ -8977,7 +9459,7 @@
 "nl": "basis",
 "say": "la base",
 "type": "noun",
-"hint": "also: base"
+"hint": "also means: base"
 },
 {
 "fr": "le titre",
@@ -8999,7 +9481,7 @@
 "nl": "pak, kostuum",
 "say": "le costume",
 "type": "noun",
-"hint": "also: costume"
+"hint": "also means: costume"
 },
 {
 "fr": "sympa",
@@ -9007,7 +9489,12 @@
 "nl": "leuk, sympathiek",
 "say": "sympa",
 "type": "adj",
-"hint": "informal"
+"hint": "informal",
+"also": [
+"gentil / gentille",
+"chouette",
+"sympathique"
+]
 },
 {
 "fr": "l'amitié (f)",
@@ -9084,7 +9571,10 @@
 "en": "joke",
 "nl": "grap",
 "say": "la blague",
-"type": "noun"
+"type": "noun",
+"also": [
+"la plaisanterie"
+]
 },
 {
 "fr": "parfait / parfaite",
@@ -9113,7 +9603,10 @@
 "en": "information",
 "nl": "informatie",
 "say": "l'information",
-"type": "noun"
+"type": "noun",
+"also": [
+"le renseignement"
+]
 },
 {
 "fr": "le fauteuil",
@@ -9205,7 +9698,10 @@
 "en": "difference",
 "nl": "verschil",
 "say": "la différence",
-"type": "noun"
+"type": "noun",
+"also": [
+"l'écart (m)"
+]
 },
 {
 "fr": "refaire",
@@ -9235,14 +9731,20 @@
 "nl": "schommelen, gooien",
 "say": "balancer",
 "type": "verb",
-"hint": "informal"
+"hint": "informal",
+"also": [
+"jeter"
+]
 },
 {
 "fr": "finalement",
 "en": "in the end, finally",
 "nl": "uiteindelijk",
 "say": "finalement",
-"type": "other"
+"type": "other",
+"also": [
+"enfin"
+]
 },
 {
 "fr": "le résultat",
@@ -9256,7 +9758,10 @@
 "en": "miracle",
 "nl": "wonder",
 "say": "le miracle",
-"type": "noun"
+"type": "noun",
+"also": [
+"la merveille"
+]
 },
 {
 "fr": "l'événement (m)",
@@ -9307,7 +9812,10 @@
 "nl": "afzien van",
 "say": "renoncer",
 "type": "verb",
-"hint": "renoncer à"
+"hint": "renoncer à",
+"also": [
+"abandonner"
+]
 },
 {
 "fr": "l'attaque (f)",
@@ -9350,7 +9858,10 @@
 "en": "horrible",
 "nl": "afschuwelijk",
 "say": "horrible",
-"type": "adj"
+"type": "adj",
+"also": [
+"affreux / affreuse"
+]
 },
 {
 "fr": "souffler",
@@ -9466,14 +9977,17 @@
 "nl": "haven",
 "say": "le port",
 "type": "noun",
-"hint": "also: port"
+"hint": "also means: port"
 },
 {
 "fr": "transformer",
 "en": "to transform",
 "nl": "veranderen, omvormen",
 "say": "transformer",
-"type": "verb"
+"type": "verb",
+"also": [
+"changer"
+]
 },
 {
 "fr": "prononcer",
@@ -9488,14 +10002,17 @@
 "nl": "gebied",
 "say": "la zone",
 "type": "noun",
-"hint": "also: zone"
+"hint": "also means: zone"
 },
 {
 "fr": "les cerveau",
 "en": "brain",
 "nl": "hersenen",
 "say": "les cerveau",
-"type": "noun"
+"type": "noun",
+"also": [
+"la cervelle"
+]
 },
 {
 "fr": "survivre",
@@ -9544,7 +10061,11 @@
 "en": "to hang",
 "nl": "hangen, ophangen",
 "say": "pendre",
-"type": "verb"
+"type": "verb",
+"also": [
+"accrocher",
+"suspendre"
+]
 },
 {
 "fr": "la reine",
@@ -9573,7 +10094,10 @@
 "nl": "slim",
 "say": "intelligent, intelligente",
 "type": "adj",
-"hint": "also: intelligent"
+"hint": "also means: intelligent",
+"also": [
+"malin / maligne"
+]
 },
 {
 "fr": "le trait",
@@ -9631,7 +10155,7 @@
 "nl": "staart, rij",
 "say": "la queue",
 "type": "noun",
-"hint": "faire la queue; also: queue"
+"hint": "faire la queue; also means: queue"
 },
 {
 "fr": "croiser",
@@ -9646,14 +10170,20 @@
 "en": "to gather, to bring together",
 "nl": "verzamelen, bijeenbrengen",
 "say": "réunir",
-"type": "verb"
+"type": "verb",
+"also": [
+"rassembler"
+]
 },
 {
 "fr": "également",
 "en": "also, equally",
 "nl": "eveneens",
 "say": "également",
-"type": "other"
+"type": "other",
+"also": [
+"aussi"
+]
 },
 {
 "fr": "avaler",
@@ -9689,7 +10219,7 @@
 "nl": "bron",
 "say": "la source",
 "type": "noun",
-"hint": "also: source"
+"hint": "also means: source"
 },
 {
 "fr": "haïr",
@@ -9697,7 +10227,10 @@
 "nl": "verafschuwen",
 "say": "haïr",
 "type": "verb",
-"hint": "strongly"
+"hint": "strongly",
+"also": [
+"détester"
+]
 },
 {
 "fr": "la piste",
@@ -9705,14 +10238,17 @@
 "nl": "spoor",
 "say": "la piste",
 "type": "noun",
-"hint": "ski; also: piste"
+"hint": "ski; also means: piste"
 },
 {
 "fr": "brusquement",
 "en": "abruptly",
 "nl": "plotseling, bruusk",
 "say": "brusquement",
-"type": "other"
+"type": "other",
+"also": [
+"soudain"
+]
 },
 {
 "fr": "la violence",
@@ -9726,14 +10262,20 @@
 "en": "jacket",
 "nl": "jasje, colbert",
 "say": "la veste",
-"type": "noun"
+"type": "noun",
+"also": [
+"le blouson"
+]
 },
 {
 "fr": "mignon / mignonne",
 "en": "cute, sweet",
 "nl": "schattig",
 "say": "mignon, mignonne",
-"type": "adj"
+"type": "adj",
+"also": [
+"adorable"
+]
 },
 {
 "fr": "la vitesse",
@@ -9805,14 +10347,17 @@
 "nl": "excuus",
 "say": "l'excuse",
 "type": "noun",
-"hint": "also: excuse"
+"hint": "also means: excuse"
 },
 {
 "fr": "achever",
 "en": "to complete",
 "nl": "voltooien",
 "say": "achever",
-"type": "verb"
+"type": "verb",
+"also": [
+"terminer"
+]
 },
 {
 "fr": "abattre",
@@ -9833,7 +10378,10 @@
 "en": "to enter, to penetrate",
 "nl": "binnendringen",
 "say": "pénétrer",
-"type": "verb"
+"type": "verb",
+"also": [
+"entrer"
+]
 },
 {
 "fr": "mordre",
@@ -9854,7 +10402,13 @@
 "en": "great, terrific",
 "nl": "geweldig, fantastisch",
 "say": "formidable",
-"type": "adj"
+"type": "adj",
+"also": [
+"génial / géniale",
+"super",
+"fantastique",
+"chouette"
+]
 },
 {
 "fr": "sans cesse",
@@ -9905,7 +10459,10 @@
 "nl": "breken, verbreken",
 "say": "rompre",
 "type": "verb",
-"hint": "off"
+"hint": "off",
+"also": [
+"casser"
+]
 },
 {
 "fr": "le discours",
@@ -9940,7 +10497,10 @@
 "en": "nasty, naughty",
 "nl": "gemeen, stout",
 "say": "méchant, méchante",
-"type": "adj"
+"type": "adj",
+"also": [
+"vilain / vilaine"
+]
 },
 {
 "fr": "effacer",
@@ -9955,7 +10515,10 @@
 "nl": "flatgebouw",
 "say": "l'immeuble",
 "type": "noun",
-"hint": "block of flats"
+"hint": "block of flats",
+"also": [
+"le bâtiment"
+]
 },
 {
 "fr": "imposer",
@@ -9990,7 +10553,10 @@
 "en": "meeting",
 "nl": "vergadering",
 "say": "la réunion",
-"type": "noun"
+"type": "noun",
+"also": [
+"l'assemblée (f)"
+]
 },
 {
 "fr": "le compagnon / la compagne",
@@ -10011,7 +10577,10 @@
 "en": "success",
 "nl": "succes",
 "say": "le succès",
-"type": "noun"
+"type": "noun",
+"also": [
+"la réussite"
+]
 },
 {
 "fr": "l'élève (m/f)",
@@ -10040,14 +10609,20 @@
 "en": "to control, to inspect",
 "nl": "beheersen, inspecteren",
 "say": "contrôler",
-"type": "verb"
+"type": "verb",
+"also": [
+"maîtriser"
+]
 },
 {
 "fr": "exiger",
 "en": "to demand",
 "nl": "eisen",
 "say": "exiger",
-"type": "verb"
+"type": "verb",
+"also": [
+"réclamer"
+]
 },
 {
 "fr": "la naissance",
@@ -10133,7 +10708,10 @@
 "nl": "les",
 "say": "la leçon",
 "type": "noun",
-"hint": "lesje"
+"hint": "lesje",
+"also": [
+"le cours"
+]
 },
 {
 "fr": "l'os (m)",
@@ -10176,7 +10754,7 @@
 "nl": "smaak",
 "say": "le parfum",
 "type": "noun",
-"hint": "also: parfum"
+"hint": "also means: parfum"
 },
 {
 "fr": "fouiller",
@@ -10322,7 +10900,10 @@
 "en": "to indicate, to show",
 "nl": "aangeven",
 "say": "indiquer",
-"type": "verb"
+"type": "verb",
+"also": [
+"montrer"
+]
 },
 {
 "fr": "l'enquête (f)",
@@ -10330,7 +10911,10 @@
 "nl": "onderzoek",
 "say": "l'enquête",
 "type": "noun",
-"hint": "also: enquête"
+"hint": "also means: enquête",
+"also": [
+"la recherche"
+]
 },
 {
 "fr": "le fantôme",
@@ -10418,7 +11002,7 @@
 "nl": "gerecht",
 "say": "le plat",
 "type": "noun",
-"hint": "food; also: plat"
+"hint": "food; also means: plat"
 },
 {
 "fr": "le miroir",
@@ -10468,7 +11052,10 @@
 "nl": "dik",
 "say": "épais, épaisse",
 "type": "adj",
-"hint": "laag"
+"hint": "laag",
+"also": [
+"gros / grosse"
+]
 },
 {
 "fr": "la puissance",
@@ -10510,7 +11097,10 @@
 "en": "joyful, merry",
 "nl": "vrolijk",
 "say": "joyeux, joyeuse",
-"type": "adj"
+"type": "adj",
+"also": [
+"gai / gaie"
+]
 },
 {
 "fr": "examiner",
@@ -10525,7 +11115,7 @@
 "nl": "wedstrijd",
 "say": "le match",
 "type": "noun",
-"hint": "also: match"
+"hint": "also means: match"
 },
 {
 "fr": "rigoler",
@@ -10533,7 +11123,10 @@
 "nl": "lachen, dollen",
 "say": "rigoler",
 "type": "verb",
-"hint": "informal"
+"hint": "informal",
+"also": [
+"rire"
+]
 },
 {
 "fr": "l'humeur (f)",
@@ -10541,7 +11134,7 @@
 "nl": "stemming",
 "say": "l'humeur",
 "type": "noun",
-"hint": "also: humeur"
+"hint": "also means: humeur"
 },
 {
 "fr": "la masse",
@@ -10570,7 +11163,10 @@
 "en": "to explode",
 "nl": "ontploffen",
 "say": "exploser",
-"type": "verb"
+"type": "verb",
+"also": [
+"éclater"
+]
 },
 {
 "fr": "adieu",
@@ -10628,7 +11224,10 @@
 "en": "superb",
 "nl": "schitterend",
 "say": "superbe",
-"type": "adj"
+"type": "adj",
+"also": [
+"splendide"
+]
 },
 {
 "fr": "la pointe",
@@ -10700,7 +11299,10 @@
 "en": "thin, slim",
 "nl": "dun, slank",
 "say": "mince",
-"type": "adj"
+"type": "adj",
+"also": [
+"maigre"
+]
 },
 {
 "fr": "la tache",
@@ -10756,7 +11358,10 @@
 "en": "rapidly",
 "nl": "vlug, snel",
 "say": "rapidement",
-"type": "other"
+"type": "other",
+"also": [
+"vite"
+]
 },
 {
 "fr": "le poing",
@@ -10837,7 +11442,12 @@
 "en": "to tie, to link",
 "nl": "binden, verbinden",
 "say": "lier",
-"type": "verb"
+"type": "verb",
+"also": [
+"attacher",
+"relier",
+"nouer"
+]
 },
 {
 "fr": "à l'aise",
@@ -10881,7 +11491,10 @@
 "nl": "half",
 "say": "demi, demie",
 "type": "adj",
-"hint": "une demi-heure = half an hour"
+"hint": "une demi-heure = half an hour",
+"also": [
+"la moitié"
+]
 },
 {
 "fr": "verser",
@@ -10895,14 +11508,20 @@
 "en": "window pane",
 "nl": "ruit",
 "say": "la vitre",
-"type": "noun"
+"type": "noun",
+"also": [
+"le carreau"
+]
 },
 {
 "fr": "combattre",
 "en": "to fight",
 "nl": "bestrijden",
 "say": "combattre",
-"type": "verb"
+"type": "verb",
+"also": [
+"lutter"
+]
 },
 {
 "fr": "le dessin",
@@ -10924,7 +11543,7 @@
 "nl": "rij",
 "say": "le rang",
 "type": "noun",
-"hint": "also: rang"
+"hint": "also means: rang"
 },
 {
 "fr": "le fiancé / la fiancée",
@@ -10945,21 +11564,30 @@
 "en": "programme",
 "nl": "programma",
 "say": "le programme",
-"type": "noun"
+"type": "noun",
+"also": [
+"l'émission (f)"
+]
 },
 {
 "fr": "provoquer",
 "en": "to provoke, to trigger",
 "nl": "uitlokken, teweegbrengen",
 "say": "provoquer",
-"type": "verb"
+"type": "verb",
+"also": [
+"déclencher"
+]
 },
 {
 "fr": "véritable",
 "en": "real, genuine",
 "nl": "echt, waarachtig",
 "say": "véritable",
-"type": "adj"
+"type": "adj",
+"also": [
+"réel / réelle"
+]
 },
 {
 "fr": "coupable",
@@ -10980,7 +11608,10 @@
 "en": "to stir, to move",
 "nl": "roeren, bewegen",
 "say": "remuer",
-"type": "verb"
+"type": "verb",
+"also": [
+"bouger"
+]
 },
 {
 "fr": "le kilomètre",
@@ -10995,7 +11626,10 @@
 "nl": "gestoord, te gek",
 "say": "dingue",
 "type": "adj",
-"hint": "informal"
+"hint": "informal",
+"also": [
+"fou / folle"
+]
 },
 {
 "fr": "le millier",
@@ -11065,7 +11699,10 @@
 "en": "real",
 "nl": "werkelijk",
 "say": "réel, réelle",
-"type": "adj"
+"type": "adj",
+"also": [
+"véritable"
+]
 },
 {
 "fr": "inquiet / inquiète",
@@ -11107,7 +11744,10 @@
 "en": "brief, in short",
 "nl": "kort, kortom",
 "say": "bref, brève",
-"type": "adj"
+"type": "adj",
+"also": [
+"court / courte"
+]
 },
 {
 "fr": "brillant / brillante",
@@ -11171,7 +11811,10 @@
 "nl": "vreten, bikken",
 "say": "bouffer",
 "type": "verb",
-"hint": "informal"
+"hint": "informal",
+"also": [
+"manger"
+]
 },
 {
 "fr": "le prisonnier / la prisonnière",
@@ -11278,7 +11921,10 @@
 "nl": "angst",
 "say": "l'angoisse",
 "type": "noun",
-"hint": "beklemming"
+"hint": "beklemming",
+"also": [
+"l'inquiétude (f)"
+]
 },
 {
 "fr": "l'infirmier / l'infirmière",
@@ -11314,7 +11960,10 @@
 "nl": "opinie",
 "say": "l'opinion",
 "type": "noun",
-"hint": "public opinion"
+"hint": "public opinion",
+"also": [
+"l'avis (m)"
+]
 },
 {
 "fr": "la douceur",
@@ -11328,7 +11977,10 @@
 "en": "injury, wound",
 "nl": "verwonding",
 "say": "la blessure",
-"type": "noun"
+"type": "noun",
+"also": [
+"la plaie"
+]
 },
 {
 "fr": "la colline",
@@ -11370,7 +12022,10 @@
 "en": "to untie, to detach",
 "nl": "losmaken",
 "say": "détacher",
-"type": "verb"
+"type": "verb",
+"also": [
+"défaire"
+]
 },
 {
 "fr": "le quai",
@@ -11391,7 +12046,11 @@
 "en": "to supply, to provide",
 "nl": "leveren, verschaffen",
 "say": "fournir",
-"type": "verb"
+"type": "verb",
+"also": [
+"livrer",
+"procurer"
+]
 },
 {
 "fr": "la série",
@@ -11406,7 +12065,10 @@
 "nl": "volgend",
 "say": "suivant, suivante",
 "type": "adj",
-"hint": "hierna"
+"hint": "hierna",
+"also": [
+"prochain / prochaine"
+]
 },
 {
 "fr": "s'habituer à",
@@ -11529,7 +12191,7 @@
 "nl": "potje",
 "say": "le pot",
 "type": "noun",
-"hint": "prendre un pot = have a drink; also: pot"
+"hint": "prendre un pot = have a drink; also means: pot"
 },
 {
 "fr": "gâcher",
@@ -11579,7 +12241,10 @@
 "en": "to conclude",
 "nl": "besluiten, afsluiten",
 "say": "conclure",
-"type": "verb"
+"type": "verb",
+"also": [
+"clore"
+]
 },
 {
 "fr": "le disque",
@@ -11594,7 +12259,7 @@
 "nl": "rechtszaak",
 "say": "le procès",
 "type": "noun",
-"hint": "court; also: proces"
+"hint": "court; also means: proces"
 },
 {
 "fr": "rapprocher",
@@ -11658,7 +12323,10 @@
 "en": "silent",
 "nl": "stil, zwijgend",
 "say": "silencieux, silencieuse",
-"type": "adj"
+"type": "adj",
+"also": [
+"muet / muette"
+]
 },
 {
 "fr": "étroit / étroite",
@@ -11693,7 +12361,10 @@
 "en": "awful",
 "nl": "afschuwelijk, vreselijk",
 "say": "affreux, affreuse",
-"type": "adj"
+"type": "adj",
+"also": [
+"horrible"
+]
 },
 {
 "fr": "la coupe",
@@ -11715,7 +12386,10 @@
 "en": "to assemble, to round up",
 "nl": "bijeenbrengen",
 "say": "rassembler",
-"type": "verb"
+"type": "verb",
+"also": [
+"réunir"
+]
 },
 {
 "fr": "sauvage",
@@ -11947,7 +12621,10 @@
 "en": "to appear suddenly",
 "nl": "opduiken",
 "say": "surgir",
-"type": "verb"
+"type": "verb",
+"also": [
+"émerger"
+]
 },
 {
 "fr": "sourd / sourde",
@@ -11998,7 +12675,10 @@
 "nl": "winkeltje",
 "say": "la boutique",
 "type": "noun",
-"hint": "also: boutique"
+"hint": "also means: boutique",
+"also": [
+"le magasin"
+]
 },
 {
 "fr": "le test",
@@ -12058,14 +12738,21 @@
 "nl": "donkerharig, bruin",
 "say": "brun, brune",
 "type": "adj",
-"hint": "hair, eyes"
+"hint": "hair, eyes",
+"also": [
+"marron"
+]
 },
 {
 "fr": "complet / complète",
 "en": "complete, full",
 "nl": "volledig, vol",
 "say": "complet, complète",
-"type": "adj"
+"type": "adj",
+"also": [
+"rempli / remplie",
+"plein / pleine"
+]
 },
 {
 "fr": "les vers",
@@ -12150,7 +12837,10 @@
 "en": "to struggle, to fight",
 "nl": "strijden",
 "say": "lutter",
-"type": "verb"
+"type": "verb",
+"also": [
+"combattre"
+]
 },
 {
 "fr": "le territoire",
@@ -12187,7 +12877,10 @@
 "en": "favour",
 "nl": "gunst",
 "say": "la faveur",
-"type": "noun"
+"type": "noun",
+"also": [
+"le service"
+]
 },
 {
 "fr": "se raser",
@@ -12302,7 +12995,10 @@
 "en": "dark, obscure",
 "nl": "duister",
 "say": "obscur, obscure",
-"type": "adj"
+"type": "adj",
+"also": [
+"sombre"
+]
 },
 {
 "fr": "la matière",
@@ -12390,7 +13086,7 @@
 "nl": "voorraad",
 "say": "la réserve",
 "type": "noun",
-"hint": "also: reserve"
+"hint": "also means: reserve"
 },
 {
 "fr": "le meuble",
@@ -12512,7 +13208,10 @@
 "en": "clever, cunning",
 "nl": "slim, sluw",
 "say": "malin, maligne",
-"type": "adj"
+"type": "adj",
+"also": [
+"intelligent / intelligente"
+]
 },
 {
 "fr": "le masque",
@@ -12540,7 +13239,10 @@
 "en": "thin, skinny",
 "nl": "mager",
 "say": "maigre",
-"type": "adj"
+"type": "adj",
+"also": [
+"mince"
+]
 },
 {
 "fr": "désigner",
@@ -12554,7 +13256,10 @@
 "en": "look, speed",
 "nl": "uiterlijk, vaart",
 "say": "l'allure",
-"type": "noun"
+"type": "noun",
+"also": [
+"l'air (m)"
+]
 },
 {
 "fr": "l'échange (m)",
@@ -12605,7 +13310,10 @@
 "nl": "wandeling",
 "say": "la promenade",
 "type": "noun",
-"hint": "ommetje"
+"hint": "ommetje",
+"also": [
+"la marche"
+]
 },
 {
 "fr": "fameux / fameuse",
@@ -12654,7 +13362,10 @@
 "en": "to bathe, to swim",
 "nl": "baden, zwemmen",
 "say": "se baigner",
-"type": "verb"
+"type": "verb",
+"also": [
+"nager"
+]
 },
 {
 "fr": "bloquer",
@@ -12682,7 +13393,10 @@
 "en": "company, business",
 "nl": "onderneming, bedrijf",
 "say": "l'entreprise",
-"type": "noun"
+"type": "noun",
+"also": [
+"la société"
+]
 },
 {
 "fr": "s'inscrire",
@@ -12711,7 +13425,10 @@
 "en": "to demand, to claim",
 "nl": "opeisen",
 "say": "réclamer",
-"type": "verb"
+"type": "verb",
+"also": [
+"exiger"
+]
 },
 {
 "fr": "l'allée (f)",
@@ -12739,7 +13456,10 @@
 "en": "period",
 "nl": "periode",
 "say": "la période",
-"type": "noun"
+"type": "noun",
+"also": [
+"l'époque (f)"
+]
 },
 {
 "fr": "le plateau",
@@ -12747,7 +13467,7 @@
 "nl": "dienblad",
 "say": "le plateau",
 "type": "noun",
-"hint": "TV; also: plateau"
+"hint": "TV; also means: plateau"
 },
 {
 "fr": "soupirer",
@@ -12819,7 +13539,7 @@
 "nl": "silhouet",
 "say": "la silhouette",
 "type": "noun",
-"hint": "also: silhouette"
+"hint": "also means: silhouette"
 },
 {
 "fr": "l'égard (m)",
@@ -12963,7 +13683,10 @@
 "en": "building",
 "nl": "gebouw",
 "say": "le bâtiment",
-"type": "noun"
+"type": "noun",
+"also": [
+"l'immeuble (m)"
+]
 },
 {
 "fr": "confondre",
@@ -13012,7 +13735,10 @@
 "en": "to inform",
 "nl": "informeren",
 "say": "informer",
-"type": "verb"
+"type": "verb",
+"also": [
+"renseigner"
+]
 },
 {
 "fr": "redresser",
@@ -13026,7 +13752,11 @@
 "en": "to keep, to preserve",
 "nl": "bewaren",
 "say": "conserver",
-"type": "verb"
+"type": "verb",
+"also": [
+"garder",
+"préserver"
+]
 },
 {
 "fr": "la pression",
@@ -13100,7 +13830,10 @@
 "nl": "leraar",
 "say": "le, la prof",
 "type": "noun",
-"hint": "informal"
+"hint": "informal",
+"also": [
+"le professeur"
+]
 },
 {
 "fr": "la plaque",
@@ -13166,7 +13899,10 @@
 "nl": "verdriet",
 "say": "le chagrin",
 "type": "noun",
-"hint": "leed"
+"hint": "leed",
+"also": [
+"la peine"
+]
 },
 {
 "fr": "détourner",
@@ -13208,7 +13944,10 @@
 "en": "pork, pig",
 "nl": "varkensvlees, varken",
 "say": "le porc",
-"type": "noun"
+"type": "noun",
+"also": [
+"le cochon"
+]
 },
 {
 "fr": "l'ongle (m)",
@@ -13287,7 +14026,10 @@
 "en": "to employ, to use",
 "nl": "in dienst hebben, aanwenden",
 "say": "employer",
-"type": "verb"
+"type": "verb",
+"also": [
+"utiliser"
+]
 },
 {
 "fr": "la curiosité",
@@ -13358,14 +14100,20 @@
 "en": "to spread",
 "nl": "verspreiden",
 "say": "répandre",
-"type": "verb"
+"type": "verb",
+"also": [
+"disperser"
+]
 },
 {
 "fr": "cogner",
 "en": "to bang, to hit",
 "nl": "stoten, slaan",
 "say": "cogner",
-"type": "verb"
+"type": "verb",
+"also": [
+"frapper"
+]
 },
 {
 "fr": "la grille",
@@ -13430,7 +14178,10 @@
 "en": "fear",
 "nl": "vrees",
 "say": "la crainte",
-"type": "noun"
+"type": "noun",
+"also": [
+"la peur"
+]
 },
 {
 "fr": "l'épée (f)",
@@ -13643,7 +14394,10 @@
 "nl": "gewaarwording",
 "say": "la sensation",
 "type": "noun",
-"hint": "also: sensation"
+"hint": "also means: sensation",
+"also": [
+"le sentiment"
+]
 },
 {
 "fr": "essuyer",
@@ -13716,7 +14470,10 @@
 "nl": "genieten van, beschikken over",
 "say": "jouir",
 "type": "verb",
-"hint": "jouir de"
+"hint": "jouir de",
+"also": [
+"profiter"
+]
 },
 {
 "fr": "l'huile (f)",
@@ -13752,7 +14509,10 @@
 "en": "to spot",
 "nl": "opmerken, lokaliseren",
 "say": "repérer",
-"type": "verb"
+"type": "verb",
+"also": [
+"remarquer"
+]
 },
 {
 "fr": "exposer",
@@ -13774,7 +14534,10 @@
 "nl": "vrolijk",
 "say": "gai, gaie",
 "type": "adj",
-"hint": "opgewekt"
+"hint": "opgewekt",
+"also": [
+"joyeux / joyeuse"
+]
 },
 {
 "fr": "plier",
@@ -13802,7 +14565,10 @@
 "en": "to celebrate",
 "nl": "vieren",
 "say": "fêter",
-"type": "verb"
+"type": "verb",
+"also": [
+"célébrer"
+]
 },
 {
 "fr": "épuiser",
@@ -13816,7 +14582,10 @@
 "en": "to swim",
 "nl": "zwemmen",
 "say": "nager",
-"type": "verb"
+"type": "verb",
+"also": [
+"se baigner"
+]
 },
 {
 "fr": "futur / future",
@@ -13882,7 +14651,10 @@
 "nl": "voetbal",
 "say": "le ballon",
 "type": "noun",
-"hint": "also: ballon"
+"hint": "also means: ballon",
+"also": [
+"le foot"
+]
 },
 {
 "fr": "le / la peintre",
@@ -13926,7 +14698,7 @@
 "nl": "werkplaats",
 "say": "l'atelier",
 "type": "noun",
-"hint": "also: atelier"
+"hint": "also means: atelier"
 },
 {
 "fr": "gras / grasse",
@@ -14034,7 +14806,10 @@
 "en": "formerly, long ago",
 "nl": "vroeger, eertijds",
 "say": "jadis",
-"type": "other"
+"type": "other",
+"also": [
+"autrefois"
+]
 },
 {
 "fr": "la pompe",
@@ -14056,7 +14831,7 @@
 "nl": "praktijk, kabinet",
 "say": "le cabinet",
 "type": "noun",
-"hint": "doctor's; also: cabinet"
+"hint": "doctor's; also means: cabinet"
 },
 {
 "fr": "le serpent",
@@ -14085,7 +14860,7 @@
 "nl": "woede, hondsdolheid",
 "say": "la rage",
 "type": "noun",
-"hint": "also: rage"
+"hint": "also means: rage"
 },
 {
 "fr": "le prénom",
@@ -14200,14 +14975,17 @@
 "nl": "dieet",
 "say": "le régime",
 "type": "noun",
-"hint": "also: regime"
+"hint": "also means: regime"
 },
 {
 "fr": "suggérer",
 "en": "to suggest",
 "nl": "suggereren",
 "say": "suggérer",
-"type": "verb"
+"type": "verb",
+"also": [
+"proposer"
+]
 },
 {
 "fr": "la station",
@@ -14215,7 +14993,7 @@
 "nl": "oord",
 "say": "la station",
 "type": "noun",
-"hint": "metro; also: station"
+"hint": "metro; also means: station"
 },
 {
 "fr": "la tristesse",
@@ -14279,7 +15057,10 @@
 "en": "stay; living room",
 "nl": "verblijf; woonkamer",
 "say": "le séjour",
-"type": "noun"
+"type": "noun",
+"also": [
+"le salon"
+]
 },
 {
 "fr": "le boulevard",
@@ -14293,7 +15074,10 @@
 "en": "pig",
 "nl": "varken",
 "say": "le cochon",
-"type": "noun"
+"type": "noun",
+"also": [
+"le porc"
+]
 },
 {
 "fr": "raccrocher",
@@ -14309,7 +15093,10 @@
 "nl": "hoog",
 "say": "élevé, élevée",
 "type": "adj",
-"hint": "prices, level"
+"hint": "prices, level",
+"also": [
+"haut / haute"
+]
 },
 {
 "fr": "l'accès (m)",
@@ -14403,7 +15190,10 @@
 "en": "to defeat",
 "nl": "overwinnen",
 "say": "vaincre",
-"type": "verb"
+"type": "verb",
+"also": [
+"surmonter"
+]
 },
 {
 "fr": "comporter",
@@ -14432,7 +15222,10 @@
 "en": "to remove, to take off",
 "nl": "wegnemen, uittrekken",
 "say": "ôter",
-"type": "verb"
+"type": "verb",
+"also": [
+"enlever"
+]
 },
 {
 "fr": "le produit",
@@ -14468,7 +15261,10 @@
 "nl": "stom, zwijgend",
 "say": "muet, muette",
 "type": "adj",
-"hint": "zonder spraak"
+"hint": "zonder spraak",
+"also": [
+"silencieux / silencieuse"
+]
 },
 {
 "fr": "la pêche",
@@ -14540,7 +15336,10 @@
 "en": "to fail",
 "nl": "mislukken",
 "say": "échouer",
-"type": "verb"
+"type": "verb",
+"also": [
+"rater"
+]
 },
 {
 "fr": "la poignée",
@@ -14554,7 +15353,11 @@
 "en": "to annoy, to bother",
 "nl": "vervelen, lastigvallen",
 "say": "embêter",
-"type": "verb"
+"type": "verb",
+"also": [
+"agacer",
+"déranger"
+]
 },
 {
 "fr": "électrique",
@@ -14589,7 +15392,10 @@
 "en": "similar",
 "nl": "gelijkaardig",
 "say": "semblable",
-"type": "adj"
+"type": "adj",
+"also": [
+"pareil / pareille"
+]
 },
 {
 "fr": "autoriser",
@@ -14597,7 +15403,10 @@
 "nl": "toestaan",
 "say": "autoriser",
 "type": "verb",
-"hint": "officieel"
+"hint": "officieel",
+"also": [
+"permettre"
+]
 },
 {
 "fr": "l'estomac (m)",
@@ -14639,7 +15448,10 @@
 "en": "to practise, to exercise",
 "nl": "uitoefenen",
 "say": "exercer",
-"type": "verb"
+"type": "verb",
+"also": [
+"pratiquer"
+]
 },
 {
 "fr": "le défaut",
@@ -14647,7 +15459,10 @@
 "nl": "gebrek, fout",
 "say": "le défaut",
 "type": "noun",
-"hint": "tekortkoming"
+"hint": "tekortkoming",
+"also": [
+"la faute"
+]
 },
 {
 "fr": "marrant / marrante",
@@ -14655,7 +15470,10 @@
 "nl": "lachwekkend, leuk",
 "say": "marrant, marrante",
 "type": "adj",
-"hint": "informal"
+"hint": "informal",
+"also": [
+"amusant / amusante"
+]
 },
 {
 "fr": "le tabac",
@@ -14669,7 +15487,10 @@
 "en": "permission",
 "nl": "toestemming",
 "say": "la permission",
-"type": "noun"
+"type": "noun",
+"also": [
+"l'autorisation (f)"
+]
 },
 {
 "fr": "raisonnable",
@@ -14800,7 +15621,10 @@
 "nl": "wonder",
 "say": "la merveille",
 "type": "noun",
-"hint": "prachtig iets"
+"hint": "prachtig iets",
+"also": [
+"le miracle"
+]
 },
 {
 "fr": "la veine",
@@ -14808,7 +15632,10 @@
 "nl": "ader; geluk",
 "say": "la veine",
 "type": "noun",
-"hint": "informal"
+"hint": "informal",
+"also": [
+"la chance"
+]
 },
 {
 "fr": "le rocher",
@@ -14858,7 +15685,7 @@
 "nl": "outfit",
 "say": "la tenue",
 "type": "noun",
-"hint": "tenue de soirée; also: tenue"
+"hint": "tenue de soirée; also means: tenue"
 },
 {
 "fr": "l'intelligence (f)",
@@ -14901,7 +15728,7 @@
 "nl": "net",
 "say": "le filet",
 "type": "noun",
-"hint": "also: filet"
+"hint": "also means: filet"
 },
 {
 "fr": "le piano",
@@ -14937,14 +15764,18 @@
 "nl": "batterijtje; stapel",
 "say": "la pile",
 "type": "noun",
-"hint": "small, AA; à l'heure pile = on the dot; also: pile"
+"hint": "small, AA; à l'heure pile = on the dot; also means: pile"
 },
 {
 "fr": "aimable",
 "en": "kind, friendly",
 "nl": "vriendelijk",
 "say": "aimable",
-"type": "adj"
+"type": "adj",
+"also": [
+"amical / amicale",
+"gentil / gentille"
+]
 },
 {
 "fr": "enregistrer",
@@ -15038,7 +15869,10 @@
 "nl": "verbergen",
 "say": "dissimuler",
 "type": "verb",
-"hint": "verhullen"
+"hint": "verhullen",
+"also": [
+"cacher"
+]
 },
 {
 "fr": "longuement",
@@ -15095,7 +15929,7 @@
 "nl": "instructie, onderwijs",
 "say": "l'instruction",
 "type": "noun",
-"hint": "also: instruction"
+"hint": "also means: instruction"
 },
 {
 "fr": "guetter",
@@ -15159,7 +15993,10 @@
 "en": "to guide",
 "nl": "leiden, gidsen",
 "say": "guider",
-"type": "verb"
+"type": "verb",
+"also": [
+"mener"
+]
 },
 {
 "fr": "s'efforcer de",
@@ -15266,7 +16103,10 @@
 "en": "amusing, fun",
 "nl": "vermakelijk, leuk",
 "say": "amusant, amusante",
-"type": "adj"
+"type": "adj",
+"also": [
+"marrant / marrante"
+]
 },
 {
 "fr": "la couche",
@@ -15358,7 +16198,10 @@
 "en": "to disturb, to trouble",
 "nl": "verstoren",
 "say": "troubler",
-"type": "verb"
+"type": "verb",
+"also": [
+"déranger"
+]
 },
 {
 "fr": "chauffer",
@@ -15373,7 +16216,10 @@
 "nl": "taalgebruik",
 "say": "le langage",
 "type": "noun",
-"hint": "way of speaking"
+"hint": "way of speaking",
+"also": [
+"la langue"
+]
 },
 {
 "fr": "le royaume",
@@ -15388,7 +16234,10 @@
 "nl": "revanche",
 "say": "la revanche",
 "type": "noun",
-"hint": "en revanche = on the other hand"
+"hint": "en revanche = on the other hand",
+"also": [
+"la vengeance"
+]
 },
 {
 "fr": "exprès",
@@ -15396,7 +16245,7 @@
 "nl": "met opzet",
 "say": "exprès",
 "type": "adj",
-"hint": "also: expres"
+"hint": "also means: expres"
 },
 {
 "fr": "physique",
@@ -15482,7 +16331,10 @@
 "en": "anxiety, concern",
 "nl": "ongerustheid",
 "say": "l'inquiétude",
-"type": "noun"
+"type": "noun",
+"also": [
+"l'angoisse (f)"
+]
 },
 {
 "fr": "impressionner",
@@ -15596,7 +16448,10 @@
 "nl": "lelijk",
 "say": "moche",
 "type": "adj",
-"hint": "informal"
+"hint": "informal",
+"also": [
+"laid / laide"
+]
 },
 {
 "fr": "l'avenue (f)",
@@ -15661,7 +16516,10 @@
 "en": "old, elderly",
 "nl": "bejaard",
 "say": "âgé, âgée",
-"type": "adj"
+"type": "adj",
+"also": [
+"vieux / vieille"
+]
 },
 {
 "fr": "l'aspect (m)",
@@ -15705,7 +16563,11 @@
 "nl": "schorsen, ophangen aan",
 "say": "suspendre",
 "type": "verb",
-"hint": "from"
+"hint": "from",
+"also": [
+"pendre",
+"accrocher"
+]
 },
 {
 "fr": "le menteur / la menteuse",
@@ -15818,7 +16680,10 @@
 "en": "revenge",
 "nl": "wraak",
 "say": "la vengeance",
-"type": "noun"
+"type": "noun",
+"also": [
+"la revanche"
+]
 },
 {
 "fr": "le musée",
@@ -15833,7 +16698,10 @@
 "nl": "uitzending",
 "say": "l'émission",
 "type": "noun",
-"hint": "TV, radio"
+"hint": "TV, radio",
+"also": [
+"le programme"
+]
 },
 {
 "fr": "justifier",
@@ -15848,7 +16716,10 @@
 "nl": "vervullen",
 "say": "emplir",
 "type": "verb",
-"hint": "literary"
+"hint": "literary",
+"also": [
+"remplir"
+]
 },
 {
 "fr": "le commerce",
@@ -15892,7 +16763,7 @@
 "nl": "burgerlijk",
 "say": "civil, civile",
 "type": "adj",
-"hint": "also: civil"
+"hint": "also means: civil"
 },
 {
 "fr": "approuver",
@@ -15973,7 +16844,10 @@
 "nl": "gewoon",
 "say": "ordinaire",
 "type": "adj",
-"hint": "alledaags"
+"hint": "alledaags",
+"also": [
+"banal / banale"
+]
 },
 {
 "fr": "particulièrement",
@@ -16065,7 +16939,10 @@
 "en": "to seize",
 "nl": "zich meester maken van",
 "say": "s'emparer de",
-"type": "verb"
+"type": "verb",
+"also": [
+"saisir"
+]
 },
 {
 "fr": "la lame",
@@ -16116,7 +16993,7 @@
 "nl": "decor",
 "say": "le décor",
 "type": "noun",
-"hint": "also: decor"
+"hint": "also means: decor"
 },
 {
 "fr": "le chapitre",
@@ -16154,7 +17031,7 @@
 "nl": "onderschrift",
 "say": "la légende",
 "type": "noun",
-"hint": "also: legende"
+"hint": "also means: legende"
 },
 {
 "fr": "l'essai (m)",
@@ -16191,7 +17068,7 @@
 "nl": "opvoeding, onderwijs",
 "say": "l'éducation",
 "type": "noun",
-"hint": "also: education"
+"hint": "also means: education"
 },
 {
 "fr": "le muscle",
@@ -16219,7 +17096,10 @@
 "en": "partner",
 "nl": "partner",
 "say": "le, la partenaire",
-"type": "noun"
+"type": "noun",
+"also": [
+"l'associé / l'associée"
+]
 },
 {
 "fr": "la libération",
@@ -16227,7 +17107,7 @@
 "nl": "bevrijding",
 "say": "la libération",
 "type": "noun",
-"hint": "also: liberation"
+"hint": "also means: liberation"
 },
 {
 "fr": "la barre",
@@ -16241,7 +17121,10 @@
 "en": "to cut, to trim",
 "nl": "snoeien, bijsnijden",
 "say": "tailler",
-"type": "verb"
+"type": "verb",
+"also": [
+"couper"
+]
 },
 {
 "fr": "le progrès",
@@ -16262,7 +17145,10 @@
 "en": "only, solely",
 "nl": "uitsluitend",
 "say": "uniquement",
-"type": "other"
+"type": "other",
+"also": [
+"seulement"
+]
 },
 {
 "fr": "traduire",
@@ -16312,7 +17198,11 @@
 "en": "to envisage, to plan",
 "nl": "van plan zijn",
 "say": "envisager",
-"type": "verb"
+"type": "verb",
+"also": [
+"projeter",
+"prévoir"
+]
 },
 {
 "fr": "la conviction",
@@ -16377,7 +17267,10 @@
 "en": "to collapse",
 "nl": "instorten",
 "say": "s'écrouler",
-"type": "verb"
+"type": "verb",
+"also": [
+"s'effondrer"
+]
 },
 {
 "fr": "la grange",
@@ -16392,7 +17285,7 @@
 "nl": "sla",
 "say": "la salade",
 "type": "noun",
-"hint": "also: salade"
+"hint": "also means: salade"
 },
 {
 "fr": "la pente",
@@ -16448,7 +17341,10 @@
 "en": "gap, difference",
 "nl": "afstand, verschil",
 "say": "l'écart",
-"type": "noun"
+"type": "noun",
+"also": [
+"la différence"
+]
 },
 {
 "fr": "le jus",
@@ -16669,7 +17565,7 @@
 "nl": "room",
 "say": "la crème",
 "type": "noun",
-"hint": "also: crème"
+"hint": "also means: crème"
 },
 {
 "fr": "le cercueil",
@@ -16777,7 +17673,10 @@
 "nl": "inlichten; informeren",
 "say": "renseigner",
 "type": "verb",
-"hint": "se renseigner"
+"hint": "se renseigner",
+"also": [
+"informer"
+]
 },
 {
 "fr": "la poubelle",
@@ -16798,7 +17697,10 @@
 "en": "disaster",
 "nl": "ramp",
 "say": "la catastrophe",
-"type": "noun"
+"type": "noun",
+"also": [
+"le désastre"
+]
 },
 {
 "fr": "la protection",
@@ -16827,7 +17729,7 @@
 "nl": "rondje",
 "say": "la tournée",
 "type": "noun",
-"hint": "drinks; also: tournee"
+"hint": "drinks; also means: tournee"
 },
 {
 "fr": "la dignité",
@@ -16848,7 +17750,10 @@
 "en": "ugly, plain",
 "nl": "lelijk, onaantrekkelijk",
 "say": "laid, laide",
-"type": "adj"
+"type": "adj",
+"also": [
+"moche"
+]
 },
 {
 "fr": "la cendre",
@@ -16883,7 +17788,10 @@
 "en": "individual, person",
 "nl": "individu",
 "say": "l'individu",
-"type": "noun"
+"type": "noun",
+"also": [
+"la personne"
+]
 },
 {
 "fr": "l'habitant / l'habitante",
@@ -16933,7 +17841,7 @@
 "nl": "commissie, boodschap",
 "say": "la commission",
 "type": "noun",
-"hint": "also: commission"
+"hint": "also means: commission"
 },
 {
 "fr": "le creux",
@@ -16961,7 +17869,10 @@
 "en": "really, actually",
 "nl": "in werkelijkheid",
 "say": "réellement",
-"type": "other"
+"type": "other",
+"also": [
+"vraiment"
+]
 },
 {
 "fr": "le marbre",
@@ -16976,7 +17887,11 @@
 "nl": "precies",
 "say": "précisément",
 "type": "other",
-"hint": "bijwoord"
+"hint": "bijwoord",
+"also": [
+"exactement",
+"justement"
+]
 },
 {
 "fr": "loger",
@@ -17004,7 +17919,10 @@
 "en": "tile, window pane",
 "nl": "tegel, ruit",
 "say": "le carreau",
-"type": "noun"
+"type": "noun",
+"also": [
+"la vitre"
+]
 },
 {
 "fr": "la proposition",
@@ -17068,7 +17986,7 @@
 "nl": "toverkunst",
 "say": "la magie",
 "type": "noun",
-"hint": "noun; also: magie"
+"hint": "noun; also means: magie"
 },
 {
 "fr": "la faiblesse",
@@ -17083,7 +18001,7 @@
 "nl": "gevel",
 "say": "la façade",
 "type": "noun",
-"hint": "also: façade"
+"hint": "also means: façade"
 },
 {
 "fr": "la photographie",
@@ -17119,7 +18037,10 @@
 "en": "to show; to demonstrate",
 "nl": "tonen; betogen",
 "say": "manifester",
-"type": "verb"
+"type": "verb",
+"also": [
+"montrer"
+]
 },
 {
 "fr": "éliminer",
@@ -17177,7 +18098,7 @@
 "nl": "vaart",
 "say": "l'élan",
 "type": "noun",
-"hint": "also: elan"
+"hint": "also means: elan"
 },
 {
 "fr": "le foie",
@@ -17206,7 +18127,10 @@
 "nl": "grapje",
 "say": "la plaisanterie",
 "type": "noun",
-"hint": "light"
+"hint": "light",
+"also": [
+"la blague"
+]
 },
 {
 "fr": "le canal",
@@ -17214,7 +18138,7 @@
 "nl": "kanaal",
 "say": "le canal",
 "type": "noun",
-"hint": "also: canal"
+"hint": "also means: canal"
 },
 {
 "fr": "l'ambulance (f)",
@@ -17229,7 +18153,7 @@
 "nl": "verbond, trouwring",
 "say": "l'alliance",
 "type": "noun",
-"hint": "also: alliance"
+"hint": "also means: alliance"
 },
 {
 "fr": "le plomb",
@@ -17266,7 +18190,10 @@
 "nl": "bakken, garen",
 "say": "cuire",
 "type": "verb",
-"hint": "with heat"
+"hint": "with heat",
+"also": [
+"cuisiner"
+]
 },
 {
 "fr": "le dépit",
@@ -17289,7 +18216,10 @@
 "nl": "voormiddag",
 "say": "la matinée",
 "type": "noun",
-"hint": "the whole morning"
+"hint": "the whole morning",
+"also": [
+"le matin"
+]
 },
 {
 "fr": "la copie",
@@ -17459,7 +18389,10 @@
 "nl": "kaartje",
 "say": "le ticket",
 "type": "noun",
-"hint": "bus, metro"
+"hint": "bus, metro",
+"also": [
+"le billet"
+]
 },
 {
 "fr": "absent / absente",
@@ -17487,7 +18420,10 @@
 "en": "to freeze",
 "nl": "vriezen",
 "say": "geler",
-"type": "verb"
+"type": "verb",
+"also": [
+"glacer"
+]
 },
 {
 "fr": "le salaire",
@@ -17573,7 +18509,7 @@
 "nl": "bliksem",
 "say": "l'éclair",
 "type": "noun",
-"hint": "also: éclair"
+"hint": "also means: éclair"
 },
 {
 "fr": "le chanteur / la chanteuse",
@@ -17588,7 +18524,7 @@
 "nl": "lezing, conferentie",
 "say": "la conférence",
 "type": "noun",
-"hint": "also: conference"
+"hint": "also means: conference"
 },
 {
 "fr": "distraire",
@@ -17616,7 +18552,10 @@
 "en": "to trigger",
 "nl": "in gang zetten",
 "say": "déclencher",
-"type": "verb"
+"type": "verb",
+"also": [
+"provoquer"
+]
 },
 {
 "fr": "le carnet",
@@ -17682,7 +18621,10 @@
 "nl": "inlichting",
 "say": "le renseignement",
 "type": "noun",
-"hint": "piece of"
+"hint": "piece of",
+"also": [
+"l'information (f)"
+]
 },
 {
 "fr": "la dette",
@@ -17776,7 +18718,10 @@
 "en": "fantastic",
 "nl": "fantastisch",
 "say": "fantastique",
-"type": "adj"
+"type": "adj",
+"also": [
+"formidable"
+]
 },
 {
 "fr": "la canne",
@@ -17790,7 +18735,10 @@
 "en": "to undo",
 "nl": "losmaken, uitpakken",
 "say": "défaire",
-"type": "verb"
+"type": "verb",
+"also": [
+"détacher"
+]
 },
 {
 "fr": "gémir",
@@ -17868,7 +18816,10 @@
 "en": "naughty, ugly",
 "nl": "stout, lelijk",
 "say": "vilain, vilaine",
-"type": "adj"
+"type": "adj",
+"also": [
+"méchant / méchante"
+]
 },
 {
 "fr": "le soulier",
@@ -17876,7 +18827,10 @@
 "nl": "schoeisel",
 "say": "le soulier",
 "type": "noun",
-"hint": "old-fashioned"
+"hint": "old-fashioned",
+"also": [
+"la chaussure"
+]
 },
 {
 "fr": "la fierté",
@@ -17941,7 +18895,10 @@
 "nl": "wandelen",
 "say": "se balader",
 "type": "verb",
-"hint": "slenteren"
+"hint": "slenteren",
+"also": [
+"se promener"
+]
 },
 {
 "fr": "la panique",
@@ -17977,7 +18934,7 @@
 "nl": "angst",
 "say": "la terreur",
 "type": "noun",
-"hint": "also: terreur"
+"hint": "also means: terreur"
 },
 {
 "fr": "international / internationale",
@@ -18044,7 +19001,12 @@
 "nl": "leuk, tof; uil",
 "say": "chouette",
 "type": "adj",
-"hint": "informal"
+"hint": "informal",
+"also": [
+"super",
+"formidable",
+"sympa"
+]
 },
 {
 "fr": "introduire",
@@ -18088,7 +19050,7 @@
 "nl": "besparing",
 "say": "l'économie",
 "type": "noun",
-"hint": "also: economie"
+"hint": "also means: economie"
 },
 {
 "fr": "idéal / idéale",
@@ -18117,7 +19079,7 @@
 "nl": "vakblad",
 "say": "la revue",
 "type": "noun",
-"hint": "journal; also: revue"
+"hint": "journal; also means: revue"
 },
 {
 "fr": "le règlement",
@@ -18125,7 +19087,7 @@
 "nl": "afrekening",
 "say": "le règlement",
 "type": "noun",
-"hint": "also: reglement"
+"hint": "also means: reglement"
 },
 {
 "fr": "défiler",
@@ -18185,7 +19147,10 @@
 "nl": "vrezen",
 "say": "redouter",
 "type": "verb",
-"hint": "duchten"
+"hint": "duchten",
+"also": [
+"craindre"
+]
 },
 {
 "fr": "le comportement",
@@ -18259,7 +19224,10 @@
 "en": "city, housing estate",
 "nl": "stad, wijk",
 "say": "la cité",
-"type": "noun"
+"type": "noun",
+"also": [
+"la ville"
+]
 },
 {
 "fr": "le canapé",
@@ -18333,7 +19301,7 @@
 "nl": "vooruitzicht, perspectief",
 "say": "la perspective",
 "type": "noun",
-"hint": "also: perspective"
+"hint": "also means: perspective"
 },
 {
 "fr": "paisible",
@@ -18427,14 +19395,17 @@
 "nl": "spanning, bloeddruk",
 "say": "la tension",
 "type": "noun",
-"hint": "also: tension"
+"hint": "also means: tension"
 },
 {
 "fr": "suffisamment",
 "en": "enough, sufficiently",
 "nl": "voldoende",
 "say": "suffisamment",
-"type": "other"
+"type": "other",
+"also": [
+"assez"
+]
 },
 {
 "fr": "la chaussette",
@@ -18470,7 +19441,11 @@
 "en": "to project, to plan",
 "nl": "projecteren, plannen",
 "say": "projeter",
-"type": "verb"
+"type": "verb",
+"also": [
+"envisager",
+"prévoir"
+]
 },
 {
 "fr": "l'analyse (f)",
@@ -18505,7 +19480,10 @@
 "en": "to provide",
 "nl": "bezorgen",
 "say": "procurer",
-"type": "verb"
+"type": "verb",
+"also": [
+"fournir"
+]
 },
 {
 "fr": "l'ambition (f)",
@@ -18562,7 +19540,10 @@
 "nl": "schattig",
 "say": "adorable",
 "type": "adj",
-"hint": "lief"
+"hint": "lief",
+"also": [
+"mignon / mignonne"
+]
 },
 {
 "fr": "le soupçon",
@@ -18584,7 +19565,10 @@
 "nl": "koken",
 "say": "cuisiner",
 "type": "verb",
-"hint": "prepare food"
+"hint": "prepare food",
+"also": [
+"cuire"
+]
 },
 {
 "fr": "la fac",
@@ -18606,7 +19590,10 @@
 "en": "wound, nuisance",
 "nl": "wond, plaag",
 "say": "la plaie",
-"type": "noun"
+"type": "noun",
+"also": [
+"la blessure"
+]
 },
 {
 "fr": "la possession",
@@ -18635,7 +19622,10 @@
 "en": "final",
 "nl": "laatst, eind-",
 "say": "final, finale",
-"type": "adj"
+"type": "adj",
+"also": [
+"définitif / définitive"
+]
 },
 {
 "fr": "récemment",
@@ -18709,7 +19699,7 @@
 "nl": "buis; hit",
 "say": "le tube",
 "type": "noun",
-"hint": "song; also: tube"
+"hint": "song; also means: tube"
 },
 {
 "fr": "réchauffer",
@@ -18773,7 +19763,10 @@
 "nl": "vieren, voltrekken",
 "say": "célébrer",
 "type": "verb",
-"hint": "formally; a ceremony"
+"hint": "formally; a ceremony",
+"also": [
+"fêter"
+]
 },
 {
 "fr": "clairement",
@@ -18803,7 +19796,10 @@
 "nl": "vergadering",
 "say": "l'assemblée",
 "type": "noun",
-"hint": "assemblee"
+"hint": "assemblee",
+"also": [
+"la réunion"
+]
 },
 {
 "fr": "le divorce",
@@ -18848,7 +19844,7 @@
 "nl": "pensioen",
 "say": "la pension",
 "type": "noun",
-"hint": "also: pension"
+"hint": "also means: pension"
 },
 {
 "fr": "redescendre",
@@ -18876,7 +19872,10 @@
 "en": "to double, to overtake",
 "nl": "verdubbelen, inhalen",
 "say": "doubler",
-"type": "verb"
+"type": "verb",
+"also": [
+"dépasser"
+]
 },
 {
 "fr": "la reprise",
@@ -18955,7 +19954,10 @@
 "nl": "kerel",
 "say": "le bonhomme",
 "type": "noun",
-"hint": "mannetje"
+"hint": "mannetje",
+"also": [
+"le type"
+]
 },
 {
 "fr": "l'invitation (f)",
@@ -18970,7 +19972,10 @@
 "nl": "in elkaar zakken",
 "say": "s'effondrer",
 "type": "verb",
-"hint": "person, prices"
+"hint": "person, prices",
+"also": [
+"s'écrouler"
+]
 },
 {
 "fr": "boucher",
@@ -18999,7 +20004,10 @@
 "en": "to release, to loosen",
 "nl": "vrijlaten, losser maken",
 "say": "relâcher",
-"type": "verb"
+"type": "verb",
+"also": [
+"libérer"
+]
 },
 {
 "fr": "l'oignon (m)",
@@ -19020,7 +20028,10 @@
 "en": "to practise",
 "nl": "beoefenen",
 "say": "pratiquer",
-"type": "verb"
+"type": "verb",
+"also": [
+"exercer"
+]
 },
 {
 "fr": "le char",
@@ -19072,7 +20083,10 @@
 "nl": "voetpad",
 "say": "le sentier",
 "type": "noun",
-"hint": "footpath"
+"hint": "footpath",
+"also": [
+"le chemin"
+]
 },
 {
 "fr": "étirer",
@@ -19129,7 +20143,10 @@
 "en": "to worry, to concern",
 "nl": "bezighouden, verontrusten",
 "say": "préoccuper",
-"type": "verb"
+"type": "verb",
+"also": [
+"s'inquiéter"
+]
 },
 {
 "fr": "le demi-tour",
@@ -19145,7 +20162,7 @@
 "nl": "verwarring, stoornis",
 "say": "le trouble",
 "type": "noun",
-"hint": "also: trouble"
+"hint": "also means: trouble"
 },
 {
 "fr": "interminable",
@@ -19160,7 +20177,7 @@
 "nl": "verschijning",
 "say": "l'apparition",
 "type": "noun",
-"hint": "also: apparition"
+"hint": "also means: apparition"
 },
 {
 "fr": "tâcher",
@@ -19168,7 +20185,10 @@
 "nl": "trachten",
 "say": "tâcher",
 "type": "verb",
-"hint": "tâcher de"
+"hint": "tâcher de",
+"also": [
+"essayer"
+]
 },
 {
 "fr": "isoler",
@@ -19189,7 +20209,10 @@
 "en": "to manage",
 "nl": "beheren",
 "say": "gérer",
-"type": "verb"
+"type": "verb",
+"also": [
+"diriger"
+]
 },
 {
 "fr": "le cuivre",
@@ -19340,7 +20363,7 @@
 "nl": "plaatsing",
 "say": "la pose",
 "type": "noun",
-"hint": "also: pose"
+"hint": "also means: pose"
 },
 {
 "fr": "visible",
@@ -19419,7 +20442,7 @@
 "nl": "streng",
 "say": "sévère",
 "type": "adj",
-"hint": "also: severe"
+"hint": "also means: severe"
 },
 {
 "fr": "le témoignage",
@@ -19455,7 +20478,10 @@
 "en": "final, definitive",
 "nl": "definitief",
 "say": "définitif, définitive",
-"type": "adj"
+"type": "adj",
+"also": [
+"final / finale"
+]
 },
 {
 "fr": "l'indifférence (f)",
@@ -19582,7 +20608,10 @@
 "en": "to preserve",
 "nl": "behouden",
 "say": "préserver",
-"type": "verb"
+"type": "verb",
+"also": [
+"conserver"
+]
 },
 {
 "fr": "bondir",
@@ -19590,7 +20619,10 @@
 "nl": "springen",
 "say": "bondir",
 "type": "verb",
-"hint": "opspringen"
+"hint": "opspringen",
+"also": [
+"sauter"
+]
 },
 {
 "fr": "le savon",
@@ -19604,7 +20636,10 @@
 "en": "reception",
 "nl": "receptie, ontvangst",
 "say": "la réception",
-"type": "noun"
+"type": "noun",
+"also": [
+"l'accueil (m)"
+]
 },
 {
 "fr": "errer",
@@ -19619,7 +20654,10 @@
 "nl": "reclame",
 "say": "la pub",
 "type": "noun",
-"hint": "informal"
+"hint": "informal",
+"also": [
+"la publicité"
+]
 },
 {
 "fr": "normalement",
@@ -19641,7 +20679,10 @@
 "nl": "fiasco",
 "say": "le désastre",
 "type": "noun",
-"hint": "fiasco"
+"hint": "fiasco",
+"also": [
+"la catastrophe"
+]
 },
 {
 "fr": "le pêcheur",
@@ -19655,7 +20696,11 @@
 "en": "to close, to conclude",
 "nl": "afsluiten",
 "say": "clore",
-"type": "verb"
+"type": "verb",
+"also": [
+"fermer",
+"conclure"
+]
 },
 {
 "fr": "prolonger",
@@ -19677,7 +20722,7 @@
 "nl": "kleedkamer",
 "say": "la loge",
 "type": "noun",
-"hint": "also: loge"
+"hint": "also means: loge"
 },
 {
 "fr": "insupportable",
@@ -19713,7 +20758,10 @@
 "en": "fight, brawl",
 "nl": "vechtpartij",
 "say": "la bagarre",
-"type": "noun"
+"type": "noun",
+"also": [
+"le combat"
+]
 },
 {
 "fr": "misérable",
@@ -19721,14 +20769,17 @@
 "nl": "ellendig",
 "say": "misérable",
 "type": "adj",
-"hint": "also: miserable"
+"hint": "also means: miserable"
 },
 {
 "fr": "trancher",
 "en": "to slice, to settle",
 "nl": "snijden, beslechten",
 "say": "trancher",
-"type": "verb"
+"type": "verb",
+"also": [
+"couper"
+]
 },
 {
 "fr": "la production",
@@ -19794,7 +20845,10 @@
 "nl": "slap, zacht",
 "say": "mou, molle",
 "type": "adj",
-"hint": "week"
+"hint": "week",
+"also": [
+"doux / douce"
+]
 },
 {
 "fr": "l'indice (m)",
@@ -19933,7 +20987,10 @@
 "nl": "overwinnen",
 "say": "surmonter",
 "type": "verb",
-"hint": "te boven komen"
+"hint": "te boven komen",
+"also": [
+"vaincre"
+]
 },
 {
 "fr": "l'envers (m)",
@@ -20019,7 +21076,10 @@
 "nl": "voetbal",
 "say": "le foot",
 "type": "noun",
-"hint": "the sport, informal"
+"hint": "the sport, informal",
+"also": [
+"le ballon"
+]
 },
 {
 "fr": "l'orchestre (m)",
@@ -20041,7 +21101,10 @@
 "nl": "toestemming",
 "say": "l'autorisation",
 "type": "noun",
-"hint": "officieel"
+"hint": "officieel",
+"also": [
+"la permission"
+]
 },
 {
 "fr": "le commentaire",
@@ -20085,7 +21148,7 @@
 "nl": "hal",
 "say": "le hall",
 "type": "noun",
-"hint": "also: hall"
+"hint": "also means: hall"
 },
 {
 "fr": "calculer",
@@ -20219,7 +21282,7 @@
 "nl": "moraal, moreel",
 "say": "la morale",
 "type": "noun",
-"hint": "also: morale"
+"hint": "also means: morale"
 },
 {
 "fr": "la blouse",
@@ -20227,7 +21290,7 @@
 "nl": "bloes, schort",
 "say": "la blouse",
 "type": "noun",
-"hint": "lab; also: blouse"
+"hint": "lab; also means: blouse"
 },
 {
 "fr": "la boisson",
@@ -20242,7 +21305,11 @@
 "nl": "ontzettend",
 "say": "drôlement",
 "type": "other",
-"hint": "informal"
+"hint": "informal",
+"also": [
+"vraiment",
+"vachement"
+]
 },
 {
 "fr": "la caresse",
@@ -20271,7 +21338,7 @@
 "nl": "toezicht",
 "say": "la surveillance",
 "type": "noun",
-"hint": "also: surveillance"
+"hint": "also means: surveillance"
 },
 {
 "fr": "le nœud",
@@ -20336,7 +21403,10 @@
 "en": "objective, aim",
 "nl": "doelstelling",
 "say": "l'objectif",
-"type": "noun"
+"type": "noun",
+"also": [
+"le but"
+]
 },
 {
 "fr": "le compliment",
@@ -20505,7 +21575,10 @@
 "en": "to annoy, to get on someone's nerves",
 "nl": "ergeren",
 "say": "agacer",
-"type": "verb"
+"type": "verb",
+"also": [
+"embêter"
+]
 },
 {
 "fr": "succéder",
@@ -20614,7 +21687,11 @@
 "en": "nice, likeable",
 "nl": "sympathiek",
 "say": "sympathique",
-"type": "adj"
+"type": "adj",
+"also": [
+"gentil / gentille",
+"sympa"
+]
 },
 {
 "fr": "l'élection (f)",
@@ -20635,7 +21712,11 @@
 "en": "full, filled",
 "nl": "gevuld",
 "say": "rempli, remplie",
-"type": "adj"
+"type": "adj",
+"also": [
+"complet / complète",
+"plein / pleine"
+]
 },
 {
 "fr": "la ruelle",
@@ -20678,7 +21759,10 @@
 "nl": "verbinden",
 "say": "relier",
 "type": "verb",
-"hint": "aaneen"
+"hint": "aaneen",
+"also": [
+"lier"
+]
 },
 {
 "fr": "aigu / aiguë",
@@ -20714,7 +21798,10 @@
 "nl": "waanzin",
 "say": "le délire",
 "type": "noun",
-"hint": "delirium"
+"hint": "delirium",
+"also": [
+"la folie"
+]
 },
 {
 "fr": "résonner",
@@ -20750,7 +21837,10 @@
 "nl": "opvullen, vervullen",
 "say": "combler",
 "type": "verb",
-"hint": "a gap"
+"hint": "a gap",
+"also": [
+"remplir"
+]
 },
 {
 "fr": "brusque",
@@ -20846,7 +21936,10 @@
 "nl": "alledaags",
 "say": "banal, banale",
 "type": "adj",
-"hint": "also: banal"
+"hint": "also means: banal",
+"also": [
+"ordinaire"
+]
 },
 {
 "fr": "le saut",
@@ -20918,7 +22011,10 @@
 "nl": "aansnijden, beginnen aan",
 "say": "entamer",
 "type": "verb",
-"hint": "on"
+"hint": "on",
+"also": [
+"commencer"
+]
 },
 {
 "fr": "racheter",
@@ -21108,7 +22204,10 @@
 "nl": "beheersen",
 "say": "maîtriser",
 "type": "verb",
-"hint": "meester zijn"
+"hint": "meester zijn",
+"also": [
+"contrôler"
+]
 },
 {
 "fr": "sinistre",
@@ -21160,7 +22259,7 @@
 "nl": "toespeling",
 "say": "l'allusion",
 "type": "noun",
-"hint": "also: allusion"
+"hint": "also means: allusion"
 },
 {
 "fr": "l'ordonnance (f)",
@@ -21225,7 +22324,7 @@
 "nl": "scenario",
 "say": "le scénario",
 "type": "noun",
-"hint": "also: scenario"
+"hint": "also means: scenario"
 },
 {
 "fr": "la civilisation",
@@ -21247,7 +22346,10 @@
 "nl": "ontvreemden",
 "say": "dérober",
 "type": "verb",
-"hint": "literary"
+"hint": "literary",
+"also": [
+"voler"
+]
 },
 {
 "fr": "la douzaine",
@@ -21262,7 +22364,11 @@
 "nl": "knopen",
 "say": "nouer",
 "type": "verb",
-"hint": "a knot"
+"hint": "a knot",
+"also": [
+"attacher",
+"lier"
+]
 },
 {
 "fr": "l'associé / l'associée",
@@ -21270,7 +22376,10 @@
 "nl": "vennoot",
 "say": "l'associé, l'associée",
 "type": "noun",
-"hint": "business"
+"hint": "business",
+"also": [
+"le / la partenaire"
+]
 },
 {
 "fr": "la pizza",
@@ -21285,14 +22394,20 @@
 "nl": "berg",
 "say": "le mont",
 "type": "noun",
-"hint": "in namen"
+"hint": "in namen",
+"also": [
+"la montagne"
+]
 },
 {
 "fr": "amical / amicale",
 "en": "friendly",
 "nl": "vriendschappelijk",
 "say": "amical, amicale",
-"type": "adj"
+"type": "adj",
+"also": [
+"aimable"
+]
 },
 {
 "fr": "la tragédie",
@@ -21350,7 +22465,10 @@
 "nl": "hersens",
 "say": "la cervelle",
 "type": "noun",
-"hint": "s; as food, informal"
+"hint": "s; as food, informal",
+"also": [
+"les cerveau"
+]
 },
 {
 "fr": "pêcher",
@@ -21386,7 +22504,10 @@
 "nl": "afmeting",
 "say": "la dimension",
 "type": "noun",
-"hint": "also: dimension"
+"hint": "also means: dimension",
+"also": [
+"la taille"
+]
 },
 {
 "fr": "définitivement",
@@ -21437,7 +22558,10 @@
 "nl": "wand",
 "say": "la paroi",
 "type": "noun",
-"hint": "inside"
+"hint": "inside",
+"also": [
+"le mur"
+]
 },
 {
 "fr": "conscient / consciente",
@@ -21510,7 +22634,10 @@
 "en": "welcome, reception desk",
 "nl": "onthaal, receptie",
 "say": "l'accueil",
-"type": "noun"
+"type": "noun",
+"also": [
+"la réception"
+]
 },
 {
 "fr": "l'autoroute (f)",
@@ -21532,7 +22659,7 @@
 "nl": "bestek",
 "say": "le couvert",
 "type": "noun",
-"hint": "also: couvert"
+"hint": "also means: couvert"
 },
 {
 "fr": "réfléchi / réfléchie",
@@ -21561,7 +22688,7 @@
 "nl": "partij, prijs",
 "say": "le lot",
 "type": "noun",
-"hint": "also: lot"
+"hint": "also means: lot"
 },
 {
 "fr": "efficace",
@@ -21604,7 +22731,7 @@
 "nl": "correct",
 "say": "correct, correcte",
 "type": "adj",
-"hint": "also: correct"
+"hint": "also means: correct"
 },
 {
 "fr": "mondial / mondiale",
@@ -21619,7 +22746,10 @@
 "nl": "hoop, verwachting",
 "say": "l'espérance",
 "type": "noun",
-"hint": "espérance de vie"
+"hint": "espérance de vie",
+"also": [
+"l'espoir (m)"
+]
 },
 {
 "fr": "le frigo",
@@ -21656,7 +22786,7 @@
 "nl": "schuim; mos",
 "say": "la mousse",
 "type": "noun",
-"hint": "also: mousse"
+"hint": "also means: mousse"
 },
 {
 "fr": "assommer",
@@ -21706,7 +22836,7 @@
 "nl": "roeping",
 "say": "la vocation",
 "type": "noun",
-"hint": "also: vocation"
+"hint": "also means: vocation"
 },
 {
 "fr": "le murmure",
@@ -21735,7 +22865,7 @@
 "nl": "straal",
 "say": "le jet",
 "type": "noun",
-"hint": "also: jet"
+"hint": "also means: jet"
 },
 {
 "fr": "le sapin",
@@ -21765,7 +22895,7 @@
 "nl": "verbintenis",
 "say": "l'engagement",
 "type": "noun",
-"hint": "also: engagement"
+"hint": "also means: engagement"
 },
 {
 "fr": "l'électricité (f)",
@@ -21800,7 +22930,10 @@
 "en": "to freeze, to chill",
 "nl": "bevriezen, verkillen",
 "say": "glacer",
-"type": "verb"
+"type": "verb",
+"also": [
+"geler"
+]
 },
 {
 "fr": "le tonnerre",
@@ -21915,7 +23048,10 @@
 "en": "coming, arrival",
 "nl": "komst",
 "say": "la venue",
-"type": "noun"
+"type": "noun",
+"also": [
+"l'arrivée (f)"
+]
 },
 {
 "fr": "le laboratoire",
@@ -21951,7 +23087,7 @@
 "nl": "tussenkomst, ingreep",
 "say": "l'intervention",
 "type": "noun",
-"hint": "also: intervention"
+"hint": "also means: intervention"
 },
 {
 "fr": "l'innocence (f)",
@@ -21980,7 +23116,10 @@
 "nl": "jack",
 "say": "le blouson",
 "type": "noun",
-"hint": "short"
+"hint": "short",
+"also": [
+"la veste"
+]
 },
 {
 "fr": "le ruban",
@@ -22038,7 +23177,10 @@
 "nl": "opduiken",
 "say": "émerger",
 "type": "verb",
-"hint": "boven water"
+"hint": "boven water",
+"also": [
+"surgir"
+]
 },
 {
 "fr": "paniquer",
@@ -22103,7 +23245,7 @@
 "nl": "ongeduldig",
 "say": "impatient, impatiente",
 "type": "adj",
-"hint": "also: impatient"
+"hint": "also means: impatient"
 },
 {
 "fr": "la ressource",
@@ -22191,7 +23333,7 @@
 "nl": "herhaling, repetitie",
 "say": "la répétition",
 "type": "noun",
-"hint": "also: repetition"
+"hint": "also means: repetition"
 },
 {
 "fr": "se lasser de",
@@ -22227,7 +23369,11 @@
 "nl": "heel erg",
 "say": "vachement",
 "type": "other",
-"hint": "informal"
+"hint": "informal",
+"also": [
+"vraiment",
+"drôlement"
+]
 },
 {
 "fr": "le délai",
@@ -22270,7 +23416,7 @@
 "nl": "hulp, publiek",
 "say": "l'assistance",
 "type": "noun",
-"hint": "also: assistance"
+"hint": "also means: assistance"
 },
 {
 "fr": "traquer",
@@ -22336,7 +23482,10 @@
 "nl": "schitterend",
 "say": "splendide",
 "type": "adj",
-"hint": "prachtig"
+"hint": "prachtig",
+"also": [
+"superbe"
+]
 },
 {
 "fr": "l'expert (m)",
@@ -22358,7 +23507,10 @@
 "en": "to change, to modify",
 "nl": "wijzigen",
 "say": "modifier",
-"type": "verb"
+"type": "verb",
+"also": [
+"changer"
+]
 },
 {
 "fr": "la charité",
@@ -22460,7 +23612,10 @@
 "en": "success, achievement",
 "nl": "welslagen",
 "say": "la réussite",
-"type": "noun"
+"type": "noun",
+"also": [
+"le succès"
+]
 },
 {
 "fr": "minable",
@@ -22488,7 +23643,10 @@
 "en": "to write, to draft",
 "nl": "opstellen",
 "say": "rédiger",
-"type": "verb"
+"type": "verb",
+"also": [
+"écrire"
+]
 },
 {
 "fr": "le cachet",
@@ -22538,7 +23696,10 @@
 "nl": "verspreiden",
 "say": "disperser",
 "type": "verb",
-"hint": "uiteen"
+"hint": "uiteen",
+"also": [
+"répandre"
+]
 },
 {
 "fr": "parisien / parisienne",
@@ -22575,7 +23736,7 @@
 "nl": "waarschijnlijk",
 "say": "probable",
 "type": "adj",
-"hint": "also: probable"
+"hint": "also means: probable"
 },
 {
 "fr": "l'abandon (m)",
@@ -22604,7 +23765,10 @@
 "nl": "reclame",
 "say": "la publicité",
 "type": "noun",
-"hint": "advertentie"
+"hint": "advertentie",
+"also": [
+"la pub"
+]
 },
 {
 "fr": "le candidat / la candidate",
@@ -22633,15 +23797,15 @@
 "nl": "dienst, bureau",
 "say": "l'office",
 "type": "noun",
-"hint": "also: office"
+"hint": "also means: office"
 },
 {
 "fr": "la précision",
-"en": "detail",
-"nl": "nauwkeurigheid, verduidelijking",
+"en": "accuracy",
+"nl": "nauwkeurigheid, precisie",
 "say": "la précision",
 "type": "noun",
-"hint": "also: precision"
+"hint": "also means: precision"
 },
 {
 "fr": "cardiaque",
@@ -22686,7 +23850,7 @@
 "nl": "zeemeermin",
 "say": "la sirène",
 "type": "noun",
-"hint": "also: sirene"
+"hint": "also means: sirene"
 },
 {
 "fr": "hisser",
@@ -22803,7 +23967,10 @@
 "nl": "toeval",
 "say": "la coïncidence",
 "type": "noun",
-"hint": "samenloop"
+"hint": "samenloop",
+"also": [
+"le hasard"
+]
 },
 {
 "fr": "subtil / subtile",

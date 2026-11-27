@@ -403,3 +403,57 @@ body.empty .card { cursor: default; }
 .group > .row.action:first-child { border-top: 0; }
 .row.action.danger { color: var(--no); }
 .focus-note a { color: var(--accent); }
+
+/* "Also right" synonyms on the back of the card */
+.back-also { margin-top: 8px; font-size: 15px; font-weight: 600; opacity: .85; }
+.back-also:empty { display: none; }
+
+/* ---------- word list ---------- */
+.stats .right { gap: 4px; }
+.list-panel { height: 88%; display: flex; flex-direction: column; }
+.sheet-close {
+  border: 0; background: transparent; color: var(--accent);
+  font-size: 17px; font-weight: 600; cursor: pointer;
+}
+#list-search {
+  width: 100%;
+  margin: 8px 0 4px;
+  padding: 10px 14px;
+  font-size: 16px;
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.list-summary { margin: 6px 4px 8px; font-size: 13px; color: var(--muted); }
+.word-list {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: var(--panel);
+  border-radius: 16px;
+  -webkit-overflow-scrolling: touch;
+}
+.word-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  border-top: 1px solid var(--line);
+  cursor: pointer;
+}
+.word-list li:first-child { border-top: 0; }
+.word-list .w-main { flex: 1; min-width: 0; }
+.word-list .w-fr { font-weight: 600; font-size: 17px; }
+.word-list .w-front { font-size: 14px; color: var(--muted); overflow-wrap: anywhere; }
+.word-list .w-tag { font-size: 12px; color: var(--muted); }
+.word-list .w-score { flex: none; text-align: right; font-variant-numeric: tabular-nums; }
+.word-list .w-pct { font-weight: 700; font-size: 16px; }
+.word-list .w-n { font-size: 12px; color: var(--muted); }
+.w-pct.bad { color: var(--no); }
+.w-pct.mid { color: #d98b1c; }
+.w-pct.good { color: var(--yes); }
+.w-pct.none { color: var(--muted); font-weight: 500; font-size: 13px; }

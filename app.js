@@ -169,6 +169,8 @@ function grade(correct) {
   // Extra practice on a card that isn't due yet doesn't change it, right or wrong:
   // otherwise one slip while waiting would keep small sets from ever moving on.
   const extraPractice = mode === 'ahead' && early && p.b >= EARLY_PROMOTE_BOX;
+  // Right/wrong tallies feed the word list (every answer counts, practice included).
+  if (correct) p.r = (p.r || 0) + 1; else p.w = (p.w || 0) + 1;
   if (!extraPractice) {
     if (!correct) {
       p.b = 1;
@@ -250,6 +252,7 @@ function show(next) {
     card.classList.remove('flipped', 'is-new');
     $('tag-front').textContent = '';
     $('back-hint').textContent = '';
+    $('back-also').textContent = '';
     setText($('en'), 'No cards to show');
     setText($('nl'), 'Turn on a word type in settings (⚙︎)');
     $('hint').textContent = '';
@@ -267,6 +270,7 @@ function show(next) {
   setText($('nl'), next.w.nl);
   setText($('fr'), next.w.fr, true);
   $('back-hint').textContent = next.w.hint || '';  // extra context only after flipping
+  $('back-also').textContent = next.w.also ? `Also right: ${next.w.also.join(', ')}` : '';
   $('tag-front').textContent = next.w.tag || '';
   $('tag-back').textContent = next.w.tag || '';
   card.classList.toggle('is-new', next.mode === 'new');
@@ -439,7 +443,7 @@ $('btn-yes').addEventListener('click', () => flyOut(true));
 $('btn-no').addEventListener('click', () => flyOut(false));
 
 document.addEventListener('keydown', (e) => {
-  if (!current || sheetOpen()) return;
+  if (!current || sheetOpen() || (typeof listOpen === 'function' && listOpen())) return;
   if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); if (!busy) flip(); }
   else if (e.key === 'ArrowRight') flyOut(true);
   else if (e.key === 'ArrowLeft') flyOut(false);

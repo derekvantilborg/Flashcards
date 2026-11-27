@@ -20,6 +20,7 @@
     <span id="learned"></span>
     <span class="right">
       <span id="today"></span>
+      <button class="gear" id="list-btn" aria-label="Word list">☰</button>
       <button class="gear" id="gear" aria-label="Settings">⚙︎</button>
     </span>
   </header>
@@ -36,6 +37,7 @@
         <div class="face back">
           <div class="fr" id="fr"></div>
           <div class="back-hint" id="back-hint"></div>
+          <div class="back-also" id="back-also"></div>
           <button class="speak" id="speak" aria-label="Pronounce">🔊</button>
           <span class="tag" id="tag-back"></span>
         </div>
@@ -116,7 +118,21 @@
     </div>
   </div>
 
+  <div class="sheet" id="list-sheet" hidden>
+    <div class="sheet-backdrop"></div>
+    <div class="sheet-panel list-panel" role="dialog" aria-label="Word list">
+      <div class="sheet-head">
+        <h2>Your words</h2>
+        <button class="sheet-close" id="list-done">Done</button>
+      </div>
+      <input id="list-search" type="search" placeholder="Search French, English or Dutch" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <p class="list-summary" id="list-summary"></p>
+      <ol class="word-list" id="word-list"></ol>
+    </div>
+  </div>
+
   <script src="app.js"></script>
+  <script src="list.js"></script>
   <script src="sync.js"></script>
 </body>
 </html>

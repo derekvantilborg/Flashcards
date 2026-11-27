@@ -312,7 +312,7 @@ candidat | candidate | kandidaat | le candidat / la candidate
 mûr | ripe, mature | rijp | mûr / mûre
 marteau | hammer | hamer
 office | office, service | dienst, bureau
-précision | precision, detail | nauwkeurigheid, verduidelijking
+précision | accuracy, precision | nauwkeurigheid, precisie
 cardiaque | cardiac (crise cardiaque = heart attack) | hart- (hartaanval)
 ardent | burning, passionate | vurig
 pavillon | detached house, pavilion | vrijstaand huis, paviljoen
