@@ -92,7 +92,7 @@ def drop_answer_glosses(text, answer):
 def move_hints_to_back(card):
     en, en_h = split_hint(card["en"])
     nl, nl_h = split_hint(card["nl"])
-    if card.get("type") != "conj":
+    if card.get("type") not in ("conj", "sentence"):
         answer = _plain(re.sub(r"^(le|la|les|l')\s*|\s*\(.*?\)", "", card["fr"].split(" / ")[0]).strip())
         en, en_moved = drop_answer_glosses(en, answer)
         nl, nl_moved = drop_answer_glosses(nl, answer)
@@ -255,6 +255,35 @@ def main(lexique, n):
     types = defaultdict(int)
     for w in out:
         types[w["type"]] += 1
+    # Everyday sentences (data/sentences.txt), slotted in one per ten words so they
+    # arrive gradually in normal study instead of after the whole word list.
+    sentences = []
+    known_fr = {w["fr"] for w in out}
+    for ln, line in enumerate((DATA / "sentences.txt").read_text(encoding="utf-8").splitlines(), 1):
+        if not line.strip() or line.startswith("#"):
+            continue
+        parts = [x.strip() for x in line.split(" | ")]
+        if len(parts) not in (3, 4) or not all(parts[:3]):
+            print(f"ERROR sentences.txt:{ln}: bad line: {line}")
+            sys.exit(1)
+        fr, en, nl = parts[:3]
+        if fr in known_fr:
+            print(f"ERROR sentences.txt:{ln}: '{fr}' is already a card")
+            sys.exit(1)
+        known_fr.add(fr)
+        if len(parts) == 4 and parts[3] == "fam":
+            en += " (casual)"
+        sentences.append({"fr": fr, "en": en, "nl": nl, "say": re.sub(r"\s*\(.*?\)", "", fr).strip(),
+                          "type": "sentence", "sets": ["sentences"]})
+    merged, si = [], 0
+    for i, w in enumerate(out):
+        merged.append(w)
+        if i >= 30 and (i - 30) % 10 == 0 and si < len(sentences):
+            merged.append(sentences[si])
+            si += 1
+    out = merged + sentences[si:]
+    print(f"{len(sentences)} everyday sentences")
+
     cards = [move_hints_to_back(c) for c in out + conj]
 
     # Synonyms (data/also.txt): the back of each card names the other acceptable answer.
@@ -278,7 +307,7 @@ def main(lexique, n):
     (ROOT / "data" / "same_fronts.txt").write_text(
         "\n".join(f"{en} / {nl}: {' | '.join(frs)}" for (en, nl), frs in sorted(dupes.items())) + "\n", encoding="utf-8")
     (ROOT / "words.json").write_text(json.dumps(cards, ensure_ascii=False, indent=0), encoding="utf-8")
-    print(f"wrote words.json: {len(out)} words {dict(types)} ({len(words) - len(out)} in reserve) "
+    print(f"wrote words.json: {len(out)} words {dict(types)} ({len(words) - n if len(words) > n else 0} in reserve) + {len(sentences)} sentences "
           f"+ {len(conj)} conjugation cards")
 
 

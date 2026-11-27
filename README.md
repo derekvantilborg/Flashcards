@@ -10,6 +10,8 @@ Meant to be added to the iPhone Home Screen from Safari.
   (⚙︎ → Sync; needs a GitHub token with only `gist` access, pasted once per device). Each card keeps the time it
   was last answered, so merging two devices keeps the newest answer per card. ⚙︎ → Backup exports/imports the
   same data as a JSON file.
+- ~250 everyday sentences (A1–A2, `data/sentences.txt`): what people actually say at the bakery, in shops, making plans…
+  They're mixed in with the words, or study only them via ⚙︎ → Focus → Everyday sentences.
 - ☰ Word list: every card you've answered, lowest accuracy first (tap a word to hear it).
 - Synonyms that fit the same front (e.g. *le type* / *le mec*) are listed in `data/also.txt`; the back of each
   card then says "Also right: …".

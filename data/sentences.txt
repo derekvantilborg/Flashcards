@@ -1,0 +1,293 @@
+# Everyday sentences (A1-A2): what French people actually say day to day.
+# Format: French | English | Dutch | fam (optional: casual register)
+# Bracketed parts of the English/Dutch only show on the back of the card.
+
+
+# Greetings & small talk
+Bonjour, ça va ? | Hello, how are you? | Hallo, hoe gaat het?
+Ça va, et toi ? | Fine, and you? | Goed, en met jou?
+Ça va bien, merci. | I'm doing well, thanks. | Het gaat goed, dank je.
+Bof, ça va. | Meh, I'm okay. | Mwah, gaat wel.
+Quoi de neuf ? | What's new? | Hoe is het ermee? | fam
+Rien de spécial. | Nothing special. | Niets bijzonders.
+Je m'appelle Derek. | My name is Derek. | Ik heet Derek.
+Enchanté. | Nice to meet you. | Aangenaam.
+Tu viens d'où ? | Where are you from? | Waar kom je vandaan?
+Je suis néerlandais. | I'm Dutch. | Ik ben Nederlands.
+J'habite ici depuis deux ans. | I've lived here for two years. | Ik woon hier al twee jaar.
+Tu fais quoi dans la vie ? | What do you do for a living? | Wat doe je voor werk?
+Bonne journée ! | Have a nice day! | Fijne dag!
+Bonne soirée ! | Have a nice evening! | Fijne avond!
+Bon week-end ! | Have a good weekend! | Fijn weekend!
+À plus ! | See you later! | Tot later! | fam
+
+# Bakery & café
+Bonjour ! Une tradition, s'il vous plaît. | Hello! A traditional baguette, please. | Hallo! Een traditioneel stokbrood, alstublieft.
+Et avec ceci ? | Anything else? (shop assistant) | Anders nog iets?
+C'est tout, merci. | That's all, thanks. | Dat was het, dank u.
+Je vais prendre un croissant. | I'll have a croissant. | Ik neem een croissant.
+Je vais prendre un café, s'il vous plaît. | I'll have an espresso, please. | Ik neem een espresso, alstublieft.
+Un café crème, s'il vous plaît. | A white coffee, please. | Een koffie met melk, alstublieft.
+Sur place ou à emporter ? | For here or to go? | Hier opeten of meenemen?
+À emporter, s'il vous plaît. | To go, please. | Om mee te nemen, alstublieft.
+Une table pour deux, s'il vous plaît. | A table for two, please. | Een tafel voor twee, alstublieft.
+On peut s'asseoir en terrasse ? | Can we sit outside? | Kunnen we buiten zitten?
+Vous avez choisi ? | Have you decided? (waiter) | Weet u het al?
+Je vais prendre le plat du jour. | I'll have the dish of the day. | Ik neem de dagschotel.
+Qu'est-ce que vous me conseillez ? | What do you recommend? | Wat raadt u me aan?
+Une carafe d'eau, s'il vous plaît. | A jug of tap water, please. | Een karaf water, alstublieft.
+Un demi, s'il vous plaît. | A small draught beer, please. | Een klein biertje van de tap, alstublieft.
+C'était très bon, merci. | It was very good, thank you. | Het was heel lekker, dank u.
+L'addition, s'il vous plaît. | The bill, please. | De rekening, alstublieft.
+On peut payer séparément ? | Can we pay separately? | Kunnen we apart betalen?
+Je vous dois combien ? | How much do I owe you? | Hoeveel krijgt u van me?
+
+# Shops & paying
+Je regarde, merci. | I'm just looking, thanks. | Ik kijk alleen even, dank u.
+C'est combien ? | How much is it? | Hoeveel kost het?
+Je cherche du lait. | I'm looking for milk. | Ik zoek melk.
+Vous l'avez en plus grand ? | Do you have it in a bigger size? | Heeft u het in een grotere maat?
+Je peux l'essayer ? | Can I try it on? | Mag ik het passen?
+Je le prends. | I'll take it. | Ik neem het.
+Je peux payer par carte ? | Can I pay by card? | Kan ik met de kaart betalen?
+En liquide ou par carte ? | Cash or card? | Contant of met de kaart?
+Vous avez besoin d'un sac ? | Do you need a bag? | Heeft u een tas nodig?
+Non merci, j'ai un sac. | No thanks, I have a bag. | Nee, dank u, ik heb een tas.
+Vous avez la carte de fidélité ? | Do you have a loyalty card? | Heeft u een klantenkaart?
+Gardez la monnaie. | Keep the change. | Laat maar zitten.
+C'est pour offrir ? | Is it a gift? (gift-wrap?) | Is het om cadeau te geven?
+Vous fermez à quelle heure ? | What time do you close? | Hoe laat gaat u dicht?
+
+# Getting around
+Excusez-moi, la gare, c'est par où ? | Excuse me, which way is the station? | Pardon, welke kant is het station op?
+C'est loin d'ici ? | Is it far from here? | Is het ver hiervandaan?
+C'est à cinq minutes à pied. | It's a five-minute walk. | Het is vijf minuten lopen.
+C'est tout droit, puis à gauche. | It's straight ahead, then left. | Het is rechtdoor en dan links.
+Je suis perdu. | I'm lost. | Ik ben verdwaald.
+Il y a une pharmacie près d'ici ? | Is there a pharmacy near here? | Is er hier een apotheek in de buurt?
+Le prochain train est à quelle heure ? | What time is the next train? | Hoe laat gaat de volgende trein?
+Un aller-retour pour Lyon, s'il vous plaît. | A return ticket to Lyon, please. | Een retourtje Lyon, alstublieft.
+Ce bus va au centre-ville ? | Does this bus go to the town centre? | Gaat deze bus naar het centrum?
+Vous descendez à la prochaine ? | Are you getting off at the next stop? | Stapt u bij de volgende uit?
+Pardon, je descends. | Sorry, this is my stop. | Pardon, ik moet eruit.
+Le train a du retard. | The train is delayed. | De trein heeft vertraging.
+Je suis à la gare. | I'm at the station. | Ik ben op het station.
+On prend un taxi ? | Shall we take a taxi? | Zullen we een taxi nemen?
+
+# Reactions & everyday replies
+C'est pas grave. | It's no big deal. | Geeft niet.
+Pas de souci. | No worries. | Geen probleem.
+Ça marche. | Sounds good. / Deal. | Prima. / Afgesproken.
+Ça me va. | That works for me. | Dat is goed voor mij.
+D'accord, pas de problème. | Okay, no problem. | Oké, geen probleem.
+Ah bon ? | Oh really? | O ja?
+C'est vrai ? | Is that true? / Really? | Echt waar?
+Je sais pas. | I don't know. | Ik weet het niet.
+Aucune idée. | No idea. | Geen idee.
+Ça dépend. | It depends. | Dat hangt ervan af.
+Pourquoi pas ? | Why not? | Waarom niet?
+Tant mieux ! | Good! / All the better! | Mooi zo!
+C'est génial ! | That's great! | Geweldig!
+Trop bien ! | So cool! | Super! | fam
+C'est nul. | That's rubbish. | Dat is waardeloos. | fam
+Je suis d'accord. | I agree. | Ik ben het ermee eens.
+Je suis pas sûr. | I'm not sure. | Ik weet het niet zeker.
+Laisse tomber. | Forget it. | Laat maar. | fam
+Attends ! | Wait! | Wacht even!
+Vas-y ! | Go ahead! / Go on! | Ga je gang! / Toe maar!
+Allez, on y va ! | Come on, let's go! | Kom op, we gaan!
+Désolé, je me suis trompé. | Sorry, I made a mistake. | Sorry, ik vergiste me.
+Merci beaucoup ! | Thank you very much! | Heel erg bedankt!
+Je vous en prie. | You're welcome. (polite) | Graag gedaan.
+Bon courage ! | Good luck! / Hang in there! | Succes! / Sterkte!
+Santé ! | Cheers! | Proost!
+
+# Making plans
+Tu es libre ce soir ? | Are you free tonight? | Ben je vanavond vrij?
+Ça te dit d'aller boire un verre ? | Fancy going for a drink? | Zin om iets te gaan drinken?
+On se voit demain ? | Shall we meet tomorrow? | Zien we elkaar morgen?
+On se retrouve à quelle heure ? | What time shall we meet? | Hoe laat spreken we af?
+On se retrouve devant le cinéma. | Let's meet in front of the cinema. | We zien elkaar voor de bioscoop.
+Je peux pas ce soir. | I can't tonight. | Ik kan vanavond niet.
+Une autre fois ? | Another time? | Een andere keer?
+Je suis en retard, désolé ! | I'm running late, sorry! | Ik ben te laat, sorry!
+J'arrive dans cinq minutes. | I'll be there in five minutes. | Ik ben er over vijf minuten.
+Tu es où ? | Where are you? | Waar ben je?
+Je t'attends devant. | I'm waiting for you out front. | Ik wacht voor de deur op je.
+C'est une bonne idée. | That's a good idea. | Dat is een goed idee.
+On fait comme ça. | Let's do it that way. | Zo doen we het.
+Je te tiens au courant. | I'll keep you posted. | Ik hou je op de hoogte.
+À tout à l'heure ! | See you in a bit! | Tot straks!
+
+# How you feel & home life
+J'ai faim. | I'm hungry. | Ik heb honger.
+J'ai soif. | I'm thirsty. | Ik heb dorst.
+J'ai froid. | I'm cold. | Ik heb het koud.
+J'ai chaud. | I'm hot. | Ik heb het warm.
+Je suis fatigué. | I'm tired. | Ik ben moe.
+Je suis crevé. | I'm exhausted. | Ik ben kapot. | fam
+J'ai la flemme. | I can't be bothered. | Ik heb er geen zin in. | fam
+J'en ai marre. | I'm fed up. | Ik ben het zat. | fam
+Je m'ennuie. | I'm bored. | Ik verveel me.
+J'ai mal à la tête. | I have a headache. | Ik heb hoofdpijn.
+Ça va mieux ? | Are you feeling better? | Gaat het beter?
+Il fait beau aujourd'hui. | The weather's nice today. | Het is mooi weer vandaag.
+Il pleut encore. | It's raining again. | Het regent alweer.
+Il fait super froid. | It's really cold. | Het is superkoud. | fam
+Je reviens tout de suite. | I'll be right back. | Ik ben zo terug.
+Je vais me coucher. | I'm going to bed. | Ik ga naar bed.
+Qu'est-ce qu'on mange ce soir ? | What are we eating tonight? | Wat eten we vanavond?
+On commande une pizza ? | Shall we order a pizza? | Zullen we een pizza bestellen?
+
+# When you don't understand
+Vous pouvez répéter, s'il vous plaît ? | Can you repeat that, please? | Kunt u dat herhalen, alstublieft?
+Vous pouvez parler plus lentement ? | Can you speak more slowly? | Kunt u wat langzamer praten?
+Je comprends pas. | I don't understand. | Ik begrijp het niet.
+Ça veut dire quoi ? | What does that mean? | Wat betekent dat?
+Comment on dit « fork » en français ? | How do you say "fork" in French? | Hoe zeg je "vork" in het Frans?
+Ça s'écrit comment ? | How do you spell that? | Hoe schrijf je dat?
+Je parle un peu français. | I speak a little French. | Ik spreek een beetje Frans.
+J'apprends le français. | I'm learning French. | Ik leer Frans.
+Vous parlez anglais ? | Do you speak English? | Spreekt u Engels?
+Je cherche mes mots. | I'm searching for the words. | Ik zoek naar mijn woorden.
+C'est comme ça qu'on dit ? | Is that how you say it? | Zeg je dat zo?
+
+# Phone, messages & work
+Allô ? | Hello? (on the phone) | Hallo?
+Je te rappelle. | I'll call you back. | Ik bel je terug.
+Tu peux m'envoyer l'adresse ? | Can you send me the address? | Kun je me het adres sturen?
+Je t'envoie un message. | I'll send you a text. | Ik stuur je een berichtje.
+J'ai pas de réseau. | I have no signal. | Ik heb geen bereik.
+Je suis en réunion. | I'm in a meeting. | Ik zit in een vergadering.
+Ça marche pour demain ? | Does tomorrow work? | Komt morgen uit?
+Je suis en télétravail aujourd'hui. | I'm working from home today. | Ik werk vandaag thuis.
+Merci pour hier ! | Thanks for yesterday! | Bedankt voor gisteren!
+Je dois y aller. | I have to go. | Ik moet gaan.
+
+# Pharmacy & doctor
+J'ai besoin de quelque chose pour la gorge. | I need something for my throat. | Ik heb iets nodig voor mijn keel.
+Je voudrais prendre rendez-vous. | I'd like to make an appointment. | Ik wil graag een afspraak maken.
+J'ai mal ici. | It hurts here. | Het doet hier pijn.
+Je suis malade. | I'm ill. | Ik ben ziek.
+J'ai de la fièvre. | I have a temperature. | Ik heb koorts.
+C'est urgent. | It's urgent. | Het is dringend.
+
+# Visiting & hosting
+Entre, je t'en prie. | Come in, please. | Kom binnen, alsjeblieft.
+Fais comme chez toi. | Make yourself at home. | Doe alsof je thuis bent.
+Tu veux boire quelque chose ? | Would you like something to drink? | Wil je iets drinken?
+Je te sers un verre ? | Shall I pour you a drink? | Zal ik je iets inschenken?
+Je peux t'aider ? | Can I help you? | Kan ik je helpen?
+Où sont les toilettes ? | Where's the toilet? | Waar is de wc?
+Merci pour l'invitation. | Thanks for the invitation. | Bedankt voor de uitnodiging.
+C'est super bon ! | This is really tasty! | Dit is superlekker! | fam
+Tu en veux encore ? | Do you want some more? | Wil je nog wat?
+Non merci, j'ai assez mangé. | No thanks, I've had enough. | Nee, dank je, ik heb genoeg gegeten.
+
+# Daily routine
+Je me lève tôt demain. | I'm getting up early tomorrow. | Ik sta morgen vroeg op.
+Je pars au travail. | I'm off to work. | Ik ga naar mijn werk.
+Je rentre vers six heures. | I'll be home around six. | Ik ben rond zes uur thuis.
+Je fais les courses. | I'm doing the shopping. | Ik doe boodschappen.
+Je prends une douche. | I'm taking a shower. | Ik ga douchen.
+Je fais à manger. | I'm making dinner. | Ik ben aan het koken.
+Je dois faire la lessive. | I have to do the laundry. | Ik moet de was doen.
+Je vais faire un tour. | I'm going for a walk. | Ik ga een rondje lopen.
+Je suis à la maison. | I'm at home. | Ik ben thuis.
+Je suis encore au bureau. | I'm still at the office. | Ik zit nog op kantoor.
+J'ai bien dormi. | I slept well. | Ik heb goed geslapen.
+J'ai mal dormi. | I slept badly. | Ik heb slecht geslapen.
+
+# Opinions & feelings
+J'adore ça. | I love that. | Daar ben ik dol op.
+J'aime pas trop ça. | I don't really like that. | Daar hou ik niet zo van.
+Ça m'est égal. | I don't mind. | Het maakt me niet uit.
+Je préfère le thé. | I prefer tea. | Ik heb liever thee.
+C'est pas mal. | It's not bad. | Niet slecht.
+C'est trop cher. | It's too expensive. | Het is te duur.
+Ça a l'air bon. | That looks tasty. | Dat ziet er lekker uit.
+Je suis content. | I'm happy. | Ik ben blij.
+Je suis un peu stressé. | I'm a bit stressed. | Ik ben een beetje gestrest.
+Ça me fait plaisir. | I'm glad. / My pleasure. | Daar doe je me een plezier mee.
+Je trouve que c'est une bonne idée. | I think it's a good idea. | Ik vind het een goed idee.
+C'est dommage. | That's a shame. | Wat jammer.
+
+# Questions you ask all the time
+Il est quelle heure ? | What time is it? | Hoe laat is het?
+On est quel jour aujourd'hui ? | What day is it today? | Welke dag is het vandaag?
+Qu'est-ce qui se passe ? | What's going on? | Wat is er aan de hand?
+Qu'est-ce que tu fais ? | What are you doing? | Wat ben je aan het doen?
+Tu veux quoi ? | What do you want? | Wat wil je?
+C'est à qui ? | Whose is this? | Van wie is dit?
+Tu as le temps ? | Do you have time? | Heb je tijd?
+Ça te va ? | Does that work for you? | Is dat goed voor jou?
+Tu as bien dormi ? | Did you sleep well? | Heb je goed geslapen?
+C'était comment ? | How was it? | Hoe was het?
+Tu as passé une bonne journée ? | Did you have a good day? | Heb je een fijne dag gehad?
+Tu as faim ? | Are you hungry? | Heb je honger?
+Il y a quelqu'un ? | Is anyone there? | Is daar iemand?
+Ça coûte combien, le billet ? | How much is the ticket? | Hoeveel kost het kaartje?
+
+# Thanks, apologies & good wishes
+Excusez-moi de vous déranger. | Sorry to bother you. | Sorry dat ik u stoor.
+Désolé pour le retard. | Sorry I'm late. | Sorry dat ik te laat ben.
+C'est gentil, merci. | That's kind, thank you. | Wat aardig, dank je.
+Tu es très gentil. | You're very kind. | Je bent heel aardig.
+Joyeux anniversaire ! | Happy birthday! | Gefeliciteerd met je verjaardag!
+Bonne année ! | Happy New Year! | Gelukkig nieuwjaar!
+Bonnes vacances ! | Have a good holiday! | Fijne vakantie!
+Prends soin de toi. | Take care of yourself. | Pas goed op jezelf.
+Ça fait longtemps ! | Long time no see! | Dat is lang geleden!
+Ça me manque. | I miss it. | Ik mis het.
+Tu me manques. | I miss you. | Ik mis je.
+
+# Weather & small talk
+Quel temps il fait ? | What's the weather like? | Wat voor weer is het?
+Il fait gris aujourd'hui. | It's grey today. | Het is grauw vandaag.
+Il va pleuvoir. | It's going to rain. | Het gaat regenen.
+Il y a du vent. | It's windy. | Het waait.
+Quelle chaleur ! | It's so hot! | Wat is het heet!
+Il fait nuit tôt. | It gets dark early. | Het wordt vroeg donker.
+Tu as des projets pour le week-end ? | Any plans for the weekend? | Heb je plannen voor het weekend?
+Tu as passé un bon week-end ? | Did you have a good weekend? | Heb je een fijn weekend gehad?
+
+# At the market
+Je voudrais un kilo de pommes. | I'd like a kilo of apples. | Ik wil graag een kilo appels.
+C'est combien le kilo ? | How much per kilo? | Hoeveel kost het per kilo?
+Je peux goûter ? | Can I taste it? | Mag ik proeven?
+Il vous en faut combien ? | How many do you need? | Hoeveel heeft u nodig?
+Un peu plus, s'il vous plaît. | A bit more, please. | Iets meer, alstublieft.
+C'est bon comme ça. | That's fine like that. | Zo is het goed.
+Vous avez de la monnaie ? | Do you have any coins? (smaller change) | Heeft u kleingeld?
+Il n'y en a plus. | There's none left. | Het is op.
+C'est en promo. | It's on offer. | Het is in de aanbieding.
+Je vais réfléchir. | I'll think about it. | Ik denk er nog even over na.
+
+# Around the house
+Tu peux fermer la porte ? | Can you close the door? | Kun je de deur dichtdoen?
+Tu peux m'aider deux minutes ? | Can you give me a hand for a minute? | Kun je me even helpen?
+J'ai oublié mes clés. | I forgot my keys. | Ik ben mijn sleutels vergeten.
+Où est mon téléphone ? | Where's my phone? | Waar is mijn telefoon?
+Tu as vu mes lunettes ? | Have you seen my glasses? | Heb je mijn bril gezien?
+J'ai perdu mon portefeuille. | I've lost my wallet. | Ik ben mijn portemonnee kwijt.
+Mon téléphone n'a plus de batterie. | My phone's battery is dead. | Mijn telefoon is leeg.
+Il n'y a plus de lait. | We're out of milk. | De melk is op.
+
+# Out & about
+On va où ? | Where are we going? | Waar gaan we heen?
+Il y a du monde ! | It's busy! | Wat is het druk!
+On attend depuis vingt minutes. | We've been waiting for twenty minutes. | We wachten al twintig minuten.
+C'est fermé le lundi. | It's closed on Mondays. | Het is op maandag dicht.
+C'est ouvert le dimanche ? | Is it open on Sundays? | Is het op zondag open?
+Vous avez le wifi ? | Do you have wifi? | Heeft u wifi?
+Je peux charger mon téléphone ? | Can I charge my phone? | Mag ik mijn telefoon opladen?
+On peut réserver ? | Can we book? | Kunnen we reserveren?
+J'ai réservé au nom de Derek. | I booked under the name Derek. | Ik heb gereserveerd op naam van Derek.
+
+# Work & study
+Je commence à neuf heures. | I start at nine. | Ik begin om negen uur.
+J'ai beaucoup de travail. | I have a lot of work. | Ik heb veel werk.
+Je suis en pause. | I'm on a break. | Ik heb pauze.
+On en parle demain ? | Shall we talk about it tomorrow? | Zullen we het er morgen over hebben?
+Je suis pas disponible. | I'm not available. | Ik ben niet beschikbaar.
+C'est pour quand ? | When is it due? | Voor wanneer is het?

@@ -17,8 +17,8 @@
 
 const STORE_KEY = 'mots-progress-v1';
 const SETTINGS_KEY = 'mots-settings-v1';
-const DEFAULT_SETTINGS = { noun: true, verb: true, adj: true, other: true, pres: true, pc: false, fut: false, sound: true, autoSpeak: true, focusPrep: false, focusCore: false, focusTop100: false };
-const FOCUS_SETS = { focusPrep: 'prep', focusCore: 'core', focusTop100: 'top100' };
+const DEFAULT_SETTINGS = { noun: true, verb: true, adj: true, other: true, pres: true, pc: false, fut: false, sound: true, autoSpeak: true, focusPrep: false, focusCore: false, focusTop100: false, sentence: true, focusSentences: false };
+const FOCUS_SETS = { focusPrep: 'prep', focusCore: 'core', focusTop100: 'top100', focusSentences: 'sentences' };
 const MIN = 60e3, HOUR = 60 * MIN, DAY = 24 * HOUR;
 const INTERVALS = [0, 1 * MIN, 5 * MIN, 10 * MIN, 1 * HOUR, 1 * DAY, 3 * DAY, 7 * DAY, 16 * DAY, 35 * DAY, 75 * DAY];
 const MAX_BOX = INTERVALS.length - 1;
@@ -274,6 +274,7 @@ function show(next) {
   $('tag-front').textContent = next.w.tag || '';
   $('tag-back').textContent = next.w.tag || '';
   card.classList.toggle('is-new', next.mode === 'new');
+  card.classList.toggle('is-sentence', next.w.type === 'sentence');
   for (let i = 0; i < COLORS; i++) card.classList.remove(`c${i}`);
   card.classList.add(`c${colorFor(key(next.w))}`);
   void card.offsetWidth;
